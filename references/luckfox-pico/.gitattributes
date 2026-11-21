@@ -1,0 +1,5 @@
+# Preserve upstream byte streams so sources.json also verifies after checkout.
+Docs/** -text
+Hardware/** -text
+Parts/** -text
+SDK/** -text

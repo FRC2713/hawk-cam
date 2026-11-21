@@ -1,0 +1,459 @@
+{
+  "documentation_revision": "fbf6a2bc22ebe02125205cfbae431e5e15267dcf",
+  "sdk_revision": "824b817f889c2cbff1d48fcdb18ab494a68f69d1",
+  "files": [
+    {
+      "file": "Docs/datasheets/Rockchip_RV1103_Datasheet_V1.5-20251212.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/datasheets/Rockchip_RV1103_Datasheet_V1.5-20251212.pdf",
+      "sha256": "f8b04ac4d1f8eae552244835c81dd43c7a1e1ea8804be6bb697a23be02bab223",
+      "bytes": 2008835
+    },
+    {
+      "file": "Docs/en/Rockchip_Quick_Start_Linux_IPC_SDK_EN.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/en/Rockchip_Quick_Start_Linux_IPC_SDK_EN.pdf",
+      "sha256": "b91959674866064fcc760ff5bdb28d06f995d638e487b2357342c9d5cb53971a",
+      "bytes": 1025128
+    },
+    {
+      "file": "Docs/en/audio/Rockchip_Developer_Guide_Linux_RV1106_ACodec_EN.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/en/audio/Rockchip_Developer_Guide_Linux_RV1106_ACodec_EN.pdf",
+      "sha256": "194da47cf995f560e60c95ffedcc01ef9bc9719ba51e72aed4394770cf1ba999",
+      "bytes": 164602
+    },
+    {
+      "file": "Docs/en/audio/Rockchip_Trouble_Shooting_Linux_Audio_EN.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/en/audio/Rockchip_Trouble_Shooting_Linux_Audio_EN.pdf",
+      "sha256": "8ff3b2119a0b2a3c71541a27bc1fb1d7c73a00d6b91e6d4f9cf1a782ae8dbc91",
+      "bytes": 156155
+    },
+    {
+      "file": "Docs/en/bsp/Rockchip_Developer_Guide_CPUFreq_EN.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/en/bsp/Rockchip_Developer_Guide_CPUFreq_EN.pdf",
+      "sha256": "905ce68201de0b07fa6d7cec5453c76cd0d4a6e5698b031325bbb66efc5857f1",
+      "bytes": 234577
+    },
+    {
+      "file": "Docs/en/bsp/Rockchip_Developer_Guide_I2C_EN.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/en/bsp/Rockchip_Developer_Guide_I2C_EN.pdf",
+      "sha256": "a424880fad8b59adbe390a9aec8f266fe3292330c5e4b1b0812a50ded25e0c3f",
+      "bytes": 342878
+    },
+    {
+      "file": "Docs/en/bsp/Rockchip_Developer_Guide_Linux_Flash_Open_Source_Solution_EN.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/en/bsp/Rockchip_Developer_Guide_Linux_Flash_Open_Source_Solution_EN.pdf",
+      "sha256": "4eaadeac72b3b82a6d711af0504911ac59d80b85935a9157efd9767652574b4d",
+      "bytes": 440479
+    },
+    {
+      "file": "Docs/en/bsp/Rockchip_Developer_Guide_Linux_GMAC_RGMII_Delayline_EN.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/en/bsp/Rockchip_Developer_Guide_Linux_GMAC_RGMII_Delayline_EN.pdf",
+      "sha256": "abcea0bb84f2c44ae848dc2fbd8d1cc4d001040655927f11331fd1cd3c85c0c3",
+      "bytes": 652491
+    },
+    {
+      "file": "Docs/en/bsp/Rockchip_Developer_Guide_Linux_PWM_EN.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/en/bsp/Rockchip_Developer_Guide_Linux_PWM_EN.pdf",
+      "sha256": "c6d1ece030494fe7d5c089cb9c23381253a34fba27bf6eb1c362c7ec4d4241f0",
+      "bytes": 289509
+    },
+    {
+      "file": "Docs/en/bsp/Rockchip_Developer_Guide_Linux_Pinctrl_EN.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/en/bsp/Rockchip_Developer_Guide_Linux_Pinctrl_EN.pdf",
+      "sha256": "9cd6b86234ba47ccb653e9104d4881038019127a5cfa80b958c1fe227ed5efd4",
+      "bytes": 117448
+    },
+    {
+      "file": "Docs/en/bsp/Rockchip_Developer_Guide_Linux_SARADC_EN.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/en/bsp/Rockchip_Developer_Guide_Linux_SARADC_EN.pdf",
+      "sha256": "7bd3e915b58205a005e5ff6770fcdc3ce9d5445739535d71d0ffb7e62d463293",
+      "bytes": 147493
+    },
+    {
+      "file": "Docs/en/bsp/Rockchip_Developer_Guide_Linux_Sysutil_EN.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/en/bsp/Rockchip_Developer_Guide_Linux_Sysutil_EN.pdf",
+      "sha256": "4673efe6fbedde20f75672c5b12a1f2571f6d04bbbcbe78f99a56886c7abe5b0",
+      "bytes": 208368
+    },
+    {
+      "file": "Docs/en/bsp/Rockchip_Developer_Guide_Linux_WDT_EN.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/en/bsp/Rockchip_Developer_Guide_Linux_WDT_EN.pdf",
+      "sha256": "82f1301c31f21aa064011a3f2cf62b7739ee9b113cd65248bc3402cf531437a3",
+      "bytes": 86833
+    },
+    {
+      "file": "Docs/en/bsp/Rockchip_Developer_Guide_UART_EN.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/en/bsp/Rockchip_Developer_Guide_UART_EN.pdf",
+      "sha256": "70cedaa9326a5ba770156dd0474be0756eef92d75b284ef34fe8ccee82e38da1",
+      "bytes": 136470
+    },
+    {
+      "file": "Docs/en/bsp/Rockchip_Developer_Guide_USB_EN.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/en/bsp/Rockchip_Developer_Guide_USB_EN.pdf",
+      "sha256": "9438ccf7ee07406b2a3f6d835dfbebdfcc52e753f0d23c86b698f7c534dea0df",
+      "bytes": 2242084
+    },
+    {
+      "file": "Docs/en/bsp/Rockchip_RV1103_User_Manual_GPIO.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/en/bsp/Rockchip_RV1103_User_Manual_GPIO.pdf",
+      "sha256": "58254cbbe576a40bee98dd1e7891c21ea28e2510cea3dd1c39b7c4e3effd6a6c",
+      "bytes": 230212
+    },
+    {
+      "file": "Docs/en/isp/Rockchip Camera Module OTP Calibration Guide_EN_v1.0.24.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/en/isp/Rockchip%20Camera%20Module%20OTP%20Calibration%20Guide_EN_v1.0.24.pdf",
+      "sha256": "a2bb3a9520238500c56fdeb25e1836853df94b82df4e9568b0f8b3e13f0fcc66",
+      "bytes": 1295847
+    },
+    {
+      "file": "Docs/en/isp/Rockchip_Color_Optimization_Guide_ISP32_EN_v3.1.3.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/en/isp/Rockchip_Color_Optimization_Guide_ISP32_EN_v3.1.3.pdf",
+      "sha256": "f39a8c836e1e04c0810bb6c27b540b455a40114f34cf5e033aa0184091e113f9",
+      "bytes": 12698046
+    },
+    {
+      "file": "Docs/en/isp/Rockchip_Development_Guide_3A_ISP32_EN_v0.1.0.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/en/isp/Rockchip_Development_Guide_3A_ISP32_EN_v0.1.0.pdf",
+      "sha256": "9c417c16ed90cea7ff5a50a1e10dd3244482bf389594adb70bbcb55c907e75f2",
+      "bytes": 375617
+    },
+    {
+      "file": "Docs/en/isp/Rockchip_Development_Guide_ISP32_EN_v0.1.2.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/en/isp/Rockchip_Development_Guide_ISP32_EN_v0.1.2.pdf",
+      "sha256": "a8d30196cc95b7d770c176beb5f9dbdf63063dce8dfc3f76c7207aceefb44369",
+      "bytes": 2764707
+    },
+    {
+      "file": "Docs/en/isp/Rockchip_Driver_Guide_VI_EN_v1.1.3.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/en/isp/Rockchip_Driver_Guide_VI_EN_v1.1.3.pdf",
+      "sha256": "8ea4aa10ade799331eb2ec239d86e1778e3ac8ba32d9872f3644b49946ca926d",
+      "bytes": 2137508
+    },
+    {
+      "file": "Docs/en/isp/Rockchip_Tuning_Guide_ISP32_EN_v0.1.3.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/en/isp/Rockchip_Tuning_Guide_ISP32_EN_v0.1.3.pdf",
+      "sha256": "d2605426d57fcbf6e6b107bebde1bccb0689a0c374a55bdfb2a4d3432049d140",
+      "bytes": 90328774
+    },
+    {
+      "file": "Docs/en/media/Rockchip_Developer_Guide_Linux_AIISP_EN.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/en/media/Rockchip_Developer_Guide_Linux_AIISP_EN.pdf",
+      "sha256": "a696e37e266542a358e2fe9c67aab2d4c0e88e8a71b63b12c13ed2797c95dec9",
+      "bytes": 138479
+    },
+    {
+      "file": "Docs/en/media/Rockchip_Developer_Guide_Linux_Rkadk_EN.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/en/media/Rockchip_Developer_Guide_Linux_Rkadk_EN.pdf",
+      "sha256": "276e27885ee00e3bd92885fd6dd50665a896c28588337027ff82536fcd43edb4",
+      "bytes": 534852
+    },
+    {
+      "file": "Docs/en/media/Rockchip_Developer_Guide_Linux_Rockit_Runtime_EN.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/en/media/Rockchip_Developer_Guide_Linux_Rockit_Runtime_EN.pdf",
+      "sha256": "a12f81c4cd3f983063549c54f4cd70c22bd817651828f336a433cb225844a478",
+      "bytes": 154360
+    },
+    {
+      "file": "Docs/en/media/Rockchip_Developer_Guide_RGA_EN.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/en/media/Rockchip_Developer_Guide_RGA_EN.pdf",
+      "sha256": "914f8d51c4a268a022ba468d00d3d40b0f2b82be5f95d66477b782869887fd72",
+      "bytes": 502817
+    },
+    {
+      "file": "Docs/en/media/Rockchip_FAQ_RGA_EN.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/en/media/Rockchip_FAQ_RGA_EN.pdf",
+      "sha256": "9e2cb53787ef8219a30c0245f4dd64a7a24ca8e460cdbe7207e6795d19c5461a",
+      "bytes": 6594799
+    },
+    {
+      "file": "Docs/en/media/Rockchip_Trouble_Shooting_Linux5.10_Camera_EN.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/en/media/Rockchip_Trouble_Shooting_Linux5.10_Camera_EN.pdf",
+      "sha256": "6a704199cff43a48ebcad520dcf568a2be617e262c6cb7bc2d76866d0c46f5c6",
+      "bytes": 431112
+    },
+    {
+      "file": "Docs/en/media/Rockchip_Trouble_Shooting_Linux_VENC_EN.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/en/media/Rockchip_Trouble_Shooting_Linux_VENC_EN.pdf",
+      "sha256": "f29fd1c6c6d47917dba6ba6a0143a90c3e7ea2228dd89dda5861f1583d9feecb",
+      "bytes": 309727
+    },
+    {
+      "file": "Docs/en/security/Rockchip_Developer_Guide_Crypto_HWRNG_EN.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/en/security/Rockchip_Developer_Guide_Crypto_HWRNG_EN.pdf",
+      "sha256": "501e03d7c2b97bae1ab024bc96c18eccb7871519a9d72b5e9117ad6d9d7fbcb5",
+      "bytes": 491233
+    },
+    {
+      "file": "Docs/en/security/Rockchip_Developer_Guide_OTP_EN.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/en/security/Rockchip_Developer_Guide_OTP_EN.pdf",
+      "sha256": "aadc37e574c6bdb07aaa45cde15ed31ece73282feb4312f93299d06df47fa7a8",
+      "bytes": 160244
+    },
+    {
+      "file": "Docs/en/security/Rockchip_Developer_Guide_TEE_SDK_EN.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/en/security/Rockchip_Developer_Guide_TEE_SDK_EN.pdf",
+      "sha256": "47d6b83ee9b5ae5dbbb4059257390707aef09f3d7a8c1923a0b77eeeb25c8e7a",
+      "bytes": 760867
+    },
+    {
+      "file": "Docs/zh/Rockchip_User_Guide_Bug_System_CN.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/zh/Rockchip_User_Guide_Bug_System_CN.pdf",
+      "sha256": "0a72803274fc718de36d62969dba37ca14fc2ece65447b4f2b70ea6103b57696",
+      "bytes": 674279
+    },
+    {
+      "file": "Docs/zh/audio/Rockchip_Developer_Guide_Microphone_Array_TEST_CN.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/zh/audio/Rockchip_Developer_Guide_Microphone_Array_TEST_CN.pdf",
+      "sha256": "da587d606ae7100734d3de5c5d4777f91fcd30a15441b8bf5a24b940427b9ee7",
+      "bytes": 2487419
+    },
+    {
+      "file": "Docs/zh/audio/Rockchip_Developer_Guide_Microphone_Array_Tuning.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/zh/audio/Rockchip_Developer_Guide_Microphone_Array_Tuning.pdf",
+      "sha256": "4e943b628b9df0e143640e4b57ed59a1133ad9057e1a205ba59deea24d722c2f",
+      "bytes": 5988284
+    },
+    {
+      "file": "Docs/zh/audio/Rockchip_Developer_Guide_RockAA_Utils.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/zh/audio/Rockchip_Developer_Guide_RockAA_Utils.pdf",
+      "sha256": "f21fa44a9482d784377a3e3b9081183b06e4251ffc9cbf5f18de88a71371a54e",
+      "bytes": 321432
+    },
+    {
+      "file": "Docs/zh/audio/Rockchip_Developer_Guide_Sound_Event_Detection.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/zh/audio/Rockchip_Developer_Guide_Sound_Event_Detection.pdf",
+      "sha256": "d40c8888950adf2e60cf7fbca82911fcf96fdce32fc0810428396bd1eda4a847",
+      "bytes": 467039
+    },
+    {
+      "file": "Docs/zh/bsp/Rockchip_Developer_Guide_Clock_CN.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/zh/bsp/Rockchip_Developer_Guide_Clock_CN.pdf",
+      "sha256": "d134e8d2ae6fd11b6a467205d9562cfc67e5a0a946e22c53b7ceb2cb8e6077fd",
+      "bytes": 675865
+    },
+    {
+      "file": "Docs/zh/bsp/Rockchip_Developer_Guide_Linux_GMAC_Mode_Configuration_CN.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/zh/bsp/Rockchip_Developer_Guide_Linux_GMAC_Mode_Configuration_CN.pdf",
+      "sha256": "1b52d20e41a0cc1e0082bf962ff39614a196a797f92093c185b8fa5d1120d30b",
+      "bytes": 928146
+    },
+    {
+      "file": "Docs/zh/bsp/Rockchip_Developer_Guide_Linux_Memory_Allocator_CN.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/zh/bsp/Rockchip_Developer_Guide_Linux_Memory_Allocator_CN.pdf",
+      "sha256": "fd3113b3a75f303ab32e644079c227d01fc73e537a55fdffd6c07421024f5fbb",
+      "bytes": 196964
+    },
+    {
+      "file": "Docs/zh/bsp/Rockchip_Developer_Guide_RGB_MCU_CN.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/zh/bsp/Rockchip_Developer_Guide_RGB_MCU_CN.pdf",
+      "sha256": "74228fdb0dbf254b95fb3f174b745bb2456efd03d0cfccc9041a2a9c51a82c80",
+      "bytes": 1127255
+    },
+    {
+      "file": "Docs/zh/bsp/Rockchip_Developer_Guide_SDMMC_SDIO_eMMC_CN.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/zh/bsp/Rockchip_Developer_Guide_SDMMC_SDIO_eMMC_CN.pdf",
+      "sha256": "8b3f69ee1c55502cd015c886d1ea89a425d7813c2e2ca4d40d8ef7fed518d384",
+      "bytes": 1136068
+    },
+    {
+      "file": "Docs/zh/bsp/Rockchip_Developer_Guide_UBoot_Nextdev_CN.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/zh/bsp/Rockchip_Developer_Guide_UBoot_Nextdev_CN.pdf",
+      "sha256": "eb2db0360a393cc9230de0a917886e25721478c380339cb3649e25840b9a1e7c",
+      "bytes": 3330958
+    },
+    {
+      "file": "Docs/zh/iva/Rockchip_Developer_Guide_ROCKIVA_SDK_CN.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/zh/iva/Rockchip_Developer_Guide_ROCKIVA_SDK_CN.pdf",
+      "sha256": "aee8583c88571efc1bf44f13d6fd6f881a6e280baea137f98057eeedc8566848",
+      "bytes": 2239609
+    },
+    {
+      "file": "Docs/zh/media/Rockchip_Developer_Guide_MPI.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/zh/media/Rockchip_Developer_Guide_MPI.pdf",
+      "sha256": "67e6726508d1a1ef54d45d3486c1d4a911fe8888aca15cf628147866b7a557dc",
+      "bytes": 4587618
+    },
+    {
+      "file": "Docs/zh/media/Rockchip_Developer_Guide_RKIVE.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/zh/media/Rockchip_Developer_Guide_RKIVE.pdf",
+      "sha256": "bd0a3d444f48181247b8d8ffa136c212b8d9ce7e32f72206d4698c7633bc2b11",
+      "bytes": 2665552
+    },
+    {
+      "file": "Docs/zh/media/Rockchip_Developer_Guide_RKIVS.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/zh/media/Rockchip_Developer_Guide_RKIVS.pdf",
+      "sha256": "4c41c1490f7b6f836a173ea10ad3ea667d0522c3a9251dfa2e5d2a04fab9944c",
+      "bytes": 852302
+    },
+    {
+      "file": "Docs/zh/media/Rockchip_Guide_AVS_Calib_Model_CN.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/zh/media/Rockchip_Guide_AVS_Calib_Model_CN.pdf",
+      "sha256": "063927d72fded66b20e176217c144d9495b663514159433a2eaf17a078e2017a",
+      "bytes": 10899274
+    },
+    {
+      "file": "Docs/zh/media/Rockchip_Guide_AVS_Calib_Product_CN.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/zh/media/Rockchip_Guide_AVS_Calib_Product_CN.pdf",
+      "sha256": "88602de559ef37562449231982671e1d893d709faf34da7d2218a74a643522dc",
+      "bytes": 20669056
+    },
+    {
+      "file": "Docs/zh/media/Rockchip_RV1106_RV1103_Developer_Guide_Linux_IPC_Sample_CN.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/zh/media/Rockchip_RV1106_RV1103_Developer_Guide_Linux_IPC_Sample_CN.pdf",
+      "sha256": "9f235e468645f705389f3518054075794a60bf3391622ff983f9ce2b18203f77",
+      "bytes": 441142
+    },
+    {
+      "file": "Docs/zh/media/Rockchip_RV1106_RV1103_Developer_Guide_Linux_System_Optimization_CN.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Docs/zh/media/Rockchip_RV1106_RV1103_Developer_Guide_Linux_System_Optimization_CN.pdf",
+      "sha256": "92cc7588b4a33d4ec0054d28e0f1ab5638513489b85b7bf956f53d7bc1adf588",
+      "bytes": 446247
+    },
+    {
+      "file": "Hardware/3D Models/Luckfox-Pico-Step.zip",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Hardware/3D%20Models/Luckfox-Pico-Step.zip",
+      "sha256": "054229900bb088811a6282c6c10816a35cf325698a797386f2f7aee3bd718a34",
+      "bytes": 36135056
+    },
+    {
+      "file": "Hardware/CAD/Luckfox-Pico-CAD.zip",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Hardware/CAD/Luckfox-Pico-CAD.zip",
+      "sha256": "1ec6b29e57f3ff3015c4e1acec2f3474a32ab80cf488bc38ee6ca62b336f2205",
+      "bytes": 1166770
+    },
+    {
+      "file": "Hardware/Schematic/Luckfox-Pico-Bitmap.zip",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Hardware/Schematic/Luckfox-Pico-Bitmap.zip",
+      "sha256": "b62522c21ce76003f280c50673d36ab97a954bee79854e23fc3e7c58b6047ac3",
+      "bytes": 920172
+    },
+    {
+      "file": "Hardware/Schematic/Luckfox-Pico.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Hardware/Schematic/Luckfox-Pico.pdf",
+      "sha256": "f38b3a6ec13bc8fc6793494bde3e8cc3004e004802ce7500fbf36aed79f6a254",
+      "bytes": 846940
+    },
+    {
+      "file": "SDK/README.md",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/luckfox-pico/824b817f889c2cbff1d48fcdb18ab494a68f69d1/README.md",
+      "sha256": "627809abab4ce13b6906e21d4186d40d4a46a18c5a4a592d689c0468fd08dd7b",
+      "bytes": 16897
+    },
+    {
+      "file": "SDK/rv1103g-luckfox-pico.dts",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/luckfox-pico/824b817f889c2cbff1d48fcdb18ab494a68f69d1/sysdrv/source/kernel/arch/arm/boot/dts/rv1103g-luckfox-pico.dts",
+      "sha256": "a575e93bf225402e374f2492ee8f3209dcb2ffd0ba9aa0f4dbf7a7980a6e26d6",
+      "bytes": 2844
+    },
+    {
+      "file": "SDK/rv1103-luckfox-pico-ipc.dtsi",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/luckfox-pico/824b817f889c2cbff1d48fcdb18ab494a68f69d1/sysdrv/source/kernel/arch/arm/boot/dts/rv1103-luckfox-pico-ipc.dtsi",
+      "sha256": "a828cbd610c6527d0d353342f7b84253085d11d17f0f640e99572afaa1ef30a0",
+      "bytes": 7771
+    },
+    {
+      "file": "Hardware/Rockchip-RV1103G-RV1106G-hardware-design-guide-CN.pdf",
+      "url": "https://raw.githubusercontent.com/DeciHD/rockchip_docs/3d9b6d9cf63c91fa0319f2593dcb11d6928d7d82/rv1103_rv1106/Rockchip_RV1103G_RV1106G_%E7%A1%AC%E4%BB%B6%E8%AE%BE%E8%AE%A1%E6%8C%87%E5%8D%97_V11_20220622.pdf",
+      "sha256": "09b8224a0ae877eaa37fbda23c75628931304875ebe0c6407af6dc588734f571",
+      "bytes": 4369871
+    },
+    {
+      "file": "Hardware/Pico-pinout.webp",
+      "sha256": "7f63407963636d46aea3b47741a1347b10812106350686e831c2638ffcc22eee",
+      "bytes": 129254,
+      "url": "https://wiki.luckfox.com/assets/images/LUCKFOX-PICO-GPIO-ee9379565038f7ffd81a635a4ce29f33.webp"
+    },
+    {
+      "file": "Hardware/Pico-product.webp",
+      "sha256": "f6a572514b10b21a1b32ad39a9b03d54a6dd3f573b0e523b55e808fa031aaaa9",
+      "bytes": 119616,
+      "url": "https://wiki.luckfox.com/img/RV1106/overview/RV1103/Luckfox-Pico.webp"
+    },
+    {
+      "file": "Hardware/archived/Pico-pub-sch.pdf",
+      "sha256": "84aafe49bac38880006da6d3783c119c55612c3d086bf27a06e494b793735905",
+      "bytes": 440578,
+      "url": "https://files.luckfox.com/wiki/Luckfox-Pico/PDF/Luckfox%20Pico_pub_sch.pdf"
+    },
+    {
+      "file": "Hardware/archived/Pico-SCH.pdf",
+      "sha256": "f38b3a6ec13bc8fc6793494bde3e8cc3004e004802ce7500fbf36aed79f6a254",
+      "bytes": 846940,
+      "url": "https://files.luckfox.com/wiki/Luckfox-Pico/PDF/SCH/Luckfox%20Pico.pdf"
+    },
+    {
+      "file": "Parts/MP1658.pdf",
+      "sha256": "91abd628d1689f3f01fe576ebe3c5f04ded3024273c2dcb4da18b37a2f413ee3",
+      "bytes": 834112,
+      "url": "https://cdn.promelec.ru/upload/items/2026/03/25/MP1658_MPS_.pdf"
+    },
+    {
+      "file": "Parts/W25N01KVxxxR.pdf",
+      "sha256": "73c024926817fc44320bb3da23a7a687bdae669fab0a7ab9a2031c667c7f4689",
+      "bytes": 2673393,
+      "url": "https://cdn.promelec.ru/upload/grab/datasheet.lcsc.com/lcsc/2504101957_Winbond-W25N01KVZEIR_C22472329.pdf"
+    },
+    {
+      "file": "Parts/MBR230LSFT1G.pdf",
+      "sha256": "6f5cdee43433b712655d88a333099a8e89a09b5231cca5a6949e90c7b9c9edbb",
+      "bytes": 233885,
+      "url": "https://www.onsemi.com/download/data-sheet/pdf/mbr230lsft1-d.pdf"
+    },
+    {
+      "file": "SDK/BoardConfig-SD_CARD-Buildroot-RV1103_Luckfox_Pico-IPC.mk",
+      "sha256": "beee9434ed4a1073784c4ab9d275147e3b3e18c77e8f0bc2e91fea55dac5602f",
+      "bytes": 3732,
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/luckfox-pico/824b817f889c2cbff1d48fcdb18ab494a68f69d1/project/cfg/BoardConfig_IPC/BoardConfig-SD_CARD-Buildroot-RV1103_Luckfox_Pico-IPC.mk"
+    },
+    {
+      "file": "SDK/rv1103.dtsi",
+      "sha256": "54a2d26f1657660d84bad1d4a17e710875f07cd0899968f776f9afc39a408fe4",
+      "bytes": 1099,
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/luckfox-pico/824b817f889c2cbff1d48fcdb18ab494a68f69d1/sysdrv/source/kernel/arch/arm/boot/dts/rv1103.dtsi"
+    },
+    {
+      "file": "SDK/rv1106-evb.dtsi",
+      "sha256": "c490b80189fdac4a812272fda9c7cf532d854c6369cb564fc80883c43d454926",
+      "bytes": 1307,
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/luckfox-pico/824b817f889c2cbff1d48fcdb18ab494a68f69d1/sysdrv/source/kernel/arch/arm/boot/dts/rv1106-evb.dtsi"
+    },
+    {
+      "file": "SDK/rv1106.dtsi",
+      "sha256": "d8b1e4f08b8b93480876c4281bbb78cbc9f28781b6b964ce77b4fad215031aa0",
+      "bytes": 42175,
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/luckfox-pico/824b817f889c2cbff1d48fcdb18ab494a68f69d1/sysdrv/source/kernel/arch/arm/boot/dts/rv1106.dtsi"
+    },
+    {
+      "file": "SDK/rv1106-pinctrl.dtsi",
+      "sha256": "9d9c57be3ea67ee41575e7f9170afec214d0485643a6874ab807b559209f2c67",
+      "bytes": 29636,
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/luckfox-pico/824b817f889c2cbff1d48fcdb18ab494a68f69d1/sysdrv/source/kernel/arch/arm/boot/dts/rv1106-pinctrl.dtsi"
+    },
+    {
+      "file": "Hardware/Pico.step",
+      "sha256": "4d2355d3ea06ffd33228ee05273571474eb535554cb0838eec45064360527383",
+      "bytes": 30121619,
+      "archive": "Hardware/3D Models/Luckfox-Pico-Step.zip",
+      "member": "Luckfox-Pico-Step/Luckfox Pico.step"
+    },
+    {
+      "file": "Hardware/Pico.dwg",
+      "sha256": "658e88d907a9136dc5d2339f997fd0bd9c60e94aba808bc59d32e3423f6bb5aa",
+      "bytes": 201713,
+      "archive": "Hardware/CAD/Luckfox-Pico-CAD.zip",
+      "member": "Luckfox-Pico-CAD/Luckfox Pico.DWG"
+    },
+    {
+      "file": "Hardware/Pico-placement.pdf",
+      "sha256": "63ff33c640aece6f01d8116586a89e88f50294f41b5a25e3ada07525ecb7241b",
+      "bytes": 184151,
+      "archive": "Hardware/Schematic/Luckfox-Pico-Bitmap.zip",
+      "member": "Luckfox-Pico-Bitmap/Luckfox Pico \u4f4d\u53f7\u56fe.pdf"
+    },
+    {
+      "file": "Parts/MP1605.pdf",
+      "bytes": 1294854,
+      "sha256": "9bbaabadfd3a68d13a48714e4e9b96053aa0743d96e201eacde3b86d9ea2e37d",
+      "url": "https://atta.szlcsc.com/upload/public/pdf/source/20240903/C655D8AE8F495500959FB2DE89BC3E7C.pdf"
+    }
+  ]
+}
