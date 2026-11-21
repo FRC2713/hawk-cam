@@ -454,6 +454,12 @@
       "bytes": 1294854,
       "sha256": "9bbaabadfd3a68d13a48714e4e9b96053aa0743d96e201eacde3b86d9ea2e37d",
       "url": "https://atta.szlcsc.com/upload/public/pdf/source/20240903/C655D8AE8F495500959FB2DE89BC3E7C.pdf"
+    },
+    {
+      "file": "Hardware/Schematic/Luckfox-Pico-Mini.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Hardware/Schematic/Luckfox-Pico-Mini.pdf",
+      "sha256": "1568b63fed745d8862a664c5f17ef00050481985488f6e1451845af0147f6c45",
+      "bytes": 777428
     }
   ]
 }

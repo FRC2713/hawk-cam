@@ -1,40 +1,30 @@
-# Original Luckfox Pico reference for rvcam
+# rvcam RV1103G1 schematic migration
 
-The replication target is the base **Luckfox Pico with RV1103G1**, integrated 64 MB DDR2, microSD boot, USB-C and a camera FPC. The existing BG2 design is preserved at git commit `134602f`. Use the four-page schematic from the pinned Luckfox repository as the drawing of record. The archived drawings are for revision comparison. [Luckfox variant comparison](https://wiki.luckfox.com/Luckfox-Pico/Luckfox-Pico-RV1103/) · [Official downloads](https://wiki.luckfox.com/Luckfox-Pico-RV1106/Downloads/)
+Use the **Luckfox Pico Mini schematic** as the electrical reference for the first prototype. The scope is schematic capture. Board outline, component placement and copper routing are rvcam design decisions. The original full-size Pico is available for physical comparison. The existing rvcam BG2 design is recorded at commit `134602f`. [Mini schematic](Hardware/Schematic/Luckfox-Pico-Mini.pdf)
 
-## Working references
+## Part selection
 
-| File | Use |
-|---|---|
-| [Original Pico schematic](Hardware/Schematic/Luckfox-Pico.pdf) | Sheet 1 covers SoC power, analog domains and microSD. Sheet 2 covers clock, flash option, headers, camera FPC, LED and recovery. Sheet 3 maps the remaining pin banks and CSI signals. Sheet 4 covers USB-C input and all three buck converters. |
-| [Placement drawing](Hardware/Pico-placement.pdf), [DWG](Hardware/Pico.dwg), [STEP](Hardware/Pico.step) | Top and bottom designators, mechanical drawing and assembled envelope. The original Pico members have been extracted from the manufacturer's multi-board archives. |
-| [Board pinout](Hardware/Pico-pinout.webp) and [product photo](Hardware/Pico-product.webp) | Cross-check the external pin numbering, connector positions and orientation against a reference unit. |
-| [Rockchip datasheet v1.5](Docs/datasheets/Rockchip_RV1103_Datasheet_V1.5-20251212.pdf), [package pin worksheet](RV1103G1-pins.csv), [Rockchip hardware guide, Chinese](Hardware/Rockchip-RV1103G-RV1106G-hardware-design-guide-CN.pdf) | Datasheet pp. 15–20 cover G1 ordering, QFN88 package and pins. The worksheet transcribes all 88 pins plus the grounded exposed pad from Table 2-1. Page 21 gives operating voltages. |
-| [Component datasheets](Parts/) | MP1605, MP1658, MBR230LSFT1G and W25N01KVxxxR. The latter identifies the flash drawn at U2. |
-| [SDK snapshot](SDK/), [English manuals](Docs/en/) and [supplementary Chinese guides](Docs/zh/) | Board configuration, device tree, GPIO, boot media, BSP, ISP and camera bring-up. The SDK directory contains selected source files. Use the full upstream SDK at the revision in the manifest to build. |
-| [Source manifest](sources.json) | Download URLs, Git revisions, byte sizes and SHA-256 values. Extracted mechanical and placement files identify their parent archive and member. |
+- Keep the selected **TF-01A microSD socket**, LCSC C91145. Map the Mini SD signals to the socket by pin function, including card detect, switch polarity and shell connections.
+- USB-C and similar connectors may be substituted with functionally suitable parts in stock at LCSC. At selection time record the manufacturer part number, LCSC C-number and stock check date. Verify contact numbering, USB orientation, CC pins, shell tabs and footprint against the selected datasheet.
+- Check the rvcam library first. When a selected part needs an LCSC symbol, footprint or 3D model, **ask the user to import it** with their script on the other machine. Give the reference designator, exact MPN, LCSC C-number and which model is missing.
+- Use the Mini processor pin assignments, voltage straps, enable timing and fitted options as the starting point. Confirm variant-specific flash population separately. Use the [RV1103G1 pin worksheet](RV1103G1-pins.csv) and [Rockchip datasheet](Docs/datasheets/Rockchip_RV1103_Datasheet_V1.5-20251212.pdf) when preparing the G1 symbol.
 
-## What to carry into the first prototype
+## Mini power supply
 
-| Circuit | Original Pico evidence | Action for the first capture |
-|---|---|---|
-| Processor | RV1103G1, QFN88 with exposed pad. The G1 and BG2 use different pin assignments. | Create a fresh G1 symbol from the worksheet and verify pad 1, exposed-pad numbering and land pattern against the G1 package drawing before assigning a footprint. |
-| Core | U5 MP1605GTF-Z. R30 = 43 kΩ and R34 = 100 kΩ give 0.858 V on the net named VDD_0V9. The SoC datasheet specifies 0.85 V minimum for CPU and logic. | Preserve the reference divider and sequence in the drawing. On the reference unit and first prototype, measure at the processor under camera load. Nominal margin above minimum is only 8 mV. |
-| DDR and 1.8 V domains | U6 MP1605GTF-Z generates 1.8 V for DDR2. Sheet 4 shows FB3 between VCC_DDR and VCC_1V8 with both 0 Ω and DNP annotations. | Establish how a working base Pico energizes VCC_1V8. Check unpowered continuity and actual FB3 population, then measure both rails at startup. Document any copper bridge or alternate feed before releasing a BOM. |
-| 3.3 V and input | U7 MP1658 supplies VCC_3V3. USB-C VBUS feeds VSYS through D1. Sheet 4 calls for core first, DDR/1.8 V second and 3.3 V third. | Copy enable straps, divider networks, CC pulldowns, grounds and USB detection. Check the L3 package against the physical unit: the drawing shows both “4.7uH 2520” and “SWPA6020S4R7MT”. |
-| Boot and flash | The original Pico SDK selects SD card. Sheet 2 depicts W25N01KVZEIR and directs the reader to the latest AVL for population. The FSPI pins also reach the header. | Preserve the optional circuit and straps in the capture. Use the base Pico assembly as the population reference. Establish boot from the vendor microSD image before adding an rvcam flash requirement. |
-| Camera, clocks and controls | Sheet 2 shows the 20-pin FPC H1, 24 MHz crystal Y1, GPIO LED and recovery key. The package pin list distinguishes both MIPI clock pairs. | Match FPC contact side, pin 1, CSI lane order/polarity, camera clock, I²C, reset, power and grounds end to end. Retain UART2 and USB recovery access for first boot. |
+The Mini uses one EA3036C at U4. Reuse rvcam's EA3036C symbol and footprint after checking pin mappings. Reconfigure the feedback and enable networks from the Mini drawing during schematic capture. The separate TLV62569 added for the BG2 design falls outside the Mini power circuit. [Mini schematic, lower right](Hardware/Schematic/Luckfox-Pico-Mini.pdf)
 
-## Evidence still needed for an exact physical copy
+| Channel | Mini output | Upper / lower feedback resistors | Calculated nominal |
+|---|---|---|---:|
+| LX1 | VCC_3V3 | R30 40.2 kΩ / R31 9.1 kΩ | 3.251 V |
+| LX2 | VDD_0V9 | R34 47 kΩ / R35 100 kΩ | 0.882 V |
+| LX3 | VCC_DDR, DDR2 | R36 200 kΩ / R38 100 kΩ | 1.800 V |
 
-I found the schematic, package drawings, STEP, DWG and two-sided component map. The published hardware archives inspected do not supply a routed PCB database, Gerber/drill set, layer stack, placement coordinates or a revision-matched fitted BOM/AVL. The drawings support a schematic reconstruction and external mechanical comparison. Inner-layer routing, exact land patterns, unspecified connector MPNs and assembly options remain open. Luckfox has also described the limits of its hardware release in its support forum. [Hardware repository](https://github.com/LuckfoxTECH/Luckfox-Pico-docs/tree/main/Hardware) · [Luckfox support discussion](https://forums.luckfox.com/viewtopic.php?t=1132)
+The schematic uses 0.6 V feedback on all three channels. FB3, the discrete link between VCC_DDR and VCC_1V8, carries both 0 Ω and DNP annotations. Trace this connection during capture and confirm Mini population or an alternate feed before finalizing the assembly.
 
-For an exact copy, obtain the same-revision fabrication and assembly package from Luckfox. A stock original Pico also provides a reference for board markings, top/bottom photos, populated options, connector mating direction, startup waveforms and firmware behavior. Record its PCB revision before comparing it with any archived schematic. Carry any unresolved differences explicitly into the first prototype review.
+## Physical check on the full-size Pico
 
-## Bring-up order for the later hardware change
+**Pending observation:** Is **FB3** fitted or are its two pads bare? With the component side up and USB-C at the top, find the large U1 processor below the microSD area. FB3 is in the row immediately above U1 near its upper-right corner, between FB1 on the left and C44 on the right. Record the observation as evidence for the full-size Pico. The Mini has its own assembly options. [Enlarged U1 placement detail](Hardware/Pico-U1-placement-detail.png) · [Full placement drawing, page 1](Hardware/Pico-placement.pdf)
 
-1. Capture the four schematic sheets with the original reference designators. Cross-check each IC pin and passive endpoint, including NC/DNP options, against the selected drawing and a matching assembled unit.
-2. Compare the outline, header pitch, hole locations, USB face, card insertion and FPC mating direction against the DWG, STEP and physical board. Establish the stackup and differential impedance targets before routing USB and MIPI.
-3. Prepare a microSD with the base Pico Buildroot image. Preserve the image version and checksum. The pinned SDK configuration is [BoardConfig-SD_CARD-Buildroot-RV1103_Luckfox_Pico-IPC.mk](SDK/BoardConfig-SD_CARD-Buildroot-RV1103_Luckfox_Pico-IPC.mk) and selects [rv1103g-luckfox-pico.dts](SDK/rv1103g-luckfox-pico.dts). [Vendor image archive](https://drive.google.com/drive/folders/1u_NjMInOKLcOb9zYSmoMiDgt_rQ0EnKV)
-4. Compare cold-start rail order, UART boot log, recognized memory, SD reads/writes, recovery enumeration, GPIO LED and a CSI frame capture on the stock board and the prototype. Measure input power with the same sensor, resolution, frame rate and encoder workload. At 5.0 V, the rvcam 2 W target corresponds to 400 mA at the input.
-5. Record the passing reference configuration in git before introducing rvcam-specific changes.
+## Other references
+
+The [original Pico schematic](Hardware/Schematic/Luckfox-Pico.pdf), original Pico mechanical drawings and base Pico SDK profile are comparison materials. For firmware bring-up select the Mini A or B configuration that matches the chosen boot medium and populated flash. Compare UART boot, SD, USB recovery, CSI capture and 5 V input power under the target camera workload. A 2 W budget corresponds to 400 mA at 5.0 V. The [source manifest](sources.json) records the downloaded references and revisions.
