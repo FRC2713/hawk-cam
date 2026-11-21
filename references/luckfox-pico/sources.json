@@ -460,6 +460,19 @@
       "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Hardware/Schematic/Luckfox-Pico-Mini.pdf",
       "sha256": "1568b63fed745d8862a664c5f17ef00050481985488f6e1451845af0147f6c45",
       "bytes": 777428
+    },
+    {
+      "file": "Hardware/Schematic/Luckfox-Pico-Plus.pdf",
+      "url": "https://raw.githubusercontent.com/LuckfoxTECH/Luckfox-Pico-docs/fbf6a2bc22ebe02125205cfbae431e5e15267dcf/Hardware/Schematic/Luckfox-Pico-Plus.pdf",
+      "sha256": "d8ba5f69360d764fbcc8a6c7d8005ccba2c72ef406ea4ee70683ac728ec573a6",
+      "bytes": 921335
+    },
+    {
+      "file": "Hardware/Pico-Plus-placement.pdf",
+      "archive": "Hardware/Schematic/Luckfox-Pico-Bitmap.zip",
+      "member": "Luckfox-Pico-Bitmap/Luckfox Pico Plus \u4f4d\u53f7\u56fe.pdf",
+      "sha256": "13fbb76017a3600927e59dbbf98a4ca4bc1df5c666b7afeb015dbd377c25b53f",
+      "bytes": 130615
     }
   ]
 }

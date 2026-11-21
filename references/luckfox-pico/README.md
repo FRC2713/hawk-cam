@@ -1,6 +1,6 @@
 # rvcam RV1103G1 schematic migration
 
-Use the **Luckfox Pico Mini schematic** as the electrical reference for the first prototype. The scope is schematic capture. Board outline, component placement and copper routing are rvcam design decisions. The original full-size Pico is available for physical comparison. The existing rvcam BG2 design is recorded at commit `134602f`. [Mini schematic](Hardware/Schematic/Luckfox-Pico-Mini.pdf)
+Use the **Luckfox Pico Mini schematic** as the electrical reference for the first prototype. The scope is schematic capture. Board outline, component placement and copper routing are rvcam design decisions. The available comparison board is a Luckfox Pico Plus. The existing rvcam BG2 design is recorded at commit `134602f`. [Mini schematic](Hardware/Schematic/Luckfox-Pico-Mini.pdf)
 
 ## Part selection
 
@@ -21,9 +21,9 @@ The Mini uses one EA3036C at U4. Reuse rvcam's EA3036C symbol and footprint afte
 
 The schematic uses 0.6 V feedback on all three channels. FB3, the discrete link between VCC_DDR and VCC_1V8, carries both 0 Ω and DNP annotations. Trace this connection during capture and confirm Mini population or an alternate feed before finalizing the assembly.
 
-## Physical check on the full-size Pico
+## Physical check on the Pico Plus
 
-**Pending observation:** Is **FB3** fitted or are its two pads bare? With the component side up and USB-C at the top, find the large U1 processor below the microSD area. FB3 is in the row immediately above U1 near its upper-right corner, between FB1 on the left and C44 on the right. Record the observation as evidence for the full-size Pico. The Mini has its own assembly options. [Enlarged U1 placement detail](Hardware/Pico-U1-placement-detail.png) · [Full placement drawing, page 1](Hardware/Pico-placement.pdf)
+**FB3 is populated on the inspected Pico Plus.** The board owner visually confirmed a component between FB1 and C44, above the upper-right corner of U1. Its value and the Mini assembly population remain unverified. [Enlarged U1 placement detail](Hardware/Pico-Plus-FB3.png) · [Full placement drawing, page 1](Hardware/Pico-Plus-placement.pdf)
 
 ## Other references
 
