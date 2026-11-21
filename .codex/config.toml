@@ -1,0 +1,11 @@
+[mcp_servers.kicad]
+command = 'C:\Program Files\nodejs\node.exe'
+args = ['C:\Users\wtoth\Src\KiCAD-MCP-Server\dist\index.js']
+cwd = 'C:\Users\wtoth\Src\KiCAD-MCP-Server'
+startup_timeout_sec = 60
+
+[mcp_servers.kicad.env]
+KICAD_PYTHON = 'C:\Program Files\KiCad\10.0\bin\python.exe'
+PYTHONPATH = 'C:\Program Files\KiCad\10.0\bin\Lib\site-packages'
+NODE_ENV = 'production'
+LOG_LEVEL = 'info'
