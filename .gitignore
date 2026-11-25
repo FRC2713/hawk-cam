@@ -20,7 +20,6 @@ _autosave-*
 *-save.kicad_pcb
 fp-info-cache
 ~*.lck
-\#auto_saved_files#
 
 # Netlist files (exported from Eeschema)
 *.net
@@ -32,6 +31,10 @@ fp-info-cache
 # Exported BOM files
 *.xml
 *.csv
+
+# Maintained BOM and processor pin reference
+!/bom/lcsc-passives.csv
+!/references/luckfox-pico/RV1103G1-pins.csv
 
 # Archived Backups (KiCad 6.0)
 **/*-backups/*.zip

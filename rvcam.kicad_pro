@@ -439,8 +439,48 @@
       "rvcam"
     ],
     [
-      "31ed7b2f-27b3-4bad-9569-5fedef82b5b9",
-      "Clocks and GPIO"
+      "7a85c3f8-08d7-5586-a7d7-e7544627a949",
+      "Processor"
+    ],
+    [
+      "832f0d4b-a5ce-522f-9450-4e73f56df502",
+      "Processor supplies"
+    ],
+    [
+      "9a4e4ffa-d691-5850-8a42-95446eb2f4b2",
+      "USB and input power"
+    ],
+    [
+      "3dd2fcdc-6545-5c48-aa55-8646591d34fd",
+      "PMIC input and sequencing"
+    ],
+    [
+      "8cc7d07f-c11c-52a4-807f-c2d8fc62887f",
+      "Buck converters"
+    ],
+    [
+      "53455778-2d2f-5810-a49c-67c0774cafab",
+      "Rail distribution"
+    ],
+    [
+      "a359e9b1-b20d-55cf-bd01-345083eb2f22",
+      "Storage"
+    ],
+    [
+      "ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c",
+      "Camera and Ethernet"
+    ],
+    [
+      "df43cce2-4372-5e67-9754-4eeddf1e0ee5",
+      "Expansion and LEDs"
+    ],
+    [
+      "b0588e04-4b8f-565c-a3f9-1dfdd85d5fe3",
+      "Clock and recovery"
+    ],
+    [
+      "d05a57d1-3b3b-5846-b388-7caeded1fc0c",
+      "Core and camera regulators"
     ]
   ],
   "text_variables": {},
