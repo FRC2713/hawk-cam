@@ -3,10 +3,67 @@
 # JLCPCB Standard assembly, rigid FR-4, 1 oz outer copper, green mask.
 # Board Setup supplies the common minima. See references/jlcpcb/README.md.
 
-# Preserve routing clearance and any stricter class assigned in the future.
+# These routing classes inherit Default's clearance. Limit the internal-land
+# allowance to their exact class sets so later, stricter net classes keep theirs.
 (rule "JLC SMD lands in the same footprint"
-    (condition "A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD' && A.Parent == B.Parent && A.hasExactNetclass('Default') && B.hasExactNetclass('Default')")
+    (condition "A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD' && A.Parent == B.Parent && (A.hasExactNetclass('Default') || A.hasExactNetclass('CSI_100ohm,Default') || A.hasExactNetclass('USB_90ohm,Default') || A.hasExactNetclass('FSPI_50ohm,Default') || A.hasExactNetclass('Power,Default')) && (B.hasExactNetclass('Default') || B.hasExactNetclass('CSI_100ohm,Default') || B.hasExactNetclass('USB_90ohm,Default') || B.hasExactNetclass('FSPI_50ohm,Default') || B.hasExactNetclass('Power,Default'))")
     (constraint clearance (min 0.15mm)))
+
+(rule "U1 and H1 track escape at 0.35 mm pitch"
+    (condition "A.Type == 'Pad' && (A.Reference == 'U1' || A.Reference == 'H1') && (B.Type == 'Track' || B.Type == 'Arc')")
+    (constraint clearance (min 0.15mm)))
+
+# JLC04161H-3313 outer microstrip, referenced to the adjacent ground plane.
+# The project net classes supply the routing widths and differential gap.
+(rule "Controlled impedance tracks on outer layers only"
+    (layer inner)
+    (condition "A.hasNetclass('CSI_100ohm') || A.hasNetclass('USB_90ohm') || A.hasNetclass('FSPI_50ohm')")
+    (constraint disallow track))
+
+(rule "Outer microstrip clearance to same-layer pours"
+    (layer outer)
+    (condition "A.Type == 'Zone' && (B.Type == 'Track' || B.Type == 'Arc') && (B.hasNetclass('CSI_100ohm') || B.hasNetclass('USB_90ohm') || B.hasNetclass('FSPI_50ohm'))")
+    (constraint clearance (min 0.50mm)))
+
+# Review parallel runs outside the 8 mil design gap +/- 1 mil. The width
+# and gap advisories describe CAD geometry; JLCPCB controls finished impedance.
+(rule "Review camera and USB coupled trace gap"
+    (layer outer)
+    (condition "A.hasNetclass('CSI_100ohm') || A.hasNetclass('USB_90ohm')")
+    (constraint diff_pair_gap (min 7mil) (opt 8mil) (max 9mil))
+    (severity warning))
+
+# Warn on a wrong CAD width on longer segments, including imported tracks.
+# A 5 um rounding allowance and short pin escapes are intentional.
+(rule "Review CSI trunk width"
+    (layer outer)
+    (condition "A.hasNetclass('CSI_100ohm') && (A.Width < 0.114mm || A.Width > 0.124mm)")
+    (constraint track_segment_length (max 1mm))
+    (severity warning))
+
+(rule "Review USB trunk width"
+    (layer outer)
+    (condition "A.hasNetclass('USB_90ohm') && (A.Width < 0.149mm || A.Width > 0.159mm)")
+    (constraint track_segment_length (max 1mm))
+    (severity warning))
+
+(rule "Review FSPI trunk width"
+    (layer outer)
+    (condition "A.hasNetclass('FSPI_50ohm') && (A.Width < 0.146mm || A.Width > 0.156mm)")
+    (constraint track_segment_length (max 1mm))
+    (severity warning))
+
+# Rockchip RV1103G hardware guide, sections 3.3.3 and 3.3.6.
+(rule "CSI P to N skew within each pair"
+    (condition "A.hasNetclass('CSI_100ohm')")
+    (constraint skew (max 24mil) (within_diff_pairs)))
+
+# Each USB net branches at the reversible connector. Check both J1 paths
+# individually after routing, even when this total-copper screen passes.
+(rule "Review USB total copper skew across both branches"
+    (condition "A.hasNetclass('USB_90ohm')")
+    (constraint skew (max 30mil) (within_diff_pairs))
+    (severity warning))
 
 (rule "JLC through vias only"
     (constraint disallow blind_via buried_via micro_via))

@@ -6,12 +6,12 @@ The [offline capability archive](capabilities-2026-11-26.zip) contains the full 
 
 ## Active KiCad rules
 
-The profile assumes rigid FR-4, 1 oz outer copper, green solder mask, CNC-routed edges and tented through vias. The placed board specifies four copper layers and 1.6 mm thickness. Select the production stackup and derive differential-pair dimensions from it before high-speed routing. JLCPCB offers controlled impedance on four or more layers. [Impedance calculator](https://jlcpcb.com/pcb-impedance-calculator)
+The routing profile uses **JLC04161H-3313**, a rigid four-layer FR-4 stack ordered at 1.6 mm nominal, with 1 oz outer copper, 0.5 oz inner copper, green solder mask, CNC-routed edges and tented through vias. Both outer signal layers are 0.0994 mm from their adjacent reference planes. The inner dielectric is 1.265 mm. Select this stack and controlled impedance when ordering. [JLCPCB stackup table](https://jlcpcb.com/impedance) · [Board stackup](../../rvcam.kicad_pcb)
 
 | Feature | Project setting in mm |
 | --- | --- |
 | Routing | 0.20 default trace width and clearance. Manufacturing floors of 0.10 for trace width, copper spacing and copper necks. Width presets of 0.10 and 0.15 for escape routing. |
-| SMD pads | 0.15 different-net pad clearance within the same footprint when both pads are in the Default net class. Inter-footprint copper and routes use their net-class clearance. Review the pad rule when assigning fine-pitch pins to additional net classes. |
+| SMD pads | 0.15 different-net land spacing within a footprint for the five project classes. At the two 0.35 mm pitch parts, U1 and H1, a track or arc may approach a pad to 0.15. Ordinary inter-footprint and trace-to-trace clearance is 0.20. |
 | Through vias | 0.60 diameter / 0.30 drill by default, 0.45 / 0.20 compact preset, 0.25 / 0.15 absolute minimum. Minimum radial ring 0.05. Smaller, potentially extra-cost drill options raise a warning. |
 | Component holes | Plated pad radial ring 0.18. Drill edge to foreign copper 0.20, plated pad hole to outer trace 0.28 and to inner copper 0.30. Round drill-to-drill spacing 0.20, raised to 0.45 between two footprint drills. |
 | Slots and NPTH | Round NPTH diameter 0.50. Plated slots in footprints must be at least 0.50 wide and twice as long as wide. Non-plated slots in footprints must be at least 1.00 wide. |
@@ -20,6 +20,34 @@ The profile assumes rigid FR-4, 1 oz outer copper, green solder mask, CNC-routed
 | Silkscreen | 1.00 text height, 0.15 text and graphic stroke, 0.15 clearance to exposed pads. |
 
 Board Setup holds the global constraints and router presets. The board file holds mask plotting settings. The custom rule file adds the checks for individual object types. The community rules and their pass/fail boards were a cross-check. The numerical limits here follow JLCPCB’s published tables. [Project settings](../../rvcam.kicad_pro) · [Custom rules](../../rvcam.kicad_dru) · [KiCad rule reference](https://docs.kicad.org/10.0/en/pcbnew/pcbnew.html#custom_design_rules) · [Community rules with tests](https://github.com/tinfever/KiCAD-Custom-DRC-Rules-for-JLCPCB-with-Unit-Tests)
+
+## Routing constraints
+
+Use F.Cu over ground on In1.Cu and B.Cu over ground on In2.Cu for the controlled signals. For both outside layers, JLCPCB’s calculator gives the following widths with the **non-coplanar** differential or single-ended model. To reproduce them, select rigid, four layers, 1.6 mm, 1 oz outer and 0.5 oz inner copper, then select the **JLC04161H-3313** result. Keep continuous ground under these routes and stitch the reference planes beside signal layer changes. [Impedance calculator](https://jlcpcb.com/pcb-impedance-calculator/) · [Calculator model and parameters](https://jlcpcb.com/help/article/user-guide-to-the-jlcpcb-impedance-calculator)
+
+| KiCad class | Assigned signals | Target | Calculator width | KiCad width / pair gap |
+| --- | --- | --- | ---: | --- |
+| `CSI_100ohm` | `MIPI_LVDS_CLK_P/N`, `MIPI_LVDS_D0_P/N`, `MIPI_LVDS_D1_P/N` | 100 Ω differential ±10% | 4.69 mil | 0.119 / 0.2032 mm |
+| `USB_90ohm` | `USB_P`, `USB_N` | 90 Ω differential ±10% | 6.05 mil | 0.154 / 0.2032 mm |
+| `FSPI_50ohm` | `FSPI_CLK_SOC`, `/Storage/FSPI_CLK`, `FSPI_CS0N`, `FSPI_D0`–`FSPI_D3` | 50 Ω single-ended ±10% | 5.94 mil | 0.151 mm |
+
+The three classes select 0.45/0.20 mm through vias. The `Power` class offers a 0.50 mm starting width on VBUS, VSYS_5V, VDD_0V9, VCC_3V3, VCC_DDR and VCC_1V8. Size supply trunks and pours for load and voltage drop and use the escape presets at fine-pitch pins. Camera MCLK, reset, I²C, oscillator pins and switch nodes retain their own routing needs. [Net classes and exact assignments](../../rvcam.kicad_pro)
+
+The custom rules keep controlled traces on the two modeled outer layers and pull same-layer pours back by 0.50 mm from them. Parallel pair gaps outside 7–9 mil raise a warning around the 8 mil target. A controlled segment longer than 1 mm raises a warning if its width differs from the selected width by more than 0.005 mm. These advisory bands allow short pad escapes and CAD rounding. The fabricator’s impedance tolerance applies to the finished board. [Custom rules](../../rvcam.kicad_dru)
+
+| Interface | Check after routing |
+| --- | --- |
+| Camera CSI | KiCad checks 24 mil (0.6096 mm) P/N skew separately for each pair. Compare each data pair with the clock pair to the tighter 42 mil (1.0668 mm) package-plus-PCB limit in Rockchip §3.3.6. The U1 footprint has no package flight lengths entered. Include those when available. |
+| USB | Check U1-19 → J1-A6 against U1-18 → J1-A7, then U1-19 → J1-B6 against U1-18 → J1-B7. Each orientation has a 30 mil (0.762 mm) P/N budget. KiCad’s whole-net skew warning sums the connector branches. Check the route through D1’s protected pads and its ground returns as well. |
+| SPI NAND | Compare each data and CS route with the sum of U1-33 → R13-1 and R13-2 → U2-6. Rockchip allows 300 mil (7.62 mm) to the clock. Group the two clock nets in Net Inspector to obtain their combined board length. |
+
+The project includes via height in length calculations. The physical reference-plane continuity and interface endpoint checks apply to hand-routed, scripted and imported copper. The SPECCTRA exporter carries class width, clearance and through-via settings. Run native KiCad DRC on any imported result to apply the project’s differential and custom rules. [Rockchip hardware guide, §§3.2–3.3](../luckfox-pico/Hardware/Rockchip-RV1103G-RV1106G-hardware-design-guide-CN.pdf) · [KiCad length and rule behavior](https://docs.kicad.org/10.0/en/pcbnew/pcbnew.html#custom_design_rules) · [KiCad 10.0.7 SPECCTRA exporter](https://github.com/KiCad/kicad-source-mirror/blob/10.0.7/pcbnew/specctra_import_export/specctra_export.cpp#L1694-L1775)
+
+For a machine-readable check on Windows, run this from the project directory. Compare the JSON arrays `violations`, `unconnected_items` and `schematic_parity` separately. The 2026-11-27 pre-routing run reported 335 open connections, zero other DRC errors, zero schematic parity issues and 300 warnings covering small lands, assembly edge distances and silkscreen. KiCad 10.0.7 caps the combined assertion findings at 199, so the individual pads and strokes listed can vary. The named JLCPCB warnings also confirm the custom rules loaded. [KiCad DRC reporting limits](https://github.com/KiCad/kicad-source-mirror/blob/10.0.7/pcbnew/drc/drc_engine.cpp)
+
+```powershell
+& "$env:ProgramFiles/KiCad/10.0/bin/kicad-cli.exe" pcb drc --format json --severity-all --schematic-parity --output "$env:TEMP/rvcam-drc.json" rvcam.kicad_pcb
+```
 
 ## Assembly checks
 
@@ -31,11 +59,11 @@ Board Setup holds the global constraints and router presets. The board file hold
 
 ## Footprint review
 
-The original footprint review used a 144-footprint test board that included TF1 and its protection arrays. The current carrier has 137 footprints. J1 still has four pad-to-hole clearance errors.
+The original footprint review used a 144-footprint test board that included TF1 and its protection arrays. The current carrier has 137 footprints.
 
 - **U7, 2.8 V camera regulator.** The onsemi NCP163ASN280T1G uses KiCad’s `Package_TO_SOT_SMD:SOT-23-5` footprint. Pins 1 and 3 connect to `VCC_3V3`, pin 2 to ground, and pin 5 to `CAM_VANA_2V8`. Pin 4 is open. The closest copper pads are 0.350 mm apart against the 0.150 mm rule. DRC flags eight 0.12 mm silkscreen strokes against the 0.15 mm minimum. [Onsemi pin table, p. 2](https://www.onsemi.com/pdf/datasheet/ncp163-d.pdf#page=2) · [JLCPCB C892208](https://jlcpcb.com/partdetail/onsemi-NCP163ASN280T1G/C892208)
 - **TF1, previous microSD revision.** The two plastic locating pegs now use 1.00 mm non-plated holes. The test board’s drill export places both holes in the NPTH file and DRC clears both former annular-ring errors. [Socket footprint](../../lib/rvlib.pretty/TF-SMD_TF-01A.kicad_mod)
-- **J1, USB-C receptacle.** GCT specifies two 0.65 mm locating holes on 5.78 mm centers and 0.60 × 1.15 mm ground lands on 6.40 mm centers. The assigned KiCad footprint follows those dimensions. A1/B12 share one physical land, and A12/B1 share the other. Each land is 0.1944 mm from its neighboring hole. A trial shortened only the hole-facing end of each ground land by 0.030 mm, giving 0.60 × 1.12 mm lands. The hole centers and the opposite ends of the lands stayed fixed. KiCad measured 0.2236 mm and cleared all four errors in that trial. The production schematic still uses the stock GCT footprint. [GCT recommended PCB layout, sheet 1](GCT-USB4105-drawing.pdf) · [GCT source](https://gct.co/files/drawings/usb4105.pdf) · [JLCPCB NPTH guidance](https://jlcpcb.com/blog/npth-design-guide)
+- **J1, USB-C receptacle.** The two 0.65 mm locating holes are on GCT’s 5.78 mm centers. A1/B12 share one ground land and A12/B1 share the other. The stock land pattern gives 0.1944 mm from each land to its hole. The project footprint shortens only the hole-facing end of those lands by 0.030 mm, within the drawing’s ±0.05 mm layout tolerance. The resulting lands measure 0.60 × 1.12 mm with 0.2236 mm drill-to-copper clearance. [Project footprint](../../lib/rvlib.pretty/USB4105-GF-A.kicad_mod) · [Upstream KiCad footprint](https://gitlab.com/kicad/libraries/kicad-footprints/-/blob/10.0.0/Connector_USB.pretty/USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.kicad_mod) · [KiCad library license](https://www.kicad.org/libraries/license/) · [GCT drawing, sheet 1](GCT-USB4105-drawing.pdf)
 
 ### Previous U7 X2SON footprint
 
@@ -47,10 +75,10 @@ The previous TPS7A2028PDQNR footprint used the same shape for copper, mask and p
 
 Hirose drawing EDC-363044-53-00 specifies 0.180 ±0.020 mm signal-land width at 0.350 mm pitch. That leaves 0.170 mm between adjacent pads. Widening to 0.250 mm would leave 0.100 mm, below JLCPCB’s 0.150 mm different-net pad spacing. Retain the specified width and flag it for JLCPCB DFM review. [Hirose drawing, sheet 1](../cam-5943-081clr/Hirose-BM28B0.6-30DS-53-drawing.pdf) · [JLCPCB land and spacing limits](https://jlcpcb.com/capabilities/pcb-capabilities)
 
-| H1 feature | Current library and board | Hirose nominal |
+| H1 feature | Project library and board | Hirose drawing |
 | --- | --- | --- |
-| 30 signal lands | 0.180 × 0.410 mm at Y = ±0.800 mm | 0.180 × 0.330 mm at Y = ±0.785 mm, from 1.900 mm outside span and 1.240 mm inside span |
-| Four end lands | 0.530 × 0.310 mm at X = ±3.160 mm, Y = ±0.740 mm | 0.530 × 0.310 mm at X = ±3.155 mm, Y = ±0.745 mm |
-| Stencil and center region | Paste follows the current lands. The footprint has no routing keepout. | Nominal paste apertures match the recommended lands, with an 80 µm stencil. The hatched center between the two rows is marked free of conductive traces. |
+| 30 signal lands | 0.180 × 0.330 mm at Y = ±0.785 mm | 1.900 mm outside span and 1.240 mm inside span |
+| Four end lands | 0.530 × 0.310 mm at X = ±3.155 mm, Y = ±0.745 mm | 6.310 mm center spacing and 1.180 mm inside span |
+| Stencil and center region | Paste matches the lands. A 5.780 × 1.180 mm footprint rule area excludes top traces, vias, pads and copper pours. | The drawing hatches the area inside the end lands. Nominal paste apertures match the recommended lands with an 80 µm stencil. |
 
-Before placement, bring the land lengths, row positions and paste apertures to Hirose’s nominal drawing and keep top copper out of the hatched center. A temporary board with the nominal lands retained the same pad numbers, nets and 0.170 mm pad spacing. Send the drawn apertures and local stencil thickness for assembly review. [Hirose drawing, sheets 1 and 3](../cam-5943-081clr/Hirose-BM28B0.6-30DS-53-drawing.pdf) · [JLCPCB connector listing](https://jlcpcb.com/partdetail/C3643247)
+The rule area moves with H1 and leaves its inner reference plane available. Review the drawn apertures and local stencil thickness at assembly. [Hirose drawing, sheets 1 and 3](../cam-5943-081clr/Hirose-BM28B0.6-30DS-53-drawing.pdf) · [JLCPCB connector listing](https://jlcpcb.com/partdetail/C3643247)
