@@ -6,7 +6,7 @@ The [offline capability archive](capabilities-2026-11-26.zip) contains the full 
 
 ## Active KiCad rules
 
-The profile assumes rigid FR-4, 1 oz outer copper, green solder mask, CNC-routed edges and tented through vias. The board currently specifies two copper layers and 1.6 mm thickness. The profile uses dimensions that also work on a conventional four-layer build. Select the production stackup and derive differential-pair dimensions from it before high-speed routing. JLCPCB offers controlled impedance on four or more layers. [Impedance calculator](https://jlcpcb.com/pcb-impedance-calculator)
+The profile assumes rigid FR-4, 1 oz outer copper, green solder mask, CNC-routed edges and tented through vias. The placed board specifies four copper layers and 1.6 mm thickness. Select the production stackup and derive differential-pair dimensions from it before high-speed routing. JLCPCB offers controlled impedance on four or more layers. [Impedance calculator](https://jlcpcb.com/pcb-impedance-calculator)
 
 | Feature | Project setting in mm |
 | --- | --- |

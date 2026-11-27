@@ -2,6 +2,14 @@
 
 The intended H1 module is the **STMicroelectronics CAM-5943-081CLR**, the 81° clear-filter promodule with a monochrome VD5943 sensor. Its 30-contact Hirose BM28B0.6-30DP/2-0.35V plug mates with the board's BM28B0.6-30DS/2-0.35V(53) receptacle, LCSC C3643247. The exported rvcam connections match ST's supplies, I²C, external clock, reset, and two CSI-2 data lanes in the orientation below. [ST module brief, Fig. 1 and Table 2](CAM-5943-081CLR-data-brief.pdf) · [Exact module schematic, Fig. 1](CAM-5943-081CLR-schematic.pdf) · [Hirose receptacle drawing, sheet 1](Hirose-BM28B0.6-30DS-53-drawing.pdf)
 
+## Placement on the carrier
+
+The four-layer carrier measures **29 × 32 mm**. With the camera facing the viewer and USB-C at the bottom, H1 is 14.5 mm from the left edge and 2.0 mm from the top. Its pin 1 is at the upper right. The flex extends down toward the board center, with the CSI contact row on the camera-head side, as on ST’s reference carrier. The microSD card enters from the right on the reverse side. [Carrier layout](../../rvcam.kicad_pcb) · [ST reference carrier Gerbers](https://www.st.com/resource/en/board_manufacturing_specification/steval-cam-m0i-gerber.zip)
+
+ST’s data brief gives an overall module envelope of **23.7 × 14.0 × 23.1 mm**, a **13.2 mm square head**, and a **14.0 mm lens diameter**. Table 2 gives **15.0 mm** from connector center to optical axis. The 81° STEP assembly puts the plug center **12.0 mm** from the lens axis. Both positions are 14.5 mm from the left edge. The STEP axis is 14.0 mm from the top, and the brief puts it at 17.0 mm. The board midpoint is 16.0 mm. Measure a production sample before fixing the enclosure aperture. [ST data brief, Table 2](CAM-5943-081CLR-data-brief.pdf#page=3) · [ST 81° module CAD](https://www.st.com/resource/en/cad_design_files/cam-5943-081clr-step.zip)
+
+The solid and dashed circles on `User.Drawings` mark the STEP and data-brief lens positions, respectively. Front-side component keepouts reserve the adhesive seat and flex across both positions. The 3D preview uses the exterior solids from ST’s STEP assembly, registered to the mated H1 connector. [Front and reverse placement views](carrier-placement.png) · [Camera model](../../lib/rvlib.3dshapes/CAM-5943-081CLR.stpz)
+
 ## Mating orientation and contact map
 
 The H1 preview uses the BM28-30DS receptacle STEP. Its body measures 7.85 × 1.70 × 0.60 mm, and its two rows of 15 contacts align with the copper pads at 0.35 mm pitch. In KiCad's default top view, the pin-1 silkscreen dot is at the lower left. ST's Figure 1 shows the mating plug on the flex. [Hirose drawing, sheet 1](Hirose-BM28B0.6-30DS-53-drawing.pdf) · [STEP source](https://github.com/esden/pretty-kicad-libs/blob/45ba41c83460b82b878cf880d11ae3a49012e644/packages3d/pkl_connectors.3dshapes/Hirose_BM28-30DS.stp) · [ST module photograph, Figure 1](CAM-5943-081CLR-data-brief.pdf#page=2)
