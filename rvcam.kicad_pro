@@ -687,15 +687,11 @@
     ],
     [
       "3dd2fcdc-6545-5c48-aa55-8646591d34fd",
-      "PMIC input and sequencing"
+      "PMIC and buck outputs"
     ],
     [
-      "8cc7d07f-c11c-52a4-807f-c2d8fc62887f",
-      "Buck converters"
-    ],
-    [
-      "53455778-2d2f-5810-a49c-67c0774cafab",
-      "Rail distribution"
+      "d05a57d1-3b3b-5846-b388-7caeded1fc0c",
+      "Core and camera regulators"
     ],
     [
       "a359e9b1-b20d-55cf-bd01-345083eb2f22",
@@ -707,15 +703,7 @@
     ],
     [
       "df43cce2-4372-5e67-9754-4eeddf1e0ee5",
-      "Debug and LEDs"
-    ],
-    [
-      "b0588e04-4b8f-565c-a3f9-1dfdd85d5fe3",
-      "Clock and recovery"
-    ],
-    [
-      "d05a57d1-3b3b-5846-b388-7caeded1fc0c",
-      "Core and camera regulators"
+      "Clock, recovery and debug"
     ]
   ],
   "text_variables": {},

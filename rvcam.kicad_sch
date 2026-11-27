@@ -10,7 +10,7 @@
 	(lib_symbols)
 	(text "CAM-5943-081CLR interface and CSI supply"
 		(exclude_from_sim no)
-		(at 146.24 101.59 0)
+		(at 146.24 116.83 0)
 		(effects
 			(font
 				(size 1.45 1.45)
@@ -21,7 +21,7 @@
 	)
 	(text "USB-C connector and controlled 5 V ramp"
 		(exclude_from_sim no)
-		(at 21.78 101.59 0)
+		(at 21.78 116.83 0)
 		(effects
 			(font
 				(size 1.45 1.45)
@@ -43,7 +43,7 @@
 	)
 	(text "p. 5"
 		(exclude_from_sim no)
-		(at 120.78 118.99 0)
+		(at 120.78 140.58 0)
 		(effects
 			(font
 				(size 1.5 1.5)
@@ -52,9 +52,9 @@
 		)
 		(uuid "27173f1d-0441-5e4d-9510-a16ec77188d2")
 	)
-	(text "Core, DDR, analog and I/O bypass"
+	(text "Core, DDR, analog bypass and I/O rail selection"
 		(exclude_from_sim no)
-		(at 21.78 76.19 0)
+		(at 21.78 85.08 0)
 		(effects
 			(font
 				(size 1.45 1.45)
@@ -63,9 +63,9 @@
 		)
 		(uuid "53ed97d7-a299-505e-9a64-d98fa134c1d8")
 	)
-	(text "EA3036C, input bypass and enables"
+	(text "EA3036C enables, feedback and output filters"
 		(exclude_from_sim no)
-		(at 21.78 126.99 0)
+		(at 21.78 148.58 0)
 		(effects
 			(font
 				(size 1.45 1.45)
@@ -74,20 +74,9 @@
 		)
 		(uuid "753545db-312d-5789-ba12-81968ff00a60")
 	)
-	(text "24 MHz crystal, recovery and ADC input"
+	(text "p. 7"
 		(exclude_from_sim no)
-		(at 146.24 152.39 0)
-		(effects
-			(font
-				(size 1.45 1.45)
-			)
-			(justify left bottom)
-		)
-		(uuid "76928dc7-0b06-5b5c-962e-0453f04456b8")
-	)
-	(text "p. 8"
-		(exclude_from_sim no)
-		(at 245.24 68.19 0)
+		(at 245.24 77.08 0)
 		(effects
 			(font
 				(size 1.5 1.5)
@@ -96,20 +85,9 @@
 		)
 		(uuid "776a4a5f-566a-5f32-b9d8-87f4f60480e0")
 	)
-	(text "1.8 V distribution, I/O selection and supply flags"
-		(exclude_from_sim no)
-		(at 146.24 50.79 0)
-		(effects
-			(font
-				(size 1.45 1.45)
-			)
-			(justify left bottom)
-		)
-		(uuid "7bdb7827-4ebd-5f5b-ae8b-3ffe3c6f1757")
-	)
 	(text "p. 3"
 		(exclude_from_sim no)
-		(at 120.78 68.19 0)
+		(at 120.78 77.08 0)
 		(effects
 			(font
 				(size 1.5 1.5)
@@ -118,20 +96,9 @@
 		)
 		(uuid "8233514b-5f72-5eec-a31f-d17b4d848634")
 	)
-	(text "p. 7"
-		(exclude_from_sim no)
-		(at 245.24 42.79 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-			)
-			(justify left bottom)
-		)
-		(uuid "82b38c9a-062d-5d6b-a3ce-b6a4989defba")
-	)
 	(text "p. 4"
 		(exclude_from_sim no)
-		(at 120.78 93.59 0)
+		(at 120.78 108.83 0)
 		(effects
 			(font
 				(size 1.5 1.5)
@@ -142,7 +109,7 @@
 	)
 	(text "RV1103G1 pinout"
 		(exclude_from_sim no)
-		(at 21.78 50.79 0)
+		(at 21.78 53.33 0)
 		(effects
 			(font
 				(size 1.45 1.45)
@@ -151,20 +118,9 @@
 		)
 		(uuid "a948ade6-c450-536b-b3a3-6748fe1b9023")
 	)
-	(text "p. 11"
-		(exclude_from_sim no)
-		(at 245.24 144.39 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-			)
-			(justify left bottom)
-		)
-		(uuid "aaee1f62-5067-5e19-9b44-816b24f2f213")
-	)
 	(text "p. 2"
 		(exclude_from_sim no)
-		(at 120.78 42.79 0)
+		(at 120.78 45.33 0)
 		(effects
 			(font
 				(size 1.5 1.5)
@@ -175,7 +131,7 @@
 	)
 	(text "Processor core buck and camera analog LDO"
 		(exclude_from_sim no)
-		(at 21.78 177.79 0)
+		(at 146.24 53.33 0)
 		(effects
 			(font
 				(size 1.45 1.45)
@@ -184,20 +140,9 @@
 		)
 		(uuid "bb9e323a-9315-4e3a-95d8-11c721803c97")
 	)
-	(text "p. 6"
-		(exclude_from_sim no)
-		(at 120.78 144.39 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-			)
-			(justify left bottom)
-		)
-		(uuid "be1d4a5c-2abc-5d00-9794-751b1860e9b2")
-	)
 	(text "SPI NAND and microSD"
 		(exclude_from_sim no)
-		(at 146.24 76.19 0)
+		(at 146.24 85.08 0)
 		(effects
 			(font
 				(size 1.45 1.45)
@@ -206,20 +151,9 @@
 		)
 		(uuid "c2036a12-5e6c-5510-84ab-a9ebc057e330")
 	)
-	(text "3.3 V, camera core and DDR outputs"
+	(text "Crystal, recovery switch, debug pads and LEDs"
 		(exclude_from_sim no)
-		(at 21.78 152.39 0)
-		(effects
-			(font
-				(size 1.45 1.45)
-			)
-			(justify left bottom)
-		)
-		(uuid "c3ef785f-743f-5bfd-8095-9cc4bc44b84b")
-	)
-	(text "UART and CPU debug pads, indicator LEDs"
-		(exclude_from_sim no)
-		(at 146.24 126.99 0)
+		(at 146.24 148.58 0)
 		(effects
 			(font
 				(size 1.45 1.45)
@@ -228,9 +162,9 @@
 		)
 		(uuid "dd233120-2704-5b6f-b98d-d9eb02e410d5")
 	)
-	(text "p. 10"
+	(text "p. 9"
 		(exclude_from_sim no)
-		(at 245.24 118.99 0)
+		(at 245.24 140.58 0)
 		(effects
 			(font
 				(size 1.5 1.5)
@@ -239,9 +173,9 @@
 		)
 		(uuid "e03f876e-7235-5d0e-b2e5-dfe6682f1b8c")
 	)
-	(text "p. 9"
+	(text "p. 8"
 		(exclude_from_sim no)
-		(at 245.24 93.59 0)
+		(at 245.24 108.83 0)
 		(effects
 			(font
 				(size 1.5 1.5)
@@ -250,9 +184,9 @@
 		)
 		(uuid "e647e1b5-7d3e-57ea-88e5-9605cc21a89a")
 	)
-	(text "p. 12"
+	(text "p. 6"
 		(exclude_from_sim no)
-		(at 120.78 169.79 0)
+		(at 245.24 45.33 0)
 		(effects
 			(font
 				(size 1.5 1.5)
@@ -262,7 +196,7 @@
 		(uuid "f278cc78-e766-4cd1-93e3-c2953469e145")
 	)
 	(sheet
-		(at 17.78 110.49)
+		(at 17.78 132.08)
 		(size 118.11 21.59)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -276,8 +210,8 @@
 			(color 0 0 0 0)
 		)
 		(uuid "3dd2fcdc-6545-5c48-aa55-8646591d34fd")
-		(property "Sheetname" "PMIC input and sequencing"
-			(at 21.78 117.49 0)
+		(property "Sheetname" "PMIC and buck outputs"
+			(at 21.78 139.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -288,7 +222,7 @@
 			)
 		)
 		(property "Sheetfile" "schematics/pmic.kicad_sch"
-			(at 17.78 132.49 0)
+			(at 17.78 154.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -307,52 +241,7 @@
 		)
 	)
 	(sheet
-		(at 142.24 34.29)
-		(size 118.11 21.59)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(stroke
-			(width 0.28)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "53455778-2d2f-5810-a49c-67c0774cafab")
-		(property "Sheetname" "Rail distribution"
-			(at 146.24 41.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2 2)
-				)
-				(justify left)
-			)
-		)
-		(property "Sheetfile" "schematics/distribution.kicad_sch"
-			(at 142.24 56.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "rvcam"
-				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33"
-					(page "7")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 17.78 34.29)
+		(at 17.78 36.83)
 		(size 118.11 21.59)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -367,7 +256,7 @@
 		)
 		(uuid "7a85c3f8-08d7-5586-a7d7-e7544627a949")
 		(property "Sheetname" "Processor"
-			(at 21.78 41.29 0)
+			(at 21.78 43.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -378,7 +267,7 @@
 			)
 		)
 		(property "Sheetfile" "schematics/processor.kicad_sch"
-			(at 17.78 56.29 0)
+			(at 17.78 58.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -397,7 +286,7 @@
 		)
 	)
 	(sheet
-		(at 17.78 59.69)
+		(at 17.78 68.58)
 		(size 118.11 21.59)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -412,7 +301,7 @@
 		)
 		(uuid "832f0d4b-a5ce-522f-9450-4e73f56df502")
 		(property "Sheetname" "Processor supplies"
-			(at 21.78 66.69 0)
+			(at 21.78 75.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -423,7 +312,7 @@
 			)
 		)
 		(property "Sheetfile" "schematics/bypass.kicad_sch"
-			(at 17.78 81.69 0)
+			(at 17.78 90.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -442,52 +331,7 @@
 		)
 	)
 	(sheet
-		(at 17.78 135.89)
-		(size 118.11 21.59)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(stroke
-			(width 0.28)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "8cc7d07f-c11c-52a4-807f-c2d8fc62887f")
-		(property "Sheetname" "Buck converters"
-			(at 21.78 142.89 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2 2)
-				)
-				(justify left)
-			)
-		)
-		(property "Sheetfile" "schematics/converters.kicad_sch"
-			(at 17.78 157.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "rvcam"
-				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33"
-					(page "6")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 17.78 85.09)
+		(at 17.78 100.33)
 		(size 118.11 21.59)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -502,7 +346,7 @@
 		)
 		(uuid "9a4e4ffa-d691-5850-8a42-95446eb2f4b2")
 		(property "Sheetname" "USB and input power"
-			(at 21.78 92.09 0)
+			(at 21.78 107.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -513,7 +357,7 @@
 			)
 		)
 		(property "Sheetfile" "schematics/usb-input.kicad_sch"
-			(at 17.78 107.09 0)
+			(at 17.78 122.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -532,7 +376,7 @@
 		)
 	)
 	(sheet
-		(at 142.24 59.69)
+		(at 142.24 68.58)
 		(size 118.11 21.59)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -547,7 +391,7 @@
 		)
 		(uuid "a359e9b1-b20d-55cf-bd01-345083eb2f22")
 		(property "Sheetname" "Storage"
-			(at 146.24 66.69 0)
+			(at 146.24 75.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -558,7 +402,7 @@
 			)
 		)
 		(property "Sheetfile" "schematics/storage.kicad_sch"
-			(at 142.24 81.69 0)
+			(at 142.24 90.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -571,58 +415,13 @@
 		(instances
 			(project "rvcam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33"
-					(page "8")
+					(page "7")
 				)
 			)
 		)
 	)
 	(sheet
-		(at 142.24 135.89)
-		(size 118.11 21.59)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(stroke
-			(width 0.28)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "b0588e04-4b8f-565c-a3f9-1dfdd85d5fe3")
-		(property "Sheetname" "Clock and recovery"
-			(at 146.24 142.89 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2 2)
-				)
-				(justify left)
-			)
-		)
-		(property "Sheetfile" "schematics/clock-recovery.kicad_sch"
-			(at 142.24 157.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "rvcam"
-				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33"
-					(page "11")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 17.78 161.29)
+		(at 142.24 36.83)
 		(size 118.11 21.59)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -637,7 +436,7 @@
 		)
 		(uuid "d05a57d1-3b3b-5846-b388-7caeded1fc0c")
 		(property "Sheetname" "Core and camera regulators"
-			(at 21.78 168.29 0)
+			(at 146.24 43.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -648,7 +447,7 @@
 			)
 		)
 		(property "Sheetfile" "schematics/core-camera-power.kicad_sch"
-			(at 17.78 183.29 0)
+			(at 142.24 58.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -661,13 +460,13 @@
 		(instances
 			(project "rvcam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33"
-					(page "12")
+					(page "6")
 				)
 			)
 		)
 	)
 	(sheet
-		(at 142.24 110.49)
+		(at 142.24 132.08)
 		(size 118.11 21.59)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -681,8 +480,8 @@
 			(color 0 0 0 0)
 		)
 		(uuid "df43cce2-4372-5e67-9754-4eeddf1e0ee5")
-		(property "Sheetname" "Debug and LEDs"
-			(at 146.24 117.49 0)
+		(property "Sheetname" "Clock, recovery and debug"
+			(at 146.24 139.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -693,7 +492,7 @@
 			)
 		)
 		(property "Sheetfile" "schematics/expansion.kicad_sch"
-			(at 142.24 132.49 0)
+			(at 142.24 154.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -706,13 +505,13 @@
 		(instances
 			(project "rvcam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33"
-					(page "10")
+					(page "9")
 				)
 			)
 		)
 	)
 	(sheet
-		(at 142.24 85.09)
+		(at 142.24 100.33)
 		(size 118.11 21.59)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -727,7 +526,7 @@
 		)
 		(uuid "ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c")
 		(property "Sheetname" "Camera"
-			(at 146.24 92.09 0)
+			(at 146.24 107.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -738,7 +537,7 @@
 			)
 		)
 		(property "Sheetfile" "schematics/camera.kicad_sch"
-			(at 142.24 107.09 0)
+			(at 142.24 122.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -751,7 +550,7 @@
 		(instances
 			(project "rvcam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33"
-					(page "9")
+					(page "8")
 				)
 			)
 		)
