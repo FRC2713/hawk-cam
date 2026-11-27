@@ -1,6 +1,6 @@
 # JLCPCB rules for rvcam
 
-Use **Standard PCB Assembly** for this revision. The schematic has 76 fitted 0201 parts and a 0.35 mm pitch RV1103G1. JLCPCB lists 01005 and 0.35 mm IC pitch for Standard, and 0402 and 0.40 mm for Economic. [Assembly capabilities](https://jlcpcb.com/capabilities/pcb-assembly-capabilities)
+Use **Standard PCB Assembly** for this revision. The schematic has 73 fitted 0201 parts and a 0.35 mm pitch RV1103G1. JLCPCB lists 01005 and 0.35 mm IC pitch for Standard, and 0402 and 0.40 mm for Economic. [Assembly capabilities](https://jlcpcb.com/capabilities/pcb-assembly-capabilities)
 
 The [offline capability archive](capabilities-2026-11-26.zip) contains the full rigid PCB, assembly and stencil tables, the package-spacing matrix, the manufacturer’s diagrams and the original source pages. Extract it and open `index.html`. The snapshot dates to 26 November 2026. [Rigid PCB capabilities](https://jlcpcb.com/capabilities/pcb-capabilities) · [Stencil capabilities](https://jlcpcb.com/capabilities/pcb-stencil-manufacturing) · [Assembly spacing](https://jlcpcb.com/help/article/minimum-spacing-for-smd-components)
 
@@ -31,10 +31,10 @@ Board Setup holds the global constraints and router presets. The board file hold
 
 ## Footprint review
 
-KiCad 10.0.7 checked all 144 assigned footprints on a temporary board with their schematic nets. Four fabrication errors remain at J1. The narrow-land warnings affect U1, U4, H1, D1, D3 and D4.
+The original footprint review used a 144-footprint test board that included TF1 and its protection arrays. The current carrier has 137 footprints. J1 still has four pad-to-hole clearance errors.
 
 - **U7, 2.8 V camera regulator.** The onsemi NCP163ASN280T1G uses KiCad’s `Package_TO_SOT_SMD:SOT-23-5` footprint. Pins 1 and 3 connect to `VCC_3V3`, pin 2 to ground, and pin 5 to `CAM_VANA_2V8`. Pin 4 is open. The closest copper pads are 0.350 mm apart against the 0.150 mm rule. DRC flags eight 0.12 mm silkscreen strokes against the 0.15 mm minimum. [Onsemi pin table, p. 2](https://www.onsemi.com/pdf/datasheet/ncp163-d.pdf#page=2) · [JLCPCB C892208](https://jlcpcb.com/partdetail/onsemi-NCP163ASN280T1G/C892208)
-- **TF1, microSD socket.** The two plastic locating pegs now use 1.00 mm non-plated holes. The test board’s drill export places both holes in the NPTH file and DRC clears both former annular-ring errors. [Socket footprint](../../lib/rvlib.pretty/TF-SMD_TF-01A.kicad_mod)
+- **TF1, previous microSD revision.** The two plastic locating pegs now use 1.00 mm non-plated holes. The test board’s drill export places both holes in the NPTH file and DRC clears both former annular-ring errors. [Socket footprint](../../lib/rvlib.pretty/TF-SMD_TF-01A.kicad_mod)
 - **J1, USB-C receptacle.** GCT specifies two 0.65 mm locating holes on 5.78 mm centers and 0.60 × 1.15 mm ground lands on 6.40 mm centers. The assigned KiCad footprint follows those dimensions. A1/B12 share one physical land, and A12/B1 share the other. Each land is 0.1944 mm from its neighboring hole. A trial shortened only the hole-facing end of each ground land by 0.030 mm, giving 0.60 × 1.12 mm lands. The hole centers and the opposite ends of the lands stayed fixed. KiCad measured 0.2236 mm and cleared all four errors in that trial. The production schematic still uses the stock GCT footprint. [GCT recommended PCB layout, sheet 1](GCT-USB4105-drawing.pdf) · [GCT source](https://gct.co/files/drawings/usb4105.pdf) · [JLCPCB NPTH guidance](https://jlcpcb.com/blog/npth-design-guide)
 
 ### Previous U7 X2SON footprint

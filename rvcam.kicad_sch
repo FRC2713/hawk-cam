@@ -140,7 +140,7 @@
 		)
 		(uuid "bb9e323a-9315-4e3a-95d8-11c721803c97")
 	)
-	(text "SPI NAND and microSD"
+	(text "SPI NAND boot flash"
 		(exclude_from_sim no)
 		(at 146.24 85.08 0)
 		(effects

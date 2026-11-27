@@ -1369,7 +1369,7 @@
 		)
 		(uuid "30f09439-c0e8-49b5-80aa-5c6482a6a452")
 	)
-	(text "CPU debug via SD pins   /   SDMMC_DET high"
+	(text "CPU SWD   /   U1 pin 8 pulled high internally"
 		(exclude_from_sim no)
 		(at 115.57 27.94 0)
 		(effects
@@ -2069,7 +2069,7 @@
 			)
 		)
 	)
-	(global_label "SDMMC_D3"
+	(global_label "CPU_SWDIO"
 		(shape passive)
 		(at 134.62 59.69 180)
 		(effects
@@ -2201,7 +2201,7 @@
 			)
 		)
 	)
-	(global_label "SDMMC_D2"
+	(global_label "CPU_SWCLK"
 		(shape passive)
 		(at 134.62 38.1 180)
 		(effects

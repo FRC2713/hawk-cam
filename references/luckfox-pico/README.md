@@ -6,7 +6,6 @@ Use the **Luckfox Pico Mini schematic** as the electrical reference for the firs
 
 The KiCad BOM preset `Purchasing by MPN` groups fitted parts by manufacturer part number, LCSC number, footprint and library symbol. The bare debug pads are excluded from the purchasing BOM. The purchasing CSV records the fitted reference designators and order quantities. [Passive BOM](../../bom/lcsc-passives.csv) · [Capacitor audit](../../bom/capacitor-audit.md)
 
-- Keep the selected **TF-01A microSD socket**, LCSC C91145. Map the Mini SD signals to the socket by pin function, including card detect, switch polarity and shell connections.
 - USB-C and similar connectors may be substituted with functionally suitable parts in stock at LCSC. At selection time record the manufacturer part number, LCSC C-number and stock check date. Verify contact numbering, USB orientation, CC pins, shell tabs and footprint against the selected datasheet.
 - Check the rvcam library first. When a selected part needs an LCSC symbol, footprint or 3D model, **ask the user to import it** with their script on the other machine. Give the reference designator, exact MPN, LCSC C-number and which model is missing.
 - Use the Mini processor pin assignments, voltage straps, enable timing and fitted options as the starting point. Confirm variant-specific flash population separately. Use the [RV1103G1 pin worksheet](RV1103G1-pins.csv) and [Rockchip datasheet](Docs/datasheets/Rockchip_RV1103_Datasheet_V1.5-20251212.pdf) when preparing the G1 symbol.
@@ -35,7 +34,7 @@ U1 pins 67–70 are open. Keep the GMAC disabled in the rvcam device tree. Pin 6
 
 ### Captured prototype
 
-rvcam fits U2 for Mini B. Mini A omits U2 and boots from TF1. R21 and C54 are DNP. R20 selects 3.3 V for VCCIO6. FB3 is fitted at 0 Ω on rvcam. The Mini drawing's net index shows no alternate onboard feed to VCC_1V8.
+rvcam boots from the W25N01KV SPI NAND at U2, as on the Mini B. R21 and C54 are DNP. R20 selects 3.3 V for VCCIO6. FB3 is fitted at 0 Ω on rvcam. The Mini drawing's net index shows no alternate onboard feed to VCC_1V8.
 
 | Fitted processor supply path | U1 pins |
 |---|---|
@@ -55,8 +54,6 @@ U1 pins 41 and 89 connect to ground. Before the USB input switch was added, the 
 
 J1 uses GCT USB4105-GF-A, C3020560. LCSC reported 8,794 in stock on 2026-11-21. The assigned KiCad footprint is the GCT USB4105-xx-A top-mount pattern. Both plug orientations share D+ and D−. Each CC has a 5.1 kΩ pulldown. The four VBUS contacts feed the U5 input circuit. The four ground contacts and shell are grounded. Both SBU contacts are open. [GCT drawing](https://datasheet.lcsc.com/datasheet/pdf/76718c6dacc0a6125953c12b5ebc82df.pdf?productCode=C3020560) · [LCSC listing](https://www.lcsc.com/product-detail/C3020560.html)
 
-TF1 pins 1–8 carry DAT2, DAT3, CMD, 3.3 V, CLK, GND, DAT0 and DAT1. Detect pin 9 reaches U1 pin 8 through R9 (100 Ω). Shell pads 10–13 are grounded. The HRO drawing omits the switch truth table. Continuity from pad 9 to the shell with the card removed and inserted remains a hardware check. [HRO TF-01A drawing](https://datasheet.lcsc.com/datasheet/pdf/7650eac21a54674b08ad4ba21e17fceb.pdf?productCode=C91145)
-
 H1 is the 30-contact Hirose BM28 camera receptacle (C3643247) for the CAM-5943-081CLR module. U4 LX2 supplies H1 pad 29 at 1.146 V. U7 supplies pad 1 at 2.8 V. FB3 feeds the 1.8 V I/O rail at pad 3. R46 holds camera reset low until the host drives it high after supplies and EXTCLK stabilize. The ST module schematic and VD5943 datasheet give the connector mapping, reset timing and host capacitor requirements. [CAM-5943-081CLR review and source drawings](../cam-5943-081clr/README.md)
 
 ### Programming and debug
@@ -73,10 +70,10 @@ Fit the XKB TS-1187A-B-A-B (LCSC C318884) at Key1. Place its top actuator under 
 | TP2 | Board TX | U1 pin 49, UART2_TX_M1 through R6 (100 Ω), to adapter RX |
 | TP3 | Board RX | U1 pin 50, UART2_RX_M1 through R7 (100 Ω), from adapter TX |
 | TP4 | VTREF | VCC_3V3, voltage sense for a probe |
-| TP5 | CPU SWCLK | U1 pin 14, JTAG_CPU_TCK_M0, shared with TF1 DAT2 |
-| TP6 | CPU SWDIO | U1 pin 13, JTAG_CPU_TMS_M0, shared with TF1 DAT3 |
+| TP5 | CPU SWCLK | U1 pin 14, JTAG_CPU_TCK_M0 (CPU_SWCLK) |
+| TP6 | CPU SWDIO | U1 pin 13, JTAG_CPU_TMS_M0 (CPU_SWDIO) |
 
-Use a 3.3 V logic-level USB-to-UART adapter at **115200 baud, 8N1, no flow control** for boot logs and the Linux console. Power through J1 and leave the adapter supply disconnected. For CPU halt and single-step, Rockchip documents an Arm DSTREAM probe in two-wire SWD mode. Remove the microSD card and verify SDMMC_DET (U1 pin 8) is high at startup to select the SD socket’s debug function. Keep TP5/TP6 close to the SD traces during layout. Verify serial output and probe attachment on first hardware. [Rockchip hardware guide, §§2.1.4–2.1.5 and 2.3.9](Hardware/Rockchip-RV1103G-RV1106G-hardware-design-guide-CN.pdf) · [RV1103G1 pin table](RV1103G1-pins.csv) · [Console configuration](SDK/rv1106.dtsi)
+Use a 3.3 V logic-level USB-to-UART adapter at **115200 baud, 8N1, no flow control** for boot logs and the Linux console. Power through J1 and leave the adapter supply disconnected. For CPU halt and single-step, Rockchip documents an Arm DSTREAM probe in two-wire SWD mode. U1 pin 8 (SDMMC_DET/GPIO3_A1_u) uses its internal pull-up to select debug at startup. TP5 and TP6 connect directly to the CPU debug pins. Verify serial output and probe attachment on first hardware. [Rockchip hardware guide, §§2.1.4–2.1.5 and 2.3.9](Hardware/Rockchip-RV1103G-RV1106G-hardware-design-guide-CN.pdf) · [RV1103G1 pin table](RV1103G1-pins.csv) · [Console configuration](SDK/rv1106.dtsi)
 
 ### USB input power
 
@@ -90,10 +87,6 @@ At 5 V the typical 10–90% rise time is 8.5 ms. Using nominal capacitance, char
 
 The Pico Mini reference schematic has a 51 kΩ / 100 kΩ divider. Its PDF net index lists only R26-1 and R28-2 on `USB_DET_IN`. The original Pico and Pico Plus also bring that node to P1-1. On rvcam, removing the USB cable removes operating power, so the divider was omitted. The Mini firmware selects USB peripheral mode and inherits `rockchip,vbus-always-on` for the OTG PHY. The two 5.1 kΩ CC pulldowns identify the board as a Type-C sink in either plug orientation. [Mini schematic](Hardware/Schematic/Luckfox-Pico-Mini.pdf) · [Pico schematic](Hardware/Schematic/Luckfox-Pico.pdf) · [Pico Plus schematic](Hardware/Schematic/Luckfox-Pico-Plus.pdf) · [RV1103 device tree](SDK/rv1103.dtsi) · [Mini device tree](https://github.com/LuckfoxTECH/luckfox-pico/blob/824b817f889c2cbff1d48fcdb18ab494a68f69d1/sysdrv/source/kernel/arch/arm/boot/dts/rv1103g-luckfox-pico-mini.dts#L51-L55)
 
-D1 and D2 protect the USB-C port. D3 and D4 protect the removable microSD socket. The ESD wiring note includes the connector pin assignments. [ESD parts and wiring](../esd/README.md)
+D1 and D2 protect the USB-C port. The ESD wiring note includes the connector pin assignments. [ESD parts and wiring](../esd/README.md)
 
-### microSD card detection at bring-up
-
-The pinned Mini Linux device tree sets `non-removable`, so the driver assumes a card is present. For removable media, drop that property in the rvcam device tree. With TF1 empty and then populated, measure pad 9 against the grounded shell. If insertion grounds pad 9, the native active-low SDMMC_DET pinmux with its pull-up can stay. If insertion opens pad 9, mux U1 pin 8 as GPIO3_A1 with a pull-up and specify `cd-gpios = <&gpio3 RK_PA1 GPIO_ACTIVE_HIGH>;` in the SDMMC node, replacing the native detect mux while retaining CLK, CMD and DAT0–3. The pinned driver's native CDETECT path tests for zero directly. Check SD boot separately if the bootloader uses card detect. [Mini Linux device tree](https://github.com/LuckfoxTECH/luckfox-pico/blob/824b817f889c2cbff1d48fcdb18ab494a68f69d1/sysdrv/source/kernel/arch/arm/boot/dts/rv1103g-luckfox-pico-mini.dts#L30-L46) · [MMC driver](https://github.com/LuckfoxTECH/luckfox-pico/blob/824b817f889c2cbff1d48fcdb18ab494a68f69d1/sysdrv/source/kernel/drivers/mmc/host/dw_mmc.c#L989-L1017)
-
-The [original Pico schematic](Hardware/Schematic/Luckfox-Pico.pdf), original Pico mechanical drawings and base Pico SDK profile are comparison materials. For firmware bring-up select the Mini A or B configuration that matches the chosen boot medium and populated flash. Compare UART boot, SD, USB recovery, CSI capture and 5 V input power under the target camera workload. A 2 W budget corresponds to 400 mA at 5.0 V. The [source manifest](sources.json) records the downloaded references and revisions.
+The [original Pico schematic](Hardware/Schematic/Luckfox-Pico.pdf), original Pico mechanical drawings and base Pico SDK profile are comparison materials. For rvcam firmware bring-up, use the Mini B SPI NAND configuration and disable the SDMMC host in the board device tree. Check UART boot, USB recovery, CSI capture and 5 V input power under the target camera workload. A 2 W budget corresponds to 400 mA at 5.0 V. The [source manifest](sources.json) records the downloaded references and revisions.
