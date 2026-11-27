@@ -1,0 +1,124 @@
+(version 1)
+
+# JLCPCB Standard assembly, rigid FR-4, 1 oz outer copper, green mask.
+# Board Setup supplies the common minima. See references/jlcpcb/README.md.
+
+# Preserve routing clearance and any stricter class assigned in the future.
+(rule "JLC SMD lands in the same footprint"
+    (condition "A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD' && A.Parent == B.Parent && A.hasExactNetclass('Default') && B.hasExactNetclass('Default')")
+    (constraint clearance (min 0.15mm)))
+
+(rule "JLC through vias only"
+    (constraint disallow blind_via buried_via micro_via))
+
+(rule "Review JLC small-via order option"
+    (condition "A.Type == 'Via' && A.Via_Type == 'Through'")
+    (constraint assertion "A.Hole > 0.25mm || (A.Hole >= 0.20mm && A.Diameter >= 0.45mm)")
+    (severity warning))
+
+(rule "JLC plated component hole ring"
+    (condition "A.Pad_Type == 'Through-hole'")
+    (constraint annular_width (min 0.18mm)))
+
+(rule "JLC component drill to component drill"
+    (condition "A.Type == 'Pad' && B.Type == 'Pad'")
+    (constraint hole_to_hole (min 0.45mm)))
+
+(rule "JLC plated component hole to outer track"
+    (layer outer)
+    (condition "A.Pad_Type == 'Through-hole' && (B.Type == 'Track' || B.Type == 'Arc')")
+    (constraint hole_clearance (min 0.28mm)))
+
+(rule "JLC plated component hole to inner copper"
+    (layer inner)
+    (condition "A.Pad_Type == 'Through-hole'")
+    (constraint hole_clearance (min 0.30mm)))
+
+(rule "JLC non-plated hole"
+    (condition "A.Pad_Type == 'NPTH, mechanical'")
+    (constraint hole_size (min 0.50mm)))
+
+(rule "JLC non-plated slot in a footprint"
+    (condition "A.Pad_Type == 'NPTH, mechanical' && A.Hole_Size_X != A.Hole_Size_Y")
+    (constraint hole_size (min 1.0mm)))
+
+(rule "JLC plated slot width"
+    (condition "A.Pad_Type == 'Through-hole' && A.Hole_Size_X != A.Hole_Size_Y")
+    (constraint hole_size (min 0.50mm)))
+
+(rule "JLC plated slot length at least twice its width"
+    (condition "A.Pad_Type == 'Through-hole' && A.Hole_Size_X != A.Hole_Size_Y")
+    (constraint assertion "A.Hole_Size_X >= 2 * A.Hole_Size_Y || A.Hole_Size_Y >= 2 * A.Hole_Size_X"))
+
+# The supplier gives a general land size and separate fine-pitch assembly
+# capabilities. Report vendor land patterns for DFM review without resizing them.
+(rule "JLC review SMD land below 0.25 mm"
+    (condition "A.Pad_Type == 'SMD' && A.Pad_Number != '' && A.Fabrication_Property != 'BGA pad' && (A.existsOnLayer('F.Paste') || A.existsOnLayer('B.Paste'))")
+    (constraint assertion "A.Size_X >= 0.25mm && A.Size_Y >= 0.25mm")
+    (severity warning))
+
+(rule "JLC silkscreen graphic stroke"
+    (condition "A.Type == 'Graphic' && (A.Layer == 'F.Silkscreen' || A.Layer == 'B.Silkscreen') && A.Line_Width > 0mm")
+    (constraint assertion "A.Line_Width >= 0.15mm")
+    (severity warning))
+
+# On a tented board a same-net via can also take solder from a land. This
+# 0.10 mm drill-edge margin is a project placement advisory.
+(rule "Review tented via near an SMD solder land"
+    (layer outer)
+    (condition "A.Type == 'Via' && B.Pad_Type == 'SMD' && (B.existsOnLayer('F.Paste') || B.existsOnLayer('B.Paste'))")
+    (constraint physical_hole_clearance (min 0.10mm))
+    (severity warning))
+
+# The assembly terms measure 2.5 mm from the package body. The courtyard
+# includes its assembly allowance, so confirm close results on the panel.
+(rule "JLC review component body near board edge"
+    (condition "A.Type == 'Footprint' && !A.Do_not_Populate && !A.Exclude_From_Position_Files && B.Layer == 'Edge.Cuts'")
+    (constraint physical_clearance (min 2.5mm))
+    (severity warning))
+
+# Exposed pad tips can govern placement. The JLC table also measures bodies,
+# which must be checked using the package drawing. Courtyard DRC stays active.
+# In the assigned KiCad libraries, 0?0? matches the 0201 through 0805 chips.
+# Later, more specific physical_clearance rules take precedence.
+(rule "JLC small chip to small chip land spacing"
+    (layer outer)
+    (condition "A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD' && A.Parent != B.Parent && !A.Do_not_Populate && !B.Do_not_Populate && A.Library_Link == '*_SMD:*_0?0?_*Metric' && B.Library_Link == '*_SMD:*_0?0?_*Metric'")
+    (constraint physical_clearance (min 0.15mm))
+    (severity warning))
+
+(rule "JLC 0603 or 0805 to small chip land spacing"
+    (layer outer)
+    (condition "A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD' && A.Parent != B.Parent && !A.Do_not_Populate && !B.Do_not_Populate && (A.Library_Link == '*_SMD:*_0603_*Metric' || A.Library_Link == '*_SMD:*_0805_*Metric') && B.Library_Link == '*_SMD:*_0?0?_*Metric'")
+    (constraint physical_clearance (min 0.18mm))
+    (severity warning))
+
+(rule "JLC 1206 to small chip land spacing"
+    (layer outer)
+    (condition "A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD' && A.Parent != B.Parent && !A.Do_not_Populate && !B.Do_not_Populate && A.Library_Link == '*_SMD:*_1206_*Metric' && B.Library_Link == '*_SMD:*_0?0?_*Metric'")
+    (constraint physical_clearance (min 0.25mm))
+    (severity warning))
+
+(rule "JLC 1206 to 1206 land spacing"
+    (layer outer)
+    (condition "A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD' && A.Parent != B.Parent && !A.Do_not_Populate && !B.Do_not_Populate && A.Library_Link == '*_SMD:*_1206_*Metric' && B.Library_Link == '*_SMD:*_1206_*Metric'")
+    (constraint physical_clearance (min 0.35mm))
+    (severity warning))
+
+(rule "JLC SOT to chip land spacing"
+    (layer outer)
+    (condition "A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD' && A.Parent != B.Parent && !A.Do_not_Populate && !B.Do_not_Populate && A.Library_Link == 'Package_TO_SOT_SMD:SOT-23*' && (B.Library_Link == '*_SMD:*_0?0?_*Metric' || B.Library_Link == '*_SMD:*_1206_*Metric')")
+    (constraint physical_clearance (min 0.20mm))
+    (severity warning))
+
+(rule "JLC SOT to SOT land spacing"
+    (layer outer)
+    (condition "A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD' && A.Parent != B.Parent && !A.Do_not_Populate && !B.Do_not_Populate && A.Library_Link == 'Package_TO_SOT_SMD:SOT-23*' && B.Library_Link == 'Package_TO_SOT_SMD:SOT-23*'")
+    (constraint physical_clearance (min 0.40mm))
+    (severity warning))
+
+(rule "JLC QFN to chip, SOT or QFN land spacing"
+    (layer outer)
+    (condition "A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD' && A.Parent != B.Parent && !A.Do_not_Populate && !B.Do_not_Populate && A.Library_Link == 'rvlib:*QFN-*' && (B.Library_Link == '*_SMD:*_0?0?_*Metric' || B.Library_Link == '*_SMD:*_1206_*Metric' || B.Library_Link == 'Package_TO_SOT_SMD:SOT-23*' || B.Library_Link == 'rvlib:*QFN-*')")
+    (constraint physical_clearance (min 1.0mm))
+    (severity warning))
