@@ -746,6 +746,12 @@
 		(uuid "e76b6cd0-3125-43b5-b12c-7dbb38f8160a")
 	)
 	(junction
+		(at 27.94 43.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0f29fab7-479f-4121-af24-bba8a68df681")
+	)
+	(junction
 		(at 66.04 43.18)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -764,36 +770,10 @@
 		(uuid "80506779-1538-4a1b-b853-9eaaa97aceab")
 	)
 	(junction
-		(at 27.94 43.18)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0f29fab7-479f-4121-af24-bba8a68df681")
-	)
-	(junction
 		(at 27.94 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e21c48e0-cb47-4ccd-915e-404c4a2271f0")
-	)
-	(wire
-		(pts
-			(xy 227.33 101.6) (xy 229.87 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0282d785-9f2a-4e96-869c-5bf795f232e0")
-	)
-	(wire
-		(pts
-			(xy 227.33 66.04) (xy 229.87 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "135ffd03-d789-4d72-bf0b-b9ffcd508044")
 	)
 	(wire
 		(pts
@@ -807,16 +787,6 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 83.82) (xy 229.87 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1fa53343-a33c-4a5c-85e6-da1a902d4372")
-	)
-	(wire
-		(pts
 			(xy 27.94 43.18) (xy 66.04 43.18)
 		)
 		(stroke
@@ -827,16 +797,6 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 48.26) (xy 176.53 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2a586841-c000-4298-a44d-27b6da9f8885")
-	)
-	(wire
-		(pts
 			(xy 66.04 46.99) (xy 66.04 43.18)
 		)
 		(stroke
@@ -844,16 +804,6 @@
 			(type default)
 		)
 		(uuid "35e9031c-c572-4cf9-a6d8-db0d6ba9618e")
-	)
-	(wire
-		(pts
-			(xy 173.99 66.04) (xy 176.53 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "457bb265-7f1b-40e3-bd34-a5395e8b75db")
 	)
 	(wire
 		(pts
@@ -877,26 +827,6 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 48.26) (xy 229.87 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "56eb5550-f269-4069-b7f7-2226b2b6c97e")
-	)
-	(wire
-		(pts
-			(xy 227.33 119.38) (xy 229.87 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5adcda57-265c-46df-b9ba-ab9223f0f58c")
-	)
-	(wire
-		(pts
 			(xy 66.04 91.44) (xy 104.14 91.44)
 		)
 		(stroke
@@ -914,16 +844,6 @@
 			(type default)
 		)
 		(uuid "76d6ec35-89bf-47ac-879d-70424cb6eee6")
-	)
-	(wire
-		(pts
-			(xy 173.99 83.82) (xy 176.53 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "79b2cea7-a6e7-4a4f-ba22-afa524f78ab5")
 	)
 	(wire
 		(pts
@@ -947,16 +867,6 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 119.38) (xy 176.53 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "859ba826-23a2-4cdc-82d0-9241b306b5cf")
-	)
-	(wire
-		(pts
 			(xy 27.94 102.87) (xy 27.94 106.68)
 		)
 		(stroke
@@ -967,7 +877,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 101.6) (xy 176.53 101.6)
+			(xy 27.94 91.44) (xy 20.32 91.44)
 		)
 		(stroke
 			(width 0)
@@ -1067,16 +977,6 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 137.16) (xy 176.53 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f5e95a1c-8714-4073-8d7f-bafc0afca402")
-	)
-	(wire
-		(pts
 			(xy 27.94 95.25) (xy 27.94 91.44)
 		)
 		(stroke
@@ -1084,204 +984,6 @@
 			(type default)
 		)
 		(uuid "fd746c2a-8cd3-4901-abd8-210eed80f5f2")
-	)
-	(global_label "VCC_1V8"
-		(shape passive)
-		(at 229.87 83.82 0)
-		(effects
-			(font
-				(size 1.08 1.08)
-			)
-			(justify left)
-		)
-		(uuid "051bd667-6d9e-451b-a88b-001a2b970256")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 229.87 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "VCCIO6"
-		(shape passive)
-		(at 176.53 101.6 0)
-		(effects
-			(font
-				(size 1.08 1.08)
-			)
-			(justify left)
-		)
-		(uuid "06591127-a1da-4d24-9ce0-d01f7f21aaf0")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 176.53 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "OTP_ETH_TSADC_1V8"
-		(shape passive)
-		(at 229.87 119.38 0)
-		(effects
-			(font
-				(size 1.08 1.08)
-			)
-			(justify left)
-		)
-		(uuid "0cd82bc5-6bef-44b8-8de9-d0bb55231348")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 229.87 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "VDD_0V9"
-		(shape passive)
-		(at 229.87 66.04 0)
-		(effects
-			(font
-				(size 1.08 1.08)
-			)
-			(justify left)
-		)
-		(uuid "1e3f7cbb-57f0-4522-9104-1944ca61e828")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 229.87 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "VCC1V8_CODEC"
-		(shape passive)
-		(at 176.53 119.38 0)
-		(effects
-			(font
-				(size 1.08 1.08)
-			)
-			(justify left)
-		)
-		(uuid "44738998-256c-4c35-a448-3a2abb432a9a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 176.53 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "AVDD1V8_USB"
-		(shape passive)
-		(at 229.87 101.6 0)
-		(effects
-			(font
-				(size 1.08 1.08)
-			)
-			(justify left)
-		)
-		(uuid "501c8e4f-d2c6-4d1e-9f17-3c94c373ed2d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 229.87 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "MIPI_CSI_AVDD_1V8"
-		(shape passive)
-		(at 176.53 137.16 0)
-		(effects
-			(font
-				(size 1.08 1.08)
-			)
-			(justify left)
-		)
-		(uuid "696287a7-a7b8-4785-baa3-1e27309ead3b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 176.53 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "VBUS"
-		(shape passive)
-		(at 176.53 48.26 0)
-		(effects
-			(font
-				(size 1.08 1.08)
-			)
-			(justify left)
-		)
-		(uuid "9b1aa037-0d85-4373-a0ec-8e0321670f95")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 176.53 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "VCC_DDR"
-		(shape passive)
-		(at 176.53 83.82 0)
-		(effects
-			(font
-				(size 1.08 1.08)
-			)
-			(justify left)
-		)
-		(uuid "a7a4d51d-7eca-47fb-b578-199aa587e0fa")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 176.53 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -1353,84 +1055,6 @@
 			(project "rvcam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/53455778-2d2f-5810-a49c-67c0774cafab"
 					(reference "#PWR0036")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 173.99 48.26 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "28422d01-c9e4-4705-bbf6-3ee428f37a2b")
-		(property "Reference" "#FLG0101"
-			(at 173.99 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 173.99 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 173.99 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 173.99 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 173.99 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "44e02afd-4a76-4732-8ff2-9141ed53e744")
-		)
-		(instances
-			(project "rvcam"
-				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/53455778-2d2f-5810-a49c-67c0774cafab"
-					(reference "#FLG0101")
 					(unit 1)
 				)
 			)
@@ -1607,85 +1231,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 173.99 83.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2cd6fae1-3d4f-496e-bd48-ee050ce1516c")
-		(property "Reference" "#FLG0105"
-			(at 173.99 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 173.99 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 173.99 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 173.99 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 173.99 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4939b3b3-da78-4cf1-a9ab-a837e77ec378")
-		)
-		(instances
-			(project "rvcam"
-				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/53455778-2d2f-5810-a49c-67c0774cafab"
-					(reference "#FLG0105")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 173.99 101.6 0)
+		(at 20.32 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1695,7 +1241,7 @@
 		(dnp no)
 		(uuid "2d5d9059-459b-4ddc-adb3-087687e214d7")
 		(property "Reference" "#FLG0107"
-			(at 173.99 101.6 0)
+			(at 20.32 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1706,7 +1252,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 173.99 101.6 0)
+			(at 20.32 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1717,7 +1263,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 173.99 101.6 0)
+			(at 20.32 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1728,7 +1274,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 173.99 101.6 0)
+			(at 20.32 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1739,7 +1285,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 173.99 101.6 0)
+			(at 20.32 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2069,84 +1615,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 227.33 48.26 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "57ad90e4-65dc-4ab9-8a51-4941245884f1")
-		(property "Reference" "#FLG0102"
-			(at 227.33 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 227.33 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 227.33 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 227.33 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 227.33 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "67324259-c741-4b78-95e6-ae74ca689b1b")
-		)
-		(instances
-			(project "rvcam"
-				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/53455778-2d2f-5810-a49c-67c0774cafab"
-					(reference "#FLG0102")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:VCC")
 		(at 76.2 106.68 0)
 		(unit 1)
@@ -2215,162 +1683,6 @@
 			(project "rvcam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/53455778-2d2f-5810-a49c-67c0774cafab"
 					(reference "#PWR0039")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 173.99 119.38 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6d72b856-ff35-4cec-86c8-44f6670c5f96")
-		(property "Reference" "#FLG0109"
-			(at 173.99 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 173.99 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 173.99 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 173.99 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 173.99 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "54cad197-286c-4c7b-9995-24dd7ab2a1ce")
-		)
-		(instances
-			(project "rvcam"
-				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/53455778-2d2f-5810-a49c-67c0774cafab"
-					(reference "#FLG0109")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 227.33 66.04 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6de753c9-2154-40bf-89c3-ddd03ae9d563")
-		(property "Reference" "#FLG0104"
-			(at 227.33 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 227.33 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 227.33 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 227.33 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 227.33 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "95ba5ad5-3a62-4d10-b729-83d19b853304")
-		)
-		(instances
-			(project "rvcam"
-				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/53455778-2d2f-5810-a49c-67c0774cafab"
-					(reference "#FLG0104")
 					(unit 1)
 				)
 			)
@@ -2535,162 +1847,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 227.33 119.38 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7277e2f7-d3b5-4aff-805c-998534b7146b")
-		(property "Reference" "#FLG0110"
-			(at 227.33 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 227.33 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 227.33 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 227.33 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 227.33 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6966f3dc-4787-4c35-bc2d-6ba5d049cb33")
-		)
-		(instances
-			(project "rvcam"
-				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/53455778-2d2f-5810-a49c-67c0774cafab"
-					(reference "#FLG0110")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 173.99 66.04 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7b863a9f-d173-458c-9730-e39f73b33805")
-		(property "Reference" "#FLG0103"
-			(at 173.99 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 173.99 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 173.99 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 173.99 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 173.99 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1fedc092-a29f-4dc3-84fc-8cd7e2dd5e36")
-		)
-		(instances
-			(project "rvcam"
-				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/53455778-2d2f-5810-a49c-67c0774cafab"
-					(reference "#FLG0103")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:VCC")
 		(at 27.94 43.18 0)
 		(unit 1)
@@ -2759,84 +1915,6 @@
 			(project "rvcam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/53455778-2d2f-5810-a49c-67c0774cafab"
 					(reference "#PWR0040")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 227.33 83.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8ce02041-4661-4fcd-8411-ac71c6d53c71")
-		(property "Reference" "#FLG0106"
-			(at 227.33 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 227.33 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 227.33 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 227.33 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 227.33 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "98cf1fa4-18ff-4a85-90e0-18e36a4990e6")
-		)
-		(instances
-			(project "rvcam"
-				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/53455778-2d2f-5810-a49c-67c0774cafab"
-					(reference "#FLG0106")
 					(unit 1)
 				)
 			)
@@ -3017,84 +2095,6 @@
 			(project "rvcam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/53455778-2d2f-5810-a49c-67c0774cafab"
 					(reference "R21")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 227.33 101.6 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a26a6eb8-db00-46a8-a3fe-ac6512391f51")
-		(property "Reference" "#FLG0108"
-			(at 227.33 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 227.33 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 227.33 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 227.33 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 227.33 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4e0c5e33-5b4f-4ef0-8af1-13a900828314")
-		)
-		(instances
-			(project "rvcam"
-				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/53455778-2d2f-5810-a49c-67c0774cafab"
-					(reference "#FLG0108")
 					(unit 1)
 				)
 			)
@@ -3429,84 +2429,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 173.99 137.16 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e00fe796-fc58-46e1-9085-24b8d59dfccd")
-		(property "Reference" "#FLG0111"
-			(at 173.99 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 173.99 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 173.99 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 173.99 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 173.99 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ecf7cc45-28d7-42f8-ae2a-450f22ffa76a")
-		)
-		(instances
-			(project "rvcam"
-				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/53455778-2d2f-5810-a49c-67c0774cafab"
-					(reference "#FLG0111")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 66.04 50.8 0)
 		(unit 1)
@@ -3663,17 +2585,5 @@
 				)
 			)
 		)
-	)
-	(symbol (lib_id "power:VCC") (at 176.53 66.04 0) (unit 1) (in_bom yes) (on_board yes) (uuid "efe6b42b-3b8b-4689-8ae9-8f0ae8f48b5d")
-		(property "Reference" "#PWR0074" (at 176.53 66.04 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Value" "VCC_3V3" (at 176.53 61.595 0)  (effects (font (size 1.27 1.27))))
-		(pin "1" (uuid "85ebb047-35a4-4a3d-a4ce-3bf071c8a312"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/53455778-2d2f-5810-a49c-67c0774cafab" (reference "#PWR0074") (unit 1))))
-	)
-	(symbol (lib_id "power:GND") (at 229.87 48.26 0) (unit 1) (in_bom yes) (on_board yes) (uuid "98111a62-9531-42c3-800a-48c9685d1cc5")
-		(property "Reference" "#PWR0075" (at 229.87 48.26 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Value" "GND" (at 229.87 52.705 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(pin "1" (uuid "d2f65620-1336-49a2-9327-1bb0a57c469a"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/53455778-2d2f-5810-a49c-67c0774cafab" (reference "#PWR0075") (unit 1))))
 	)
 )

@@ -8,145 +8,6 @@
 		(title "rvcam - Debug and LEDs")
 	)
 	(lib_symbols
-		(symbol "power:VCC"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "VCC"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"VCC\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "VCC_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "VCC_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Connector:TestPoint"
 			(pin_numbers
 				(hide yes)
@@ -726,6 +587,145 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:VCC"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "VCC"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"VCC\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "VCC_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "VCC_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(rectangle
 		(start 15.24 114.3)
@@ -753,6 +753,28 @@
 		)
 		(uuid "f24754f5-2fc3-5ce9-81d9-2eb92d3963ef")
 	)
+	(text "UART2_M1   /   3.3 V, 115200 8N1"
+		(exclude_from_sim no)
+		(at 35 29 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left bottom)
+		)
+		(uuid "30f09439-c0e8-49b5-80aa-5c6482a6a452")
+	)
+	(text "CPU debug via SD pins   /   SDMMC_DET high"
+		(exclude_from_sim no)
+		(at 173 29 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left bottom)
+		)
+		(uuid "67fb155a-e43f-4780-a02d-cfca4fa02cd0")
+	)
 	(text "Activity and user LEDs"
 		(exclude_from_sim no)
 		(at 20.32 121.92 0)
@@ -774,6 +796,27 @@
 			(justify left bottom)
 		)
 		(uuid "ddb04a27-c2ac-4341-95c4-08310aae9be3")
+	)
+	(text "VTREF is a sense output. Power the board from J1."
+		(exclude_from_sim no)
+		(at 160 98 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left bottom)
+		)
+		(uuid "e83da9e7-f083-4cc9-ad4f-2bdf9c1aa225")
+	)
+	(wire
+		(pts
+			(xy 100.33 41.91) (xy 129.54 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1975f176-4020-4822-ae20-9b10df35cd9f")
 	)
 	(wire
 		(pts
@@ -804,6 +847,16 @@
 			(type default)
 		)
 		(uuid "413caea7-b26b-44d8-81b0-4321016ee7da")
+	)
+	(wire
+		(pts
+			(xy 100.33 72.39) (xy 129.54 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4bfee98b-c093-481c-898a-46309466cbd2")
 	)
 	(wire
 		(pts
@@ -855,6 +908,46 @@
 		)
 		(uuid "8fc9d30c-93ae-4eaa-b01b-a19e3b600b28")
 	)
+	(wire
+		(pts
+			(xy 69.85 99.06) (xy 69.85 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98faa80e-f7ee-4885-837f-c020f91c49e5")
+	)
+	(wire
+		(pts
+			(xy 110.49 97.79) (xy 129.54 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d932c3c-f430-4b91-aa19-9acc138875a9")
+	)
+	(wire
+		(pts
+			(xy 205.74 41.91) (xy 224.79 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b97b2643-b7d2-4452-8e88-ebe7d98686ca")
+	)
+	(wire
+		(pts
+			(xy 205.74 72.39) (xy 224.79 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d281be51-93e9-4940-9e36-f5a9f4626a1e")
+	)
 	(label "NetLED1_A"
 		(at 96.52 144.78 0)
 		(effects
@@ -874,6 +967,26 @@
 			(justify left bottom)
 		)
 		(uuid "6002b458-3888-4b2c-a69d-0e1dc98dfd1b")
+	)
+	(label "UART2_TX"
+		(at 105.41 41.91 0)
+		(effects
+			(font
+				(size 1.15 1.15)
+			)
+			(justify left bottom)
+		)
+		(uuid "bca5b39d-0fe0-4029-bb36-0a6f1e1bb2c8")
+	)
+	(label "UART2_RX"
+		(at 105.41 72.39 0)
+		(effects
+			(font
+				(size 1.15 1.15)
+			)
+			(justify left bottom)
+		)
+		(uuid "ddf34e70-f535-474e-86e1-731c9fe7e516")
 	)
 	(global_label "UART2_RX_SOC"
 		(shape passive)
@@ -919,6 +1032,28 @@
 			)
 		)
 	)
+	(global_label "SDMMC_D3"
+		(shape passive)
+		(at 205.74 72.39 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "68bf0538-0561-4e60-8974-94e450e8ebbd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 205.74 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "GPIO1_A2_D"
 		(shape passive)
 		(at 39.37 168.91 180)
@@ -953,6 +1088,28 @@
 		(uuid "e527556d-7d3b-4486-b111-d4180e0c3bca")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 44.45 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SDMMC_D2"
+		(shape passive)
+		(at 205.74 41.91 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "e6dfd8c0-263c-43cd-adda-b7bc0317f01e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 205.74 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1033,6 +1190,80 @@
 			(project "rvcam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5"
 					(reference "#PWR0056")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 224.79 72.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "2f637129-a499-4e54-a73c-f82317106e20")
+		(property "Reference" "TP6"
+			(at 224.79 64.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SWDIO"
+			(at 224.79 66.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 224.79 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 224.79 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 224.79 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "57f12f0a-a42f-4c95-b1d5-465b38e266c8")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5"
+					(reference "TP6")
 					(unit 1)
 				)
 			)
@@ -1189,6 +1420,80 @@
 			(project "rvcam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5"
 					(reference "R15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 129.54 97.79 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "665a9186-22b4-4334-972d-b0dba3e9e6d0")
+		(property "Reference" "TP4"
+			(at 129.54 89.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VTREF"
+			(at 129.54 92.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 129.54 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 129.54 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8ea580c9-f73a-4a0f-9dfc-b083a90831cc")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5"
+					(reference "TP4")
 					(unit 1)
 				)
 			)
@@ -1604,6 +1909,228 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 224.79 41.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "959a09ac-f8e1-46ff-bee6-673aca07c86f")
+		(property "Reference" "TP5"
+			(at 224.79 33.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SWCLK"
+			(at 224.79 36.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 224.79 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 224.79 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 224.79 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2fdf1759-a59d-43af-af06-d629f7ca6624")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5"
+					(reference "TP5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 129.54 72.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "a371f740-e858-429f-bc0b-c0f47539bf31")
+		(property "Reference" "TP3"
+			(at 129.54 64.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BOARD_RX"
+			(at 129.54 66.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 129.54 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 129.54 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ff3d1159-aa20-4f66-875d-c9a2c4b6947e")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5"
+					(reference "TP3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 69.85 97.79 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "ae5e40c4-4c1d-41cb-88ba-2c9fea28a7f2")
+		(property "Reference" "TP1"
+			(at 69.85 89.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 69.85 92.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 69.85 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 69.85 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 69.85 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e5b6c098-f0eb-43be-b7b5-6300876176f4")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5"
+					(reference "TP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:LED")
 		(at 132.08 144.78 180)
 		(unit 1)
@@ -1776,6 +2303,229 @@
 			(project "rvcam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5"
 					(reference "LED1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 110.49 97.79 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b3cfb072-f24a-4faf-a7a6-424127eadfec")
+		(property "Reference" "#PWR0103"
+			(at 110.49 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VCC_3V3"
+			(at 110.49 93.345 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 110.49 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 110.49 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 110.49 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d6adba53-fca8-4eb6-9c55-02c05da529ad")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5"
+					(reference "#PWR0103")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 69.85 99.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b708717b-7f40-41a2-b644-905f9436d5fe")
+		(property "Reference" "#PWR0102"
+			(at 69.85 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 69.85 103.505 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 69.85 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 69.85 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 69.85 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c8a445ce-6909-47cd-af04-a5c30db23044")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5"
+					(reference "#PWR0102")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 129.54 41.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "b7ea1c71-fd32-4f83-9cb3-6ea9c13bdabc")
+		(property "Reference" "TP2"
+			(at 129.54 33.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BOARD_TX"
+			(at 129.54 36.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 129.54 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 129.54 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0024f0c6-2d65-46da-8471-701b0c0fad4c")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5"
+					(reference "TP2")
 					(unit 1)
 				)
 			)
@@ -2092,72 +2842,5 @@
 				)
 			)
 		)
-	)
-	(wire (pts (xy 100.33 41.91) (xy 129.54 41.91)) (stroke (width 0) (type default)) (uuid "1975f176-4020-4822-ae20-9b10df35cd9f"))
-	(label "UART2_TX" (at 105.41 41.91 0) (effects (font (size 1.15 1.15)) (justify left bottom)) (uuid "bca5b39d-0fe0-4029-bb36-0a6f1e1bb2c8"))
-	(symbol (lib_id "Connector:TestPoint") (at 129.54 41.91 0) (unit 1) (in_bom no) (on_board yes) (in_pos_files no) (uuid "b7ea1c71-fd32-4f83-9cb3-6ea9c13bdabc")
-		(property "Reference" "TP2" (at 129.54 33.91 0) (effects (font (size 1.27 1.27))))
-		(property "Value" "BOARD_TX" (at 129.54 36.41 0) (effects (font (size 1.15 1.15))))
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 129.54 41.91 0) (hide yes) (effects (font (size 1 1))))
-		(pin "1" (uuid "0024f0c6-2d65-46da-8471-701b0c0fad4c"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5" (reference "TP2") (unit 1))))
-	)
-	(wire (pts (xy 100.33 72.39) (xy 129.54 72.39)) (stroke (width 0) (type default)) (uuid "4bfee98b-c093-481c-898a-46309466cbd2"))
-	(label "UART2_RX" (at 105.41 72.39 0) (effects (font (size 1.15 1.15)) (justify left bottom)) (uuid "ddf34e70-f535-474e-86e1-731c9fe7e516"))
-	(symbol (lib_id "Connector:TestPoint") (at 129.54 72.39 0) (unit 1) (in_bom no) (on_board yes) (in_pos_files no) (uuid "a371f740-e858-429f-bc0b-c0f47539bf31")
-		(property "Reference" "TP3" (at 129.54 64.39 0) (effects (font (size 1.27 1.27))))
-		(property "Value" "BOARD_RX" (at 129.54 66.89 0) (effects (font (size 1.15 1.15))))
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 129.54 72.39 0) (hide yes) (effects (font (size 1 1))))
-		(pin "1" (uuid "ff3d1159-aa20-4f66-875d-c9a2c4b6947e"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5" (reference "TP3") (unit 1))))
-	)
-	(wire (pts (xy 50.80 97.79) (xy 69.85 97.79)) (stroke (width 0) (type default)) (uuid "98faa80e-f7ee-4885-837f-c020f91c49e5"))
-	(symbol (lib_id "Connector:TestPoint") (at 69.85 97.79 0) (unit 1) (in_bom no) (on_board yes) (in_pos_files no) (uuid "ae5e40c4-4c1d-41cb-88ba-2c9fea28a7f2")
-		(property "Reference" "TP1" (at 69.85 89.79 0) (effects (font (size 1.27 1.27))))
-		(property "Value" "GND" (at 69.85 92.29 0) (effects (font (size 1.15 1.15))))
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 69.85 97.79 0) (hide yes) (effects (font (size 1 1))))
-		(pin "1" (uuid "e5b6c098-f0eb-43be-b7b5-6300876176f4"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5" (reference "TP1") (unit 1))))
-	)
-	(wire (pts (xy 110.49 97.79) (xy 129.54 97.79)) (stroke (width 0) (type default)) (uuid "9d932c3c-f430-4b91-aa19-9acc138875a9"))
-	(symbol (lib_id "Connector:TestPoint") (at 129.54 97.79 0) (unit 1) (in_bom no) (on_board yes) (in_pos_files no) (uuid "665a9186-22b4-4334-972d-b0dba3e9e6d0")
-		(property "Reference" "TP4" (at 129.54 89.79 0) (effects (font (size 1.27 1.27))))
-		(property "Value" "VTREF" (at 129.54 92.29 0) (effects (font (size 1.15 1.15))))
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 129.54 97.79 0) (hide yes) (effects (font (size 1 1))))
-		(pin "1" (uuid "8ea580c9-f73a-4a0f-9dfc-b083a90831cc"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5" (reference "TP4") (unit 1))))
-	)
-	(global_label "SDMMC_D2" (shape passive) (at 205.74 41.91 180) (effects (font (size 1.1 1.1)) (justify right)) (uuid "e6dfd8c0-263c-43cd-adda-b7bc0317f01e"))
-	(wire (pts (xy 205.74 41.91) (xy 224.79 41.91)) (stroke (width 0) (type default)) (uuid "b97b2643-b7d2-4452-8e88-ebe7d98686ca"))
-	(symbol (lib_id "Connector:TestPoint") (at 224.79 41.91 0) (unit 1) (in_bom no) (on_board yes) (in_pos_files no) (uuid "959a09ac-f8e1-46ff-bee6-673aca07c86f")
-		(property "Reference" "TP5" (at 224.79 33.91 0) (effects (font (size 1.27 1.27))))
-		(property "Value" "SWCLK" (at 224.79 36.41 0) (effects (font (size 1.15 1.15))))
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 224.79 41.91 0) (hide yes) (effects (font (size 1 1))))
-		(pin "1" (uuid "2fdf1759-a59d-43af-af06-d629f7ca6624"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5" (reference "TP5") (unit 1))))
-	)
-	(global_label "SDMMC_D3" (shape passive) (at 205.74 72.39 180) (effects (font (size 1.1 1.1)) (justify right)) (uuid "68bf0538-0561-4e60-8974-94e450e8ebbd"))
-	(wire (pts (xy 205.74 72.39) (xy 224.79 72.39)) (stroke (width 0) (type default)) (uuid "d281be51-93e9-4940-9e36-f5a9f4626a1e"))
-	(symbol (lib_id "Connector:TestPoint") (at 224.79 72.39 0) (unit 1) (in_bom no) (on_board yes) (in_pos_files no) (uuid "2f637129-a499-4e54-a73c-f82317106e20")
-		(property "Reference" "TP6" (at 224.79 64.39 0) (effects (font (size 1.27 1.27))))
-		(property "Value" "SWDIO" (at 224.79 66.89 0) (effects (font (size 1.15 1.15))))
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 224.79 72.39 0) (hide yes) (effects (font (size 1 1))))
-		(pin "1" (uuid "57f12f0a-a42f-4c95-b1d5-465b38e266c8"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5" (reference "TP6") (unit 1))))
-	)
-	(text "UART2_M1   /   3.3 V, 115200 8N1" (at 35 29 0) (effects (font (size 1.4 1.4)) (justify left bottom)) (uuid "30f09439-c0e8-49b5-80aa-5c6482a6a452"))
-	(text "CPU debug via SD pins   /   SDMMC_DET high" (at 173 29 0) (effects (font (size 1.4 1.4)) (justify left bottom)) (uuid "67fb155a-e43f-4780-a02d-cfca4fa02cd0"))
-	(text "VTREF is a sense output. Power the board from J1." (at 160 98 0) (effects (font (size 1.4 1.4)) (justify left bottom)) (uuid "e83da9e7-f083-4cc9-ad4f-2bdf9c1aa225"))
-	(symbol (lib_id "power:GND") (at 50.8 97.79 0) (unit 1) (in_bom yes) (on_board yes) (uuid "b708717b-7f40-41a2-b644-905f9436d5fe")
-		(property "Reference" "#PWR0102" (at 50.8 97.79 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Value" "GND" (at 50.8 102.235 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(pin "1" (uuid "c8a445ce-6909-47cd-af04-a5c30db23044"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5" (reference "#PWR0102") (unit 1))))
-	)
-	(symbol (lib_id "power:VCC") (at 110.49 97.79 0) (unit 1) (in_bom yes) (on_board yes) (uuid "b3cfb072-f24a-4faf-a7a6-424127eadfec")
-		(property "Reference" "#PWR0103" (at 110.49 97.79 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Value" "VCC_3V3" (at 110.49 93.345 0)  (effects (font (size 1.27 1.27))))
-		(pin "1" (uuid "d6adba53-fca8-4eb6-9c55-02c05da529ad"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5" (reference "#PWR0103") (unit 1))))
 	)
 )

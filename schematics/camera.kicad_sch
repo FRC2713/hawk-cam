@@ -418,6 +418,121 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:VCC"
 			(power global)
 			(pin_numbers
@@ -1366,6 +1481,12 @@
 		(uuid "2acf96db-10d1-4a7b-aade-8cfb5a276ea2")
 	)
 	(junction
+		(at 133.35 135.89)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5ee91f9e-553b-4d28-9b75-6381dd5226dc")
+	)
+	(junction
 		(at 39.37 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1405,11 +1526,15 @@
 		(at 110.49 72.39)
 		(uuid "f0ba3aa9-f1b3-45e1-bdd1-c4abcfc96d52")
 	)
-	(junction
-		(at 133.35 135.89)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5ee91f9e-553b-4d28-9b75-6381dd5226dc")
+	(wire
+		(pts
+			(xy 45.72 107.95) (xy 48.26 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00558715-0d0a-407c-8975-5bd388e45736")
 	)
 	(wire
 		(pts
@@ -1483,13 +1608,33 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 82.55) (xy 135.89 82.55)
+			(xy 105.41 74.93) (xy 102.87 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "354a3dc5-618f-4155-9a3e-9bce9e41ac37")
+	)
+	(wire
+		(pts
+			(xy 130.81 82.55) (xy 151.13 82.55)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "397bcc46-8224-45b2-8099-c13b111bdc51")
+	)
+	(wire
+		(pts
+			(xy 96.52 52.07) (xy 110.49 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54db7bf7-a815-4308-9b47-16c1ee013df9")
 	)
 	(wire
 		(pts
@@ -1513,6 +1658,16 @@
 	)
 	(wire
 		(pts
+			(xy 142.24 107.95) (xy 144.78 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "628b0d9d-a54d-403a-be4d-c3ab7de30275")
+	)
+	(wire
+		(pts
 			(xy 39.37 77.47) (xy 39.37 83.82)
 		)
 		(stroke
@@ -1520,6 +1675,26 @@
 			(type default)
 		)
 		(uuid "6a266b57-4252-4a88-85ac-9d8b1a9050d5")
+	)
+	(wire
+		(pts
+			(xy 135.89 49.53) (xy 135.89 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d9fbefe-ab37-40c9-8e01-8fac16082af1")
+	)
+	(wire
+		(pts
+			(xy 105.41 77.47) (xy 105.41 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7048810a-73e9-431a-af6d-d53a95beb802")
 	)
 	(wire
 		(pts
@@ -1540,6 +1715,16 @@
 			(type default)
 		)
 		(uuid "78d6979b-31ed-43ad-bce4-b50c7920d932")
+	)
+	(wire
+		(pts
+			(xy 39.37 83.82) (xy 41.91 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79331c8d-94b4-4159-9ae6-bf3397b8988f")
 	)
 	(wire
 		(pts
@@ -1593,16 +1778,6 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 93.98) (xy 125.73 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8d000c97-0da0-4f8e-a066-42b02328f9de")
-	)
-	(wire
-		(pts
 			(xy 130.81 49.53) (xy 135.89 49.53)
 		)
 		(stroke
@@ -1653,6 +1828,16 @@
 	)
 	(wire
 		(pts
+			(xy 93.98 107.95) (xy 96.52 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a467d14b-3dcb-4118-97bc-10cbd0c00717")
+	)
+	(wire
+		(pts
 			(xy 110.49 80.01) (xy 105.41 80.01)
 		)
 		(stroke
@@ -1670,16 +1855,6 @@
 			(type default)
 		)
 		(uuid "b00970a0-585f-4cca-9b87-b2b2fda276d6")
-	)
-	(wire
-		(pts
-			(xy 110.49 52.07) (xy 105.41 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b0c818b4-a794-4712-8fd4-b730846c013b")
 	)
 	(wire
 		(pts
@@ -1703,7 +1878,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 43.18) (xy 64.77 43.18)
+			(xy 55.88 43.18) (xy 80.01 43.18)
 		)
 		(stroke
 			(width 0)
@@ -1713,7 +1888,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 64.77) (xy 135.89 64.77)
+			(xy 130.81 64.77) (xy 153.67 64.77)
 		)
 		(stroke
 			(width 0)
@@ -1760,6 +1935,16 @@
 			(type default)
 		)
 		(uuid "c9c49357-4805-45a7-b8c1-0c70282c3a19")
+	)
+	(wire
+		(pts
+			(xy 135.89 46.99) (xy 138.43 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc97f792-f7e7-4694-a28d-90afac3a820c")
 	)
 	(wire
 		(pts
@@ -1823,7 +2008,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 72.39) (xy 135.89 72.39)
+			(xy 130.81 72.39) (xy 151.13 72.39)
 		)
 		(stroke
 			(width 0)
@@ -1833,7 +2018,17 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 57.15) (xy 135.89 57.15)
+			(xy 63.5 83.82) (xy 66.04 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df6f0fa5-a610-4fa6-b99e-1be0ce68ee35")
+	)
+	(wire
+		(pts
+			(xy 130.81 57.15) (xy 151.13 57.15)
 		)
 		(stroke
 			(width 0)
@@ -1873,13 +2068,23 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 80.01) (xy 135.89 80.01)
+			(xy 130.81 80.01) (xy 153.67 80.01)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "f28bd32d-1779-4697-9d23-6dfb531b3f9d")
+	)
+	(wire
+		(pts
+			(xy 133.35 135.89) (xy 151.13 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5e95a1c-8714-4073-8d7f-bafc0afca402")
 	)
 	(wire
 		(pts
@@ -1910,50 +2115,6 @@
 			(justify right bottom)
 		)
 		(uuid "bd570c10-0966-4aea-b885-20bf1185a166")
-	)
-	(global_label "CAM_VCORE_1V15"
-		(shape passive)
-		(at 96.52 107.95 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
-		)
-		(uuid "22a70e0f-1696-4624-863c-2326767e8852")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 93.98 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "VCC_1V8"
-		(shape passive)
-		(at 144.78 107.95 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
-		)
-		(uuid "2edadae2-204c-4b90-a72d-62bb1e63aa4b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 142.24 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 	)
 	(global_label "MIPI_LVDS_RST"
 		(shape passive)
@@ -2087,28 +2248,6 @@
 			)
 		)
 	)
-	(global_label "CAM_VANA_2V8"
-		(shape passive)
-		(at 48.26 107.95 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
-		)
-		(uuid "70d11e80-92aa-47a7-9d31-3deca260b411")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 45.72 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "MIPI_I2C_SCL"
 		(shape passive)
 		(at 105.41 80.01 180)
@@ -2175,28 +2314,6 @@
 			)
 		)
 	)
-	(global_label "CAM_VCORE_1V15"
-		(shape passive)
-		(at 135.89 52.07 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
-		)
-		(uuid "afcda4fd-5f19-4cfd-a3a6-c008267edf51")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 135.89 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "MIPI_I2C_SDA"
 		(shape passive)
 		(at 105.41 82.55 180)
@@ -2209,50 +2326,6 @@
 		(uuid "ce363669-7b62-47ba-a236-5b68e59de46d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 105.41 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "CAM_VANA_2V8"
-		(shape passive)
-		(at 105.41 49.53 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right)
-		)
-		(uuid "df161b5e-4e9c-48ac-b0c2-0622ec696f9b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 105.41 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "VCC_1V8"
-		(shape passive)
-		(at 105.41 54.61 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right)
-		)
-		(uuid "f1cc9f10-692e-4385-b5ae-776586c7faff")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 105.41 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2303,6 +2376,81 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 93.98 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "00a2fded-f2bf-4667-a4d3-735486985605")
+		(property "Reference" "#PWR0108"
+			(at 93.98 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 93.98 126.365 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 93.98 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.98 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 93.98 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a4bb3b71-bdeb-4b34-9e43-4de891847095")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c"
+					(reference "#PWR0108")
+					(unit 1)
 				)
 			)
 		)
@@ -2458,6 +2606,154 @@
 			(project "rvcam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c"
 					(reference "R25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 135.89 52.07 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0f4479d9-caf9-4f50-8905-c365e661da6c")
+		(property "Reference" "#PWR0123"
+			(at 135.89 52.07 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CAM_VCORE_1V15"
+			(at 146.69 52.07 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 135.89 52.07 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 135.89 52.07 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 135.89 52.07 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a10b10b8-3d20-43cb-b448-f8e22ecdfc97")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c"
+					(reference "#PWR0123")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 105.41 54.61 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1c319b2e-f818-4817-aa40-b288d8ccb414")
+		(property "Reference" "#PWR0125"
+			(at 105.41 54.61 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VCC_1V8"
+			(at 98.11 54.61 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 105.41 54.61 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 54.61 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 105.41 54.61 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "79f15850-5508-449d-bf3f-a46b5e799266")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c"
+					(reference "#PWR0125")
 					(unit 1)
 				)
 			)
@@ -2852,6 +3148,305 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 135.89 85.09 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3f438f0d-0b57-4c77-af1e-dd1d26fbe613")
+		(property "Reference" "#PWR0105"
+			(at 135.89 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 135.89 89.535 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 135.89 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 135.89 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 135.89 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "15820d87-02d2-4089-a293-a59a5f48aa38")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c"
+					(reference "#PWR0105")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 96.52 107.95 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "48feaf1a-b484-4a40-8b73-f5c6370445ef")
+		(property "Reference" "#PWR0120"
+			(at 96.52 107.95 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CAM_VCORE_1V15"
+			(at 107.32 107.95 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 96.52 107.95 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 107.95 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 96.52 107.95 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3f16e60a-4e3a-4e18-a925-9808b9d9e02e")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c"
+					(reference "#PWR0120")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 153.67 80.01 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5971cbe4-46d4-4620-b43f-ed8bd12765ac")
+		(property "Reference" "#PWR0107"
+			(at 153.67 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 153.67 84.455 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 153.67 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 153.67 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 153.67 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8f6ec037-a02b-460a-a4ca-eae4247b6836")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c"
+					(reference "#PWR0107")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 151.13 57.15 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5a87730a-c53f-40ab-a36d-fa1f928d0590")
+		(property "Reference" "#PWR0111"
+			(at 151.13 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 151.13 61.595 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 151.13 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 151.13 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 151.13 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7ed3e326-2fc8-4f66-bd57-5e004154a3a1")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c"
+					(reference "#PWR0111")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 142.24 114.3 0)
 		(unit 1)
@@ -3004,6 +3599,155 @@
 			(project "rvcam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c"
 					(reference "C71")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 151.13 72.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "731b0d64-0edf-4395-8ff2-28dceafcf045")
+		(property "Reference" "#PWR0113"
+			(at 151.13 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 151.13 76.835 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 151.13 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 151.13 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 151.13 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f97e259a-ac29-4d41-9e64-94529e5483d1")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c"
+					(reference "#PWR0113")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 48.26 107.95 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7f266ed4-eacf-4c27-843e-9fe87dd503b3")
+		(property "Reference" "#PWR0122"
+			(at 48.26 107.95 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CAM_VANA_2V8"
+			(at 58.06 107.95 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 48.26 107.95 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.26 107.95 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 48.26 107.95 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "60b4be0b-696a-417a-a10f-e290771f6136")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c"
+					(reference "#PWR0122")
 					(unit 1)
 				)
 			)
@@ -3447,6 +4191,156 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 153.67 64.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a56028c7-85c4-4966-96a6-38bf8aa4dccb")
+		(property "Reference" "#PWR0106"
+			(at 153.67 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 153.67 69.215 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 153.67 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 153.67 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 153.67 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "be540e9d-dca0-4c60-82cb-1705cf0c6a36")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c"
+					(reference "#PWR0106")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 102.87 74.93 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a9f0075b-6410-4d25-95f3-ea43b4571c91")
+		(property "Reference" "#PWR0116"
+			(at 102.87 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 102.87 79.375 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 102.87 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 102.87 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 102.87 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2d6b860b-e015-4090-a619-91c4676bded2")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c"
+					(reference "#PWR0116")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 133.35 144.78 0)
 		(unit 1)
@@ -3597,6 +4491,305 @@
 			(project "rvcam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c"
 					(reference "C37")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 105.41 49.53 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b168bb30-f982-44d6-a106-26e059068ef0")
+		(property "Reference" "#PWR0124"
+			(at 105.41 49.53 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CAM_VANA_2V8"
+			(at 95.61 49.53 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 105.41 49.53 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 49.53 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 105.41 49.53 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6cd114af-85da-4be6-8dfb-7ecf1618cd95")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c"
+					(reference "#PWR0124")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 45.72 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b20f31a3-b810-4892-9bee-cde4e8271b1f")
+		(property "Reference" "#PWR0117"
+			(at 45.72 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 45.72 126.365 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 45.72 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 45.72 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 45.72 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "121140f1-b470-404f-9bc2-2a45977563d4")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c"
+					(reference "#PWR0117")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 125.73 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bf192059-e61f-4c91-a7f3-0c7454933f4c")
+		(property "Reference" "#PWR0110"
+			(at 125.73 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 125.73 45.085 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 125.73 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 125.73 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 125.73 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a9ca1e16-f696-4b48-b4c8-8e3b7039b83a")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c"
+					(reference "#PWR0110")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 105.41 85.09 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c2f1034b-022e-4dfb-8e35-349e4baf3865")
+		(property "Reference" "#PWR0115"
+			(at 105.41 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 105.41 89.535 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 105.41 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 105.41 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "48a852db-4ae6-4fe1-801f-186fe07692af")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c"
+					(reference "#PWR0115")
 					(unit 1)
 				)
 			)
@@ -3992,6 +5185,458 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 138.43 46.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d6a27fa9-34e8-415f-bbe5-e8df470fcdd1")
+		(property "Reference" "#PWR0112"
+			(at 138.43 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 138.43 51.435 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 138.43 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 138.43 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 138.43 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "15ba2353-59a4-4796-b932-8d497cf11de5")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c"
+					(reference "#PWR0112")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 105.41 69.85 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dcecda44-eb8b-4793-94a6-424584698023")
+		(property "Reference" "#PWR0118"
+			(at 105.41 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 105.41 74.295 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 105.41 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 105.41 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "46623498-490c-4a21-94d6-4ab601e166eb")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c"
+					(reference "#PWR0118")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 151.13 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e00fe796-fc58-46e1-9085-24b8d59dfccd")
+		(property "Reference" "#FLG0111"
+			(at 151.13 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 151.13 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 151.13 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 151.13 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 151.13 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ecf7cc45-28d7-42f8-ae2a-450f22ffa76a")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c"
+					(reference "#FLG0111")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 121.92 93.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e299a7ac-16b8-44f8-b12c-03651381790d")
+		(property "Reference" "#PWR0104"
+			(at 121.92 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 121.92 98.425 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 121.92 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 121.92 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "58cef2ac-ed66-4dc3-8edc-c7bf7ac1225a")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c"
+					(reference "#PWR0104")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 144.78 107.95 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ebd8757e-6bd8-4ffd-8343-8e86ffd66536")
+		(property "Reference" "#PWR0121"
+			(at 144.78 107.95 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VCC_1V8"
+			(at 152.08 107.95 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 144.78 107.95 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 144.78 107.95 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 144.78 107.95 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4c2f5699-4f0d-4872-80b2-eabc69ae1429")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c"
+					(reference "#PWR0121")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 96.52 52.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f05c56b0-cc2f-4686-8142-b2cc258ccd75")
+		(property "Reference" "#PWR0109"
+			(at 96.52 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 96.52 56.515 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 96.52 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 96.52 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dbca7d31-cd14-4efe-a2ae-fe7456be0272")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c"
+					(reference "#PWR0109")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 133.35 156.21 0)
 		(unit 1)
 		(body_style 1)
@@ -4065,110 +5710,79 @@
 			)
 		)
 	)
-	(wire (pts (xy 93.98 107.95) (xy 96.52 107.95)) (stroke (width 0) (type default)) (uuid "a467d14b-3dcb-4118-97bc-10cbd0c00717"))
-	(wire (pts (xy 142.24 107.95) (xy 144.78 107.95)) (stroke (width 0) (type default)) (uuid "628b0d9d-a54d-403a-be4d-c3ab7de30275"))
-	(wire (pts (xy 63.5 83.82) (xy 66.04 83.82)) (stroke (width 0) (type default)) (uuid "df6f0fa5-a610-4fa6-b99e-1be0ce68ee35"))
-	(wire (pts (xy 39.37 83.82) (xy 41.91 83.82)) (stroke (width 0) (type default)) (uuid "79331c8d-94b4-4159-9ae6-bf3397b8988f"))
-	(wire (pts (xy 45.72 107.95) (xy 48.26 107.95)) (stroke (width 0) (type default)) (uuid "00558715-0d0a-407c-8975-5bd388e45736"))
-	(wire (pts (xy 135.89 82.55) (xy 151.13 82.55)) (stroke (width 0) (type default)) (uuid "f095ee76-bedf-4c19-a7fd-a2e705f1374d"))
-	(wire (pts (xy 64.77 43.18) (xy 80.01 43.18)) (stroke (width 0) (type default)) (uuid "024c8100-8f2e-49f3-be1e-67b661b7b20f"))
-	(symbol (lib_id "power:GND") (at 125.73 93.98 0) (unit 1) (in_bom yes) (on_board yes) (uuid "e299a7ac-16b8-44f8-b12c-03651381790d")
-		(property "Reference" "#PWR0104" (at 125.73 93.98 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Value" "GND" (at 125.73 98.425 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(pin "1" (uuid "58cef2ac-ed66-4dc3-8edc-c7bf7ac1225a"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c" (reference "#PWR0104") (unit 1))))
-	)
-	(symbol (lib_id "power:GND") (at 135.89 85.09 0) (unit 1) (in_bom yes) (on_board yes) (uuid "3f438f0d-0b57-4c77-af1e-dd1d26fbe613")
-		(property "Reference" "#PWR0105" (at 135.89 85.09 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Value" "GND" (at 135.89 89.535 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(pin "1" (uuid "15820d87-02d2-4089-a293-a59a5f48aa38"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c" (reference "#PWR0105") (unit 1))))
-	)
-	(symbol (lib_id "power:GND") (at 153.67 64.77 0) (unit 1) (in_bom yes) (on_board yes) (uuid "a56028c7-85c4-4966-96a6-38bf8aa4dccb")
-		(property "Reference" "#PWR0106" (at 153.67 64.77 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Value" "GND" (at 153.67 69.215 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(pin "1" (uuid "be540e9d-dca0-4c60-82cb-1705cf0c6a36"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c" (reference "#PWR0106") (unit 1))))
-	)
-	(wire (pts (xy 135.89 64.77) (xy 153.67 64.77)) (stroke (width 0) (type default)) (uuid "1eba7d69-ccdd-49e9-a034-09ce54cb471e"))
-	(symbol (lib_id "power:GND") (at 153.67 80.01 0) (unit 1) (in_bom yes) (on_board yes) (uuid "5971cbe4-46d4-4620-b43f-ed8bd12765ac")
-		(property "Reference" "#PWR0107" (at 153.67 80.01 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Value" "GND" (at 153.67 84.455 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(pin "1" (uuid "8f6ec037-a02b-460a-a4ca-eae4247b6836"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c" (reference "#PWR0107") (unit 1))))
-	)
-	(wire (pts (xy 135.89 80.01) (xy 153.67 80.01)) (stroke (width 0) (type default)) (uuid "cf5a3403-e424-48ee-8087-b6d88ce3dd0f"))
-	(symbol (lib_id "power:GND") (at 93.98 121.92 0) (unit 1) (in_bom yes) (on_board yes) (uuid "00a2fded-f2bf-4667-a4d3-735486985605")
-		(property "Reference" "#PWR0108" (at 93.98 121.92 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Value" "GND" (at 93.98 126.365 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(pin "1" (uuid "a4bb3b71-bdeb-4b34-9e43-4de891847095"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c" (reference "#PWR0108") (unit 1))))
-	)
-	(symbol (lib_id "power:GND") (at 96.52 52.07 0) (unit 1) (in_bom yes) (on_board yes) (uuid "f05c56b0-cc2f-4686-8142-b2cc258ccd75")
-		(property "Reference" "#PWR0109" (at 96.52 52.07 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Value" "GND" (at 96.52 56.515 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(pin "1" (uuid "dbca7d31-cd14-4efe-a2ae-fe7456be0272"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c" (reference "#PWR0109") (unit 1))))
-	)
-	(wire (pts (xy 105.41 52.07) (xy 96.52 52.07)) (stroke (width 0) (type default)) (uuid "54db7bf7-a815-4308-9b47-16c1ee013df9"))
-	(symbol (lib_id "power:GND") (at 125.73 40.64 0) (unit 1) (in_bom yes) (on_board yes) (uuid "bf192059-e61f-4c91-a7f3-0c7454933f4c")
-		(property "Reference" "#PWR0110" (at 125.73 40.64 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Value" "GND" (at 125.73 45.085 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(pin "1" (uuid "a9ca1e16-f696-4b48-b4c8-8e3b7039b83a"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c" (reference "#PWR0110") (unit 1))))
-	)
-	(symbol (lib_id "power:GND") (at 151.13 57.15 0) (unit 1) (in_bom yes) (on_board yes) (uuid "5a87730a-c53f-40ab-a36d-fa1f928d0590")
-		(property "Reference" "#PWR0111" (at 151.13 57.15 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Value" "GND" (at 151.13 61.595 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(pin "1" (uuid "7ed3e326-2fc8-4f66-bd57-5e004154a3a1"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c" (reference "#PWR0111") (unit 1))))
-	)
-	(wire (pts (xy 135.89 57.15) (xy 151.13 57.15)) (stroke (width 0) (type default)) (uuid "5dae0f53-a5a6-482a-bd43-5cab8199c684"))
-	(symbol (lib_id "power:GND") (at 138.43 46.99 0) (unit 1) (in_bom yes) (on_board yes) (uuid "d6a27fa9-34e8-415f-bbe5-e8df470fcdd1")
-		(property "Reference" "#PWR0112" (at 138.43 46.99 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Value" "GND" (at 138.43 51.435 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(pin "1" (uuid "15ba2353-59a4-4796-b932-8d497cf11de5"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c" (reference "#PWR0112") (unit 1))))
-	)
-	(wire (pts (xy 135.89 49.53) (xy 135.89 46.99)) (stroke (width 0) (type default)) (uuid "6d9fbefe-ab37-40c9-8e01-8fac16082af1"))
-	(wire (pts (xy 135.89 46.99) (xy 138.43 46.99)) (stroke (width 0) (type default)) (uuid "cc97f792-f7e7-4694-a28d-90afac3a820c"))
-	(symbol (lib_id "power:GND") (at 151.13 72.39 0) (unit 1) (in_bom yes) (on_board yes) (uuid "731b0d64-0edf-4395-8ff2-28dceafcf045")
-		(property "Reference" "#PWR0113" (at 151.13 72.39 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Value" "GND" (at 151.13 76.835 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(pin "1" (uuid "f97e259a-ac29-4d41-9e64-94529e5483d1"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c" (reference "#PWR0113") (unit 1))))
-	)
-	(wire (pts (xy 135.89 72.39) (xy 151.13 72.39)) (stroke (width 0) (type default)) (uuid "8b4d8d18-ecf7-474a-9dee-73aff1b45525"))
-	(symbol (lib_id "power:GND") (at 142.24 121.92 0) (unit 1) (in_bom yes) (on_board yes) (uuid "ffd6fba9-0122-4ddb-abc8-d66a9a231e83")
-		(property "Reference" "#PWR0114" (at 142.24 121.92 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Value" "GND" (at 142.24 126.365 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(pin "1" (uuid "39fb89cb-e58b-435a-b824-3dfef37ea6d5"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c" (reference "#PWR0114") (unit 1))))
-	)
-	(symbol (lib_id "power:GND") (at 105.41 85.09 0) (unit 1) (in_bom yes) (on_board yes) (uuid "c2f1034b-022e-4dfb-8e35-349e4baf3865")
-		(property "Reference" "#PWR0115" (at 105.41 85.09 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Value" "GND" (at 105.41 89.535 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(pin "1" (uuid "48a852db-4ae6-4fe1-801f-186fe07692af"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c" (reference "#PWR0115") (unit 1))))
-	)
-	(symbol (lib_id "power:GND") (at 102.87 74.93 0) (unit 1) (in_bom yes) (on_board yes) (uuid "a9f0075b-6410-4d25-95f3-ea43b4571c91")
-		(property "Reference" "#PWR0116" (at 102.87 74.93 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Value" "GND" (at 102.87 79.375 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(pin "1" (uuid "2d6b860b-e015-4090-a619-91c4676bded2"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c" (reference "#PWR0116") (unit 1))))
-	)
-	(wire (pts (xy 105.41 77.47) (xy 105.41 74.93)) (stroke (width 0) (type default)) (uuid "7048810a-73e9-431a-af6d-d53a95beb802"))
-	(wire (pts (xy 105.41 74.93) (xy 102.87 74.93)) (stroke (width 0) (type default)) (uuid "354a3dc5-618f-4155-9a3e-9bce9e41ac37"))
-	(symbol (lib_id "power:GND") (at 45.72 121.92 0) (unit 1) (in_bom yes) (on_board yes) (uuid "b20f31a3-b810-4892-9bee-cde4e8271b1f")
-		(property "Reference" "#PWR0117" (at 45.72 121.92 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Value" "GND" (at 45.72 126.365 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(pin "1" (uuid "121140f1-b470-404f-9bc2-2a45977563d4"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c" (reference "#PWR0117") (unit 1))))
-	)
-	(symbol (lib_id "power:GND") (at 105.41 69.85 0) (unit 1) (in_bom yes) (on_board yes) (uuid "dcecda44-eb8b-4793-94a6-424584698023")
-		(property "Reference" "#PWR0118" (at 105.41 69.85 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Value" "GND" (at 105.41 74.295 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(pin "1" (uuid "46623498-490c-4a21-94d6-4ab601e166eb"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c" (reference "#PWR0118") (unit 1))))
+	(symbol
+		(lib_id "power:GND")
+		(at 142.24 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ffd6fba9-0122-4ddb-abc8-d66a9a231e83")
+		(property "Reference" "#PWR0114"
+			(at 142.24 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 142.24 126.365 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 142.24 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 142.24 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 142.24 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "39fb89cb-e58b-435a-b824-3dfef37ea6d5")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c"
+					(reference "#PWR0114")
+					(unit 1)
+				)
+			)
+		)
 	)
 )
