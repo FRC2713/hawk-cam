@@ -610,7 +610,7 @@
 		)
 		(uuid "88385665-231e-5b8a-bfdd-c16304e97b6e")
 	)
-	(text "CPU, logic and NPU   /   0.882 V"
+	(text "CPU, logic and NPU   /   0.899 V"
 		(exclude_from_sim no)
 		(at 20.32 21.62 0)
 		(effects
@@ -875,6 +875,78 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ff56d04d-3a50-42be-864d-c3e401574e33")
+	)
+	(junction
+		(at 31.75 54.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e6513efa-04cd-4b8a-8f44-1691d98b5c19")
+	)
+	(junction
+		(at 161.29 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9dcc8af0-2594-48ee-b97b-7fbfea5a6dc8")
+	)
+	(junction
+		(at 31.75 39.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "19e1ac6e-2f65-4d9d-9797-267255dc74b6")
+	)
+	(junction
+		(at 107.95 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c4fcf53c-756b-468d-8070-84917962d6d0")
+	)
+	(junction
+		(at 96.52 143.51)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2ecbc70d-2285-4e7d-8b07-b29d4c78fe17")
+	)
+	(junction
+		(at 31.75 100.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "69ffcebc-0a3f-4cd3-a72d-ea66ff2ed477")
+	)
+	(junction
+		(at 226.06 143.51)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e9df8d85-2881-4e2f-9da0-1836ae395bd9")
+	)
+	(junction
+		(at 27.94 168.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e45655ac-da0a-4236-8edd-9173016206e1")
+	)
+	(junction
+		(at 27.94 189.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "80d25641-08f3-430d-9ccd-cd99ab168b98")
+	)
+	(junction
+		(at 31.75 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b8ea4671-53fe-4efd-a2df-1cf89edebe5e")
+	)
+	(junction
+		(at 96.52 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "46b072a4-688a-4abe-a5eb-e8b7f519c101")
+	)
+	(junction
+		(at 31.75 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "897c0b7c-115a-4798-840e-cc5da3901516")
 	)
 	(wire
 		(pts
@@ -2098,7 +2170,7 @@
 	)
 	(global_label "FEPHY_REXT"
 		(shape passive)
-		(at 226.06 128.27 0)
+		(at 228.6 128.27 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2120,7 +2192,7 @@
 	)
 	(global_label "CODEC_VCM"
 		(shape passive)
-		(at 139.7 128.27 0)
+		(at 142.24 128.27 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2142,7 +2214,7 @@
 	)
 	(global_label "DRAM_ZQ"
 		(shape passive)
-		(at 247.65 128.27 0)
+		(at 250.19 128.27 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2522,7 +2594,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0432613d484f4f946fa8f7c93b61cf7a.pdf?productCode=C5142566"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C318541"
 			(at 165.1 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -2577,7 +2649,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "CCTC"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 165.1 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -2588,7 +2660,7 @@
 				)
 			)
 		)
-		(property "MPN" "TCC0201X5R105K6R3ZT"
+		(property "MPN" "CL03A105KQ3CSNC"
 			(at 165.1 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -2599,7 +2671,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C5142566"
+		(property "LCSC Part" "C318541"
 			(at 165.1 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -2610,7 +2682,7 @@
 				)
 			)
 		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C5142566.html"
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C318541.html"
 			(at 165.1 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -2836,7 +2908,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/f00257c5d5f895760eced21f9a373840.pdf?productCode=C2903663"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307380"
 			(at 119.38 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -2891,7 +2963,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "CCTC"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 119.38 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -2902,7 +2974,7 @@
 				)
 			)
 		)
-		(property "MPN" "TCC0201X5R104K160ZT"
+		(property "MPN" "CL03A104KO3NNNC"
 			(at 119.38 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -2913,7 +2985,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2903663"
+		(property "LCSC Part" "C307380"
 			(at 119.38 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -2924,7 +2996,7 @@
 				)
 			)
 		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C2903663.html"
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C307380.html"
 			(at 119.38 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -3373,7 +3445,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/f00257c5d5f895760eced21f9a373840.pdf?productCode=C2903663"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307380"
 			(at 27.94 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -3428,7 +3500,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "CCTC"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 27.94 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -3439,7 +3511,7 @@
 				)
 			)
 		)
-		(property "MPN" "TCC0201X5R104K160ZT"
+		(property "MPN" "CL03A104KO3NNNC"
 			(at 27.94 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -3450,7 +3522,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2903663"
+		(property "LCSC Part" "C307380"
 			(at 27.94 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -3461,7 +3533,7 @@
 				)
 			)
 		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C2903663.html"
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C307380.html"
 			(at 27.94 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -3689,7 +3761,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0432613d484f4f946fa8f7c93b61cf7a.pdf?productCode=C5142566"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C318541"
 			(at 107.95 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -3744,7 +3816,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "CCTC"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 107.95 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -3755,7 +3827,7 @@
 				)
 			)
 		)
-		(property "MPN" "TCC0201X5R105K6R3ZT"
+		(property "MPN" "CL03A105KQ3CSNC"
 			(at 107.95 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -3766,7 +3838,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C5142566"
+		(property "LCSC Part" "C318541"
 			(at 107.95 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -3777,7 +3849,7 @@
 				)
 			)
 		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C5142566.html"
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C318541.html"
 			(at 107.95 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -4079,7 +4151,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/f00257c5d5f895760eced21f9a373840.pdf?productCode=C2903663"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307380"
 			(at 165.1 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -4134,7 +4206,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "CCTC"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 165.1 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -4145,7 +4217,7 @@
 				)
 			)
 		)
-		(property "MPN" "TCC0201X5R104K160ZT"
+		(property "MPN" "CL03A104KO3NNNC"
 			(at 165.1 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -4156,7 +4228,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2903663"
+		(property "LCSC Part" "C307380"
 			(at 165.1 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -4167,7 +4239,7 @@
 				)
 			)
 		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C2903663.html"
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C307380.html"
 			(at 165.1 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -4650,7 +4722,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/f00257c5d5f895760eced21f9a373840.pdf?productCode=C2903663"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307380"
 			(at 146.05 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -4705,7 +4777,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "CCTC"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 146.05 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -4716,7 +4788,7 @@
 				)
 			)
 		)
-		(property "MPN" "TCC0201X5R104K160ZT"
+		(property "MPN" "CL03A104KO3NNNC"
 			(at 146.05 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -4727,7 +4799,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2903663"
+		(property "LCSC Part" "C307380"
 			(at 146.05 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -4738,7 +4810,7 @@
 				)
 			)
 		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C2903663.html"
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C307380.html"
 			(at 146.05 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -4808,7 +4880,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/f00257c5d5f895760eced21f9a373840.pdf?productCode=C2903663"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307380"
 			(at 203.2 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -4863,7 +4935,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "CCTC"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 203.2 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -4874,7 +4946,7 @@
 				)
 			)
 		)
-		(property "MPN" "TCC0201X5R104K160ZT"
+		(property "MPN" "CL03A104KO3NNNC"
 			(at 203.2 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -4885,7 +4957,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2903663"
+		(property "LCSC Part" "C307380"
 			(at 203.2 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -4896,7 +4968,7 @@
 				)
 			)
 		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C2903663.html"
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C307380.html"
 			(at 203.2 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -5578,7 +5650,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/f00257c5d5f895760eced21f9a373840.pdf?productCode=C2903663"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307380"
 			(at 88.9 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -5633,7 +5705,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "CCTC"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 88.9 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -5644,7 +5716,7 @@
 				)
 			)
 		)
-		(property "MPN" "TCC0201X5R104K160ZT"
+		(property "MPN" "CL03A104KO3NNNC"
 			(at 88.9 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -5655,7 +5727,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2903663"
+		(property "LCSC Part" "C307380"
 			(at 88.9 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -5666,7 +5738,7 @@
 				)
 			)
 		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C2903663.html"
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C307380.html"
 			(at 88.9 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -5736,7 +5808,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/f00257c5d5f895760eced21f9a373840.pdf?productCode=C2903663"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307380"
 			(at 222.25 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -5791,7 +5863,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "CCTC"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 222.25 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -5802,7 +5874,7 @@
 				)
 			)
 		)
-		(property "MPN" "TCC0201X5R104K160ZT"
+		(property "MPN" "CL03A104KO3NNNC"
 			(at 222.25 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -5813,7 +5885,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2903663"
+		(property "LCSC Part" "C307380"
 			(at 222.25 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -5824,7 +5896,7 @@
 				)
 			)
 		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C2903663.html"
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C307380.html"
 			(at 222.25 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -5969,7 +6041,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/f00257c5d5f895760eced21f9a373840.pdf?productCode=C2903663"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307380"
 			(at 127 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -6024,7 +6096,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "CCTC"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 127 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -6035,7 +6107,7 @@
 				)
 			)
 		)
-		(property "MPN" "TCC0201X5R104K160ZT"
+		(property "MPN" "CL03A104KO3NNNC"
 			(at 127 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -6046,7 +6118,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2903663"
+		(property "LCSC Part" "C307380"
 			(at 127 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -6057,7 +6129,7 @@
 				)
 			)
 		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C2903663.html"
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C307380.html"
 			(at 127 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -6127,7 +6199,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0432613d484f4f946fa8f7c93b61cf7a.pdf?productCode=C5142566"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C318541"
 			(at 69.85 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -6182,7 +6254,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "CCTC"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 69.85 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -6193,7 +6265,7 @@
 				)
 			)
 		)
-		(property "MPN" "TCC0201X5R105K6R3ZT"
+		(property "MPN" "CL03A105KQ3CSNC"
 			(at 69.85 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -6204,7 +6276,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C5142566"
+		(property "LCSC Part" "C318541"
 			(at 69.85 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -6215,7 +6287,7 @@
 				)
 			)
 		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C5142566.html"
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C318541.html"
 			(at 69.85 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -6283,7 +6355,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/f00257c5d5f895760eced21f9a373840.pdf?productCode=C2903663"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307380"
 			(at 58.42 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -6338,7 +6410,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "CCTC"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 58.42 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -6349,7 +6421,7 @@
 				)
 			)
 		)
-		(property "MPN" "TCC0201X5R104K160ZT"
+		(property "MPN" "CL03A104KO3NNNC"
 			(at 58.42 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -6360,7 +6432,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2903663"
+		(property "LCSC Part" "C307380"
 			(at 58.42 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -6371,7 +6443,7 @@
 				)
 			)
 		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C2903663.html"
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C307380.html"
 			(at 58.42 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -6907,7 +6979,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0432613d484f4f946fa8f7c93b61cf7a.pdf?productCode=C5142566"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C318541"
 			(at 146.05 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -6962,7 +7034,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "CCTC"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 146.05 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -6973,7 +7045,7 @@
 				)
 			)
 		)
-		(property "MPN" "TCC0201X5R105K6R3ZT"
+		(property "MPN" "CL03A105KQ3CSNC"
 			(at 146.05 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -6984,7 +7056,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C5142566"
+		(property "LCSC Part" "C318541"
 			(at 146.05 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -6995,7 +7067,7 @@
 				)
 			)
 		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C5142566.html"
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C318541.html"
 			(at 146.05 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -7139,7 +7211,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0432613d484f4f946fa8f7c93b61cf7a.pdf?productCode=C5142566"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C318541"
 			(at 50.8 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -7194,7 +7266,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "CCTC"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 50.8 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -7205,7 +7277,7 @@
 				)
 			)
 		)
-		(property "MPN" "TCC0201X5R105K6R3ZT"
+		(property "MPN" "CL03A105KQ3CSNC"
 			(at 50.8 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -7216,7 +7288,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C5142566"
+		(property "LCSC Part" "C318541"
 			(at 50.8 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -7227,7 +7299,7 @@
 				)
 			)
 		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C5142566.html"
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C318541.html"
 			(at 50.8 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -7369,7 +7441,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/f00257c5d5f895760eced21f9a373840.pdf?productCode=C2903663"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307380"
 			(at 88.9 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -7424,7 +7496,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "CCTC"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 88.9 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -7435,7 +7507,7 @@
 				)
 			)
 		)
-		(property "MPN" "TCC0201X5R104K160ZT"
+		(property "MPN" "CL03A104KO3NNNC"
 			(at 88.9 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -7446,7 +7518,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2903663"
+		(property "LCSC Part" "C307380"
 			(at 88.9 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -7457,7 +7529,7 @@
 				)
 			)
 		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C2903663.html"
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C307380.html"
 			(at 88.9 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -7602,7 +7674,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/f00257c5d5f895760eced21f9a373840.pdf?productCode=C2903663"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307380"
 			(at 53.34 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -7657,7 +7729,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "CCTC"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 53.34 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -7668,7 +7740,7 @@
 				)
 			)
 		)
-		(property "MPN" "TCC0201X5R104K160ZT"
+		(property "MPN" "CL03A104KO3NNNC"
 			(at 53.34 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -7679,7 +7751,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2903663"
+		(property "LCSC Part" "C307380"
 			(at 53.34 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -7690,7 +7762,7 @@
 				)
 			)
 		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C2903663.html"
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C307380.html"
 			(at 53.34 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -7760,7 +7832,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/f00257c5d5f895760eced21f9a373840.pdf?productCode=C2903663"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307380"
 			(at 182.88 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -7815,7 +7887,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "CCTC"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 182.88 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -7826,7 +7898,7 @@
 				)
 			)
 		)
-		(property "MPN" "TCC0201X5R104K160ZT"
+		(property "MPN" "CL03A104KO3NNNC"
 			(at 182.88 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -7837,7 +7909,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2903663"
+		(property "LCSC Part" "C307380"
 			(at 182.88 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -7848,7 +7920,7 @@
 				)
 			)
 		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C2903663.html"
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C307380.html"
 			(at 182.88 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -7918,7 +7990,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/f00257c5d5f895760eced21f9a373840.pdf?productCode=C2903663"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307380"
 			(at 184.15 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -7973,7 +8045,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "CCTC"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 184.15 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -7984,7 +8056,7 @@
 				)
 			)
 		)
-		(property "MPN" "TCC0201X5R104K160ZT"
+		(property "MPN" "CL03A104KO3NNNC"
 			(at 184.15 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -7995,7 +8067,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2903663"
+		(property "LCSC Part" "C307380"
 			(at 184.15 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -8006,7 +8078,7 @@
 				)
 			)
 		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C2903663.html"
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C307380.html"
 			(at 184.15 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -8076,7 +8148,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/f00257c5d5f895760eced21f9a373840.pdf?productCode=C2903663"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307380"
 			(at 118.11 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -8131,7 +8203,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "CCTC"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 118.11 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -8142,7 +8214,7 @@
 				)
 			)
 		)
-		(property "MPN" "TCC0201X5R104K160ZT"
+		(property "MPN" "CL03A104KO3NNNC"
 			(at 118.11 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -8153,7 +8225,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2903663"
+		(property "LCSC Part" "C307380"
 			(at 118.11 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -8164,7 +8236,7 @@
 				)
 			)
 		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C2903663.html"
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C307380.html"
 			(at 118.11 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -8308,7 +8380,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/f00257c5d5f895760eced21f9a373840.pdf?productCode=C2903663"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307380"
 			(at 161.29 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -8363,7 +8435,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "CCTC"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 161.29 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -8374,7 +8446,7 @@
 				)
 			)
 		)
-		(property "MPN" "TCC0201X5R104K160ZT"
+		(property "MPN" "CL03A104KO3NNNC"
 			(at 161.29 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -8385,7 +8457,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2903663"
+		(property "LCSC Part" "C307380"
 			(at 161.29 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -8396,7 +8468,7 @@
 				)
 			)
 		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C2903663.html"
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C307380.html"
 			(at 161.29 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -8466,7 +8538,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/f00257c5d5f895760eced21f9a373840.pdf?productCode=C2903663"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307380"
 			(at 241.3 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -8521,7 +8593,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "CCTC"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 241.3 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -8532,7 +8604,7 @@
 				)
 			)
 		)
-		(property "MPN" "TCC0201X5R104K160ZT"
+		(property "MPN" "CL03A104KO3NNNC"
 			(at 241.3 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -8543,7 +8615,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2903663"
+		(property "LCSC Part" "C307380"
 			(at 241.3 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -8554,7 +8626,7 @@
 				)
 			)
 		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C2903663.html"
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C307380.html"
 			(at 241.3 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -8624,7 +8696,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/f00257c5d5f895760eced21f9a373840.pdf?productCode=C2903663"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307380"
 			(at 69.85 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -8679,7 +8751,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "CCTC"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 69.85 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -8690,7 +8762,7 @@
 				)
 			)
 		)
-		(property "MPN" "TCC0201X5R104K160ZT"
+		(property "MPN" "CL03A104KO3NNNC"
 			(at 69.85 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -8701,7 +8773,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2903663"
+		(property "LCSC Part" "C307380"
 			(at 69.85 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -8712,7 +8784,7 @@
 				)
 			)
 		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C2903663.html"
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C307380.html"
 			(at 69.85 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -9044,4 +9116,7 @@
 			)
 		)
 	)
+	(wire (pts (xy 226.06 128.27) (xy 228.6 128.27)) (stroke (width 0) (type default)) (uuid "a87d68dd-cd94-43fb-bbf6-cec0db3cc9a4"))
+	(wire (pts (xy 139.7 128.27) (xy 142.24 128.27)) (stroke (width 0) (type default)) (uuid "97a33aef-1b13-430a-a2d4-909a2661c0da"))
+	(wire (pts (xy 247.65 128.27) (xy 250.19 128.27)) (stroke (width 0) (type default)) (uuid "5316c1ad-a7fc-45f7-9c4c-7ecb67b96609"))
 )

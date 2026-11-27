@@ -1,0 +1,58 @@
+# CAM-5943-081CLR camera interface
+
+The intended H1 module is the **STMicroelectronics CAM-5943-081CLR**, the 81° clear-filter promodule with a monochrome VD5943 sensor. Its 30-contact Hirose BM28B0.6-30DP/2-0.35V plug mates with the board's BM28B0.6-30DS/2-0.35V(53) receptacle, LCSC C3643247. The exported rvcam connections match ST's supplies, I²C, external clock, reset, and two CSI-2 data lanes in the orientation below. [ST module brief, Fig. 1 and Table 2](CAM-5943-081CLR-data-brief.pdf) · [Exact module schematic, Fig. 1](CAM-5943-081CLR-schematic.pdf) · [Hirose receptacle drawing, sheet 1](Hirose-BM28B0.6-30DS-53-drawing.pdf)
+
+## Mating orientation and contact map
+
+The H1 preview uses the BM28-30DS receptacle STEP. Its body measures 7.85 × 1.70 × 0.60 mm, and its two rows of 15 contacts align with the copper pads at 0.35 mm pitch. In KiCad's default top view, the pin-1 silkscreen dot is at the lower left. ST's Figure 1 shows the mating plug on the flex. [Hirose drawing, sheet 1](Hirose-BM28B0.6-30DS-53-drawing.pdf) · [STEP source](https://github.com/esden/pretty-kicad-libs/blob/45ba41c83460b82b878cf880d11ae3a49012e644/packages3d/pkl_connectors.3dshapes/Hirose_BM28-30DS.stp) · [ST module photograph, Figure 1](CAM-5943-081CLR-data-brief.pdf#page=2)
+
+**Mark the flex direction on the PCB and assembly drawing.** Hirose specifies an unpolarized connector. ST numbers alternating sides of J2. The KiCad footprint numbers down one row and back along the other. At H1's zero rotation on the front of the board, the silkscreen dot marks H1-1 at (−2.45, +0.80) mm. Mate ST1 (VANA) there, ST3 at the adjacent H1-2, and ST2 directly across at H1-30. Turning the flex 180° would connect H1-1's 2.8 V supply to ST30 ground. Before applying power to the first assembly, check the flex exit direction against the mechanical fit and check for a short from each camera supply to ground with the module mated. [KiCad footprint](../../lib/rvlib.pretty/CONN-SMD_BM28B0.6-30DS-2-0.35V-51.kicad_mod) · [Hirose BM28 catalog](https://www.hirose.com/en/product/document?clcode=&documentid=en_BM28_CAT&documenttype=Catalog&lang=en&productname=&series=BM28)
+
+Each row below follows a physical pair of facing contacts. ST numbers refer to module J2. H1 numbers refer to rvcam's symbol and physical copper pads. Both end-contact pairs, H1 pads 31–34, are grounded, as are all four end contacts on module J2. [Module schematic](CAM-5943-081CLR-schematic.pdf) · [Board schematic](../../schematics/camera.kicad_sch)
+
+| ST J2 | H1 | Board connection | ST J2 | H1 | Board connection |
+|---:|---:|---|---:|---:|---|
+| 1 | 1 | VANA, 2.8 V | 2 | 30 | GND |
+| 3 | 2 | GND | 4 | 29 | VCORE, 1.146 V |
+| 5 | 3 | VDDIO, 1.8 V | 6 | 28 | RESETN, U1-2 / GPIO3_C5 |
+| 7 | 4 | GPIO0, open | 8 | 27 | GND |
+| 9 | 5 | GPIO1, open | 10 | 26 | DATA1P → RX D0+, U1-87 |
+| 11 | 6 | GPIO2, open | 12 | 25 | DATA1N → RX D0−, U1-86 |
+| 13 | 7 | DATA3P, open | 14 | 24 | GND |
+| 15 | 8 | DATA3N, open | 16 | 23 | CLKP → RX CLK0+, U1-85 |
+| 17 | 9 | GND | 18 | 22 | CLKN → RX CLK0−, U1-84 |
+| 19 | 10 | DATA4P, open | 20 | 21 | GND |
+| 21 | 11 | DATA4N, open | 22 | 20 | DATA2P → RX D1+, U1-83 |
+| 23 | 12 | GND | 24 | 19 | DATA2N → RX D1−, U1-82 |
+| 25 | 13 | SCL, U1-4 / I²C4 | 26 | 18 | GND |
+| 27 | 14 | SDA, U1-5 / I²C4 | 28 | 17 | EXTCLK, U1-1 through R24 (22 Ω) |
+| 29 | 15 | GND | 30 | 16 | GND |
+
+## Power, clock and reset
+
+| Sensor rail | rvcam nominal | ST operating range | Host-side decoupling target |
+|---|---:|---:|---:|
+| VANA | 2.800 V | 2.70–2.90 V | 10 µF effective, C69 |
+| VCORE | 1.146 V | 1.05–1.26 V | 10 µF effective, C70 |
+| VDDIO | 1.800 V | 1.70–1.90 V | 1 µF effective, C71 |
+
+The module schematic's note 2 calls for extra capacitance on all three host-side rails. Place C69/C70/C71 on the corresponding supply and return paths to H1. Account for DC bias, tolerance, temperature and aging. The module already contains the sensor-pin bypass and charge-pump passives shown in its own schematic. [Module schematic, note 2](CAM-5943-081CLR-schematic.pdf) · [Sensor datasheet, §§3.2.3 and 7.2](VD5943-datasheet.pdf) · [Capacitor audit](../../bom/capacitor-audit.md)
+
+The supplies and EXTCLK may start in any order while RESETN is low. R46 (10 kΩ) holds reset low during startup. Drive it high only after all three rails and EXTCLK are stable. At 25 MHz EXTCLK and 1 MHz I²C, ST lists typical delays of 100 µs from stable power to reset release, down to 1 µs from stable clock to release, and 5.5 ms from release to SYSTEM_UP. Allow margin and poll the sensor state. For an orderly shutdown, stop streaming, wait for software standby, assert RESETN low, then stop EXTCLK. The supplies may then turn off in any order. A dedicated analog-before-core sequencer is unnecessary for this module. [Sensor datasheet, §4.2 and Table 8](VD5943-datasheet.pdf)
+
+The fitted module straps R1/R4 set CLK_RANGE0 high and CLK_RANGE1 low, selecting **12–24 MHz**, with 24 MHz optimal. Configure U1's MIPI_CLK0_OUT accordingly and verify 24 MHz at H1-17. U1's reset, clock, and I²C pins are in the 1.8 V VCCIO7 domain. R22/R23 pull SDA/SCL to that same 1.8 V rail. [Module schematic, Fig. 1](CAM-5943-081CLR-schematic.pdf) · [Sensor datasheet, §4.2.4](VD5943-datasheet.pdf) · [Pico Mini reference, U1B VCCIO7](../luckfox-pico/Hardware/Schematic/Luckfox-Pico-Mini.pdf)
+
+## Capture bring-up
+
+Use the VD5943 driver and a board-specific I²C4 node with `compatible = "st,vd5943"`, default 7-bit address **0x10**, active-low reset, and CSI-2 data lanes **1 and 2**. ST quotes the address as 0x20 including the R/W bit. Start with ST's 1920 × 1080 crop. The sensor has 2560 × 1984 active pixels, and the RV1103 specifies a maximum 4-megapixel ISP and 1.5 Gb/s per lane. The sensor's other two data lanes and its optional trigger/strobe GPIOs are open on rvcam. Capture, board power and reset timing still need measurement on the assembled hardware. [Sensor datasheet, §§4 and 5](VD5943-datasheet.pdf) · [RV1103 datasheet, pp. 7 and 11](../luckfox-pico/Docs/datasheets/Rockchip_RV1103_Datasheet_V1.5-20251212.pdf) · [ST V4L2 driver](https://github.com/STMicroelectronics/vd1943-linux-driver/blob/8960f4a6aa54abfc9564de83c07cbc5ab9c32e71/vd1943.c)
+
+## Downloaded documents
+
+Retrieved from the manufacturers on 2026-11-26.
+
+| Local copy | Published document | Original |
+|---|---|---|
+| [CAM-5943 promodule data brief](CAM-5943-081CLR-data-brief.pdf) | DB5793 Rev 1, June 2026 | [ST](https://www.st.com/resource/en/data_brief/cam-5943-081clr.pdf) |
+| [CAM-5943-081CLR schematic](CAM-5943-081CLR-schematic.pdf) | Rev 2, August 2026 | [ST](https://www.st.com/resource/en/schematic_pack/cam-5943-081clr-schematic.pdf) |
+| [VD5943 sensor datasheet](VD5943-datasheet.pdf) | DS14968 Rev 3, July 2026 | [ST](https://www.st.com/resource/en/datasheet/vd5943.pdf) |
+| [BM28B0.6-30DS/2-0.35V(53) receptacle](Hirose-BM28B0.6-30DS-53-drawing.pdf) | EDC-363044-53-00, three sheets | [Hirose](https://www.hirose.com/api/v1/products/CL0673-5021-0-53/documents/drawing_2d/content?lang=EN) |

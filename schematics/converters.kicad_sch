@@ -8,121 +8,6 @@
 		(title "rvcam - Buck converters")
 	)
 	(lib_symbols
-		(symbol "power:PWR_FLAG"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#FLG"
-				(at 0 1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "PWR_FLAG"
-				(at 0 3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Special symbol for telling ERC where power comes from"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "flag power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "PWR_FLAG_0_0"
-				(pin power_out line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "PWR_FLAG_0_1"
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -711,6 +596,121 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:VCC"
 			(power global)
 			(pin_numbers
@@ -1032,6 +1032,12 @@
 		(uuid "af98e6d6-faaa-4791-9db9-62ce2a9ddc8c")
 	)
 	(junction
+		(at 165.1 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bd765010-bce1-4277-a46e-d479310ab3ed")
+	)
+	(junction
 		(at 72.39 40.64)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1048,6 +1054,36 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f5b6527a-6622-4034-931a-f88dcf560fb9")
+	)
+	(junction
+		(at 195.58 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b081c7b4-e0ed-43ad-a30b-d335c4f7b5cc")
+	)
+	(junction
+		(at 165.1 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6afdc0e0-6aa9-4485-b126-bdf16eb32604")
+	)
+	(junction
+		(at 195.58 161.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d7342b02-ed78-472b-8e6e-87cd5d8840dc")
+	)
+	(junction
+		(at 226.06 64.77)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "96011ec2-8a2a-4e66-842c-2eb0c4bfa7b1")
+	)
+	(junction
+		(at 226.06 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d03182a9-f708-4a26-afa0-982728df891a")
 	)
 	(wire
 		(pts
@@ -1733,7 +1769,7 @@
 	)
 	(global_label "FB3_SENSE"
 		(shape passive)
-		(at 72.39 148.59 180)
+		(at 69.85 148.59 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1755,7 +1791,7 @@
 	)
 	(global_label "FB1_SENSE"
 		(shape passive)
-		(at 72.39 52.07 180)
+		(at 69.85 52.07 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1777,7 +1813,7 @@
 	)
 	(global_label "FB2_SENSE"
 		(shape passive)
-		(at 72.39 101.6 180)
+		(at 69.85 101.6 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1863,7 +1899,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 228.6 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1885,7 +1921,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/f00257c5d5f895760eced21f9a373840.pdf?productCode=C2903663"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307380"
 			(at 226.06 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -1907,7 +1943,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "CCTC"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 226.06 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -1918,7 +1954,7 @@
 				)
 			)
 		)
-		(property "MPN" "TCC0201X5R104K160ZT"
+		(property "MPN" "CL03A104KO3NNNC"
 			(at 226.06 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -1929,7 +1965,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2903663"
+		(property "LCSC Part" "C307380"
 			(at 226.06 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -1940,7 +1976,7 @@
 				)
 			)
 		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C2903663.html"
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C307380.html"
 			(at 226.06 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -2021,7 +2057,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "4.7uF/6.3V"
+		(property "Value" "4.7uF"
 			(at 167.64 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2346,7 +2382,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10uF/6.3V"
+		(property "Value" "10uF"
 			(at 137.16 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2526,7 +2562,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0432613d484f4f946fa8f7c93b61cf7a.pdf?productCode=C5142566"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C318541"
 			(at 195.58 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -2581,7 +2617,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "CCTC"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 195.58 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -2592,7 +2628,7 @@
 				)
 			)
 		)
-		(property "MPN" "TCC0201X5R105K6R3ZT"
+		(property "MPN" "CL03A105KQ3CSNC"
 			(at 195.58 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -2603,7 +2639,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C5142566"
+		(property "LCSC Part" "C318541"
 			(at 195.58 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -2614,7 +2650,7 @@
 				)
 			)
 		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C5142566.html"
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C318541.html"
 			(at 195.58 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -2635,6 +2671,84 @@
 			(project "rvcam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/8cc7d07f-c11c-52a4-807f-c2d8fc62887f"
 					(reference "C44")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 195.58 90.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "16b3875c-0238-43dc-9ce0-11b880d29d4a")
+		(property "Reference" "#FLG0112"
+			(at 195.58 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 195.58 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 195.58 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 195.58 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 195.58 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5fdf38b8-e53b-46b4-a157-e5408bd2714f")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/8cc7d07f-c11c-52a4-807f-c2d8fc62887f"
+					(reference "#FLG0112")
 					(unit 1)
 				)
 			)
@@ -2662,7 +2776,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10uF/6.3V"
+		(property "Value" "10uF"
 			(at 167.64 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2894,7 +3008,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "22uF"
 			(at 198.12 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2905,7 +3019,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 196.545 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -2916,7 +3030,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/c508c8c9fb74608de8f27609d6b601ea.pdf?productCode=C315248"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b322e2c5418a720f91470a94c6dd8af9.pdf?productCode=C602037"
 			(at 195.58 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -2949,7 +3063,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05A106MP5NUNC"
+		(property "MPN" "CL21A226MAYNNNE"
 			(at 195.58 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -2960,7 +3074,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C315248"
+		(property "LCSC Part" "C602037"
 			(at 195.58 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -2971,7 +3085,7 @@
 				)
 			)
 		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C315248.html"
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C602037.html"
 			(at 195.58 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -2982,7 +3096,7 @@
 				)
 			)
 		)
-		(property "Voltage" "10V"
+		(property "Voltage" "25V"
 			(at 195.58 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -3843,7 +3957,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF-6.3V"
+		(property "Value" "10uF"
 			(at 137.16 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4392,7 +4506,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "4.7uF/6.3V"
+		(property "Value" "4.7uF"
 			(at 167.64 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4697,7 +4811,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 165.1 90.17 0)
+		(at 172.72 90.17 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4707,7 +4821,7 @@
 		(dnp no)
 		(uuid "c37981fd-cb28-4061-b04c-d6779aaac836")
 		(property "Reference" "#PWR0034"
-			(at 165.1 90.17 0)
+			(at 172.72 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4718,7 +4832,7 @@
 			)
 		)
 		(property "Value" "CAM_VCORE_1V15"
-			(at 165.1 85.72 0)
+			(at 172.72 85.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4728,7 +4842,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 165.1 90.17 0)
+			(at 172.72 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4738,7 +4852,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 165.1 90.17 0)
+			(at 172.72 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4748,7 +4862,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 165.1 90.17 0)
+			(at 172.72 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5181,7 +5295,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "4.7uF/6.3V"
+		(property "Value" "4.7uF"
 			(at 137.16 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5633,85 +5747,13 @@
 			)
 		)
 	)
-
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 195.58 90.17 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "16b3875c-0238-43dc-9ce0-11b880d29d4a")
-		(property "Reference" "#FLG0112"
-			(at 195.58 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 195.58 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 195.58 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 195.58 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 195.58 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5fdf38b8-e53b-46b4-a157-e5408bd2714f")
-		)
-		(instances
-			(project "rvcam"
-				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/8cc7d07f-c11c-52a4-807f-c2d8fc62887f"
-					(reference "#FLG0112")
-					(unit 1)
-				)
-			)
-		)
-	)
-(wire (pts (xy 165.1 90.17) (xy 195.58 90.17)) (stroke (width 0) (type default)) (uuid "12a7068b-e771-4fb3-a2a0-965bef1f392c"))
-(junction (at 165.1 90.17) (diameter 0) (color 0 0 0 0) (uuid "bd765010-bce1-4277-a46e-d479310ab3ed"))
+	(wire (pts (xy 165.1 90.17) (xy 172.72 90.17)) (stroke (width 0) (type default)) (uuid "ac607e6c-fa9c-4009-982b-0a733ede5623"))
+	(wire (pts (xy 172.72 90.17) (xy 195.58 90.17)) (stroke (width 0) (type default)) (uuid "5e092acc-c8b8-41a9-8bc6-5836c25f6cf7"))
+	(junction (at 172.72 90.17) (diameter 0) (color 0 0 0 0) (uuid "e79823ac-f5d4-4cb5-b205-d55b88c692cc"))
+	(junction (at 72.39 148.59) (diameter 0) (color 0 0 0 0) (uuid "d392fb03-2a31-43c4-875a-3afb23973b64"))
+	(wire (pts (xy 72.39 148.59) (xy 69.85 148.59)) (stroke (width 0) (type default)) (uuid "31c4c4ba-a48b-4406-8e83-0a658f16ef72"))
+	(junction (at 72.39 52.07) (diameter 0) (color 0 0 0 0) (uuid "285b408f-a9b2-4883-a8f0-7a1ba8b6faa1"))
+	(wire (pts (xy 72.39 52.07) (xy 69.85 52.07)) (stroke (width 0) (type default)) (uuid "49a7e092-c33b-4d2d-bb6e-13e3d3858267"))
+	(junction (at 72.39 101.6) (diameter 0) (color 0 0 0 0) (uuid "68b751e3-d7d6-48fd-b12d-d5fccdaec8fc"))
+	(wire (pts (xy 72.39 101.6) (xy 69.85 101.6)) (stroke (width 0) (type default)) (uuid "ce0ab220-6c5b-488c-a628-9972dfadca09"))
 )

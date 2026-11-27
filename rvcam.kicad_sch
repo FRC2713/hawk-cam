@@ -8,7 +8,7 @@
 		(title "rvcam - Schematic index")
 	)
 	(lib_symbols)
-	(text "Camera interface, CSI supply and PHY pins"
+	(text "CAM-5943-081CLR interface and CSI supply"
 		(exclude_from_sim no)
 		(at 146.24 101.59 0)
 		(effects
@@ -173,6 +173,17 @@
 		)
 		(uuid "ac959eac-75b0-5013-aa16-268cf20f97ca")
 	)
+	(text "Processor core buck and camera analog LDO"
+		(exclude_from_sim no)
+		(at 21.78 177.79 0)
+		(effects
+			(font
+				(size 1.45 1.45)
+			)
+			(justify left bottom)
+		)
+		(uuid "bb9e323a-9315-4e3a-95d8-11c721803c97")
+	)
 	(text "p. 6"
 		(exclude_from_sim no)
 		(at 120.78 144.39 0)
@@ -206,7 +217,7 @@
 		)
 		(uuid "c3ef785f-743f-5bfd-8095-9cc4bc44b84b")
 	)
-	(text "Expansion header, UART and indicator LEDs"
+	(text "UART and CPU debug pads, indicator LEDs"
 		(exclude_from_sim no)
 		(at 146.24 126.99 0)
 		(effects
@@ -238,6 +249,17 @@
 			(justify left bottom)
 		)
 		(uuid "e647e1b5-7d3e-57ea-88e5-9605cc21a89a")
+	)
+	(text "p. 12"
+		(exclude_from_sim no)
+		(at 120.78 169.79 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "f278cc78-e766-4cd1-93e3-c2953469e145")
 	)
 	(sheet
 		(at 17.78 110.49)
@@ -600,103 +622,6 @@
 		)
 	)
 	(sheet
-		(at 142.24 110.49)
-		(size 118.11 21.59)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(stroke
-			(width 0.28)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "df43cce2-4372-5e67-9754-4eeddf1e0ee5")
-		(property "Sheetname" "Expansion and LEDs"
-			(at 146.24 117.49 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2 2)
-				)
-				(justify left)
-			)
-		)
-		(property "Sheetfile" "schematics/expansion.kicad_sch"
-			(at 142.24 132.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "rvcam"
-				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33"
-					(page "10")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 142.24 85.09)
-		(size 118.11 21.59)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(stroke
-			(width 0.28)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c")
-		(property "Sheetname" "Camera and Ethernet"
-			(at 146.24 92.09 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 2 2)
-				)
-				(justify left)
-			)
-		)
-		(property "Sheetfile" "schematics/camera-ethernet.kicad_sch"
-			(at 142.24 107.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "rvcam"
-				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33"
-					(page "9")
-				)
-			)
-		)
-	)
-	(sheet_instances
-		(path "/"
-			(page "1")
-		)
-	)
-	(embedded_fonts no)
-
-	(sheet
 		(at 17.78 161.29)
 		(size 118.11 21.59)
 		(exclude_from_sim no)
@@ -741,26 +666,100 @@
 			)
 		)
 	)
-	(text "p. 12"
+	(sheet
+		(at 142.24 110.49)
+		(size 118.11 21.59)
 		(exclude_from_sim no)
-		(at 120.78 169.79 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-			)
-			(justify left bottom)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.28)
+			(type solid)
 		)
-		(uuid "f278cc78-e766-4cd1-93e3-c2953469e145")
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "df43cce2-4372-5e67-9754-4eeddf1e0ee5")
+		(property "Sheetname" "Debug and LEDs"
+			(at 146.24 117.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2 2)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "schematics/expansion.kicad_sch"
+			(at 142.24 132.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33"
+					(page "10")
+				)
+			)
+		)
 	)
-	(text "Processor core buck and camera analog LDO"
+	(sheet
+		(at 142.24 85.09)
+		(size 118.11 21.59)
 		(exclude_from_sim no)
-		(at 21.78 177.79 0)
-		(effects
-			(font
-				(size 1.45 1.45)
-			)
-			(justify left bottom)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.28)
+			(type solid)
 		)
-		(uuid "bb9e323a-9315-4e3a-95d8-11c721803c97")
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c")
+		(property "Sheetname" "Camera"
+			(at 146.24 92.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2 2)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "schematics/camera.kicad_sch"
+			(at 142.24 107.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33"
+					(page "9")
+				)
+			)
+		)
 	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
 )

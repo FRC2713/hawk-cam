@@ -56,7 +56,7 @@
 	(fp_line (start 3.93 -0.85) (end 3.93 0.85) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 3.93 0.85) (end -3.93 0.85) (layer F.CrtYd) (width 0.05))
 	(fp_line (start -3.93 0.85) (end -3.93 -0.85) (layer F.CrtYd) (width 0.05))
-	(model "/mnt/c/Users/wtoth/Src/rvcam/lib/rvlib.3dshapes/CONN-SMD_BM28B0.6-30DS-2-0.35V-51.wrl"
+	(model "${KIPRJMOD}/lib/rvlib.3dshapes/Hirose_BM28-30DS.stp"
 		(offset (xyz 0.000 0.000 0.000))
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 0))

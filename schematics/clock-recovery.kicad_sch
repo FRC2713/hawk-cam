@@ -1054,6 +1054,12 @@
 		(color 0 0 0 0)
 		(uuid "fbfbed3e-25fd-4c5e-b304-1f4527325e66")
 	)
+	(junction
+		(at 101.6 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "df3d81ca-7c7b-468d-aaaf-61ebcb3ae17b")
+	)
 	(wire
 		(pts
 			(xy 45.72 52.07) (xy 64.77 52.07)
@@ -1146,16 +1152,6 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 29.21) (xy 148.59 29.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "58ddb1a8-8ef4-4ed6-8eb1-ef2416721487")
-	)
-	(wire
-		(pts
 			(xy 97.79 129.54) (xy 97.79 144.78)
 		)
 		(stroke
@@ -1206,16 +1202,6 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 29.21) (xy 148.59 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "81dacb6f-6102-4585-ab0e-a23203362077")
-	)
-	(wire
-		(pts
 			(xy 82.55 52.07) (xy 101.6 52.07)
 		)
 		(stroke
@@ -1256,26 +1242,6 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 46.99) (xy 166.37 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9de04d1c-5102-4c03-aaba-901bf1308e10")
-	)
-	(wire
-		(pts
-			(xy 210.82 115.57) (xy 210.82 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9fa8a7cc-5bdc-41d2-b5ce-ea1f114ad507")
-	)
-	(wire
-		(pts
 			(xy 210.82 152.4) (xy 210.82 158.75)
 		)
 		(stroke
@@ -1303,16 +1269,6 @@
 			(type default)
 		)
 		(uuid "d4fb0507-63a6-44bf-938e-cd512c2b9071")
-	)
-	(wire
-		(pts
-			(xy 148.59 46.99) (xy 148.59 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d684d0c0-2033-42b3-940f-6d333f12bba0")
 	)
 	(wire
 		(pts
@@ -1400,7 +1356,7 @@
 	)
 	(global_label "RECOVERY"
 		(shape passive)
-		(at 83.82 129.54 180)
+		(at 81.28 129.54 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1422,7 +1378,7 @@
 	)
 	(global_label "SARADC_IN1"
 		(shape passive)
-		(at 210.82 129.54 0)
+		(at 213.36 129.54 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2907,7 +2863,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A"
 			(at 162.56 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -2918,7 +2874,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/56c8799ae5193945a16a1ffbe378246a.pdf?productCode=C318884"
 			(at 162.56 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -2929,8 +2885,52 @@
 				)
 			)
 		)
-		(property "Description" "Push button switch, generic, two pins"
+		(property "Description" "Normally open, top-actuated tactile recovery switch, 1.5 mm high"
 			(at 162.56 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "XKB Connection"
+			(at 162.56 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TS-1187A-B-A-B"
+			(at 162.56 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C318884"
+			(at 162.56 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C318884.html"
+			(at 162.56 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3641,4 +3641,16 @@
 			)
 		)
 	)
+	(wire (pts (xy 124.46 29.21) (xy 156.21 29.21)) (stroke (width 0) (type default)) (uuid "98bfab04-a94e-4ef2-96de-8ceb76e04a26"))
+	(wire (pts (xy 156.21 29.21) (xy 156.21 46.99)) (stroke (width 0) (type default)) (uuid "722ede83-a760-4ed8-a251-bd0fcf471123"))
+	(wire (pts (xy 148.59 46.99) (xy 156.21 46.99)) (stroke (width 0) (type default)) (uuid "74d4b1df-8e67-4b7e-8177-f90e18847b50"))
+	(wire (pts (xy 156.21 46.99) (xy 166.37 46.99)) (stroke (width 0) (type default)) (uuid "1e404551-9039-4ffc-ba67-d74b9f116440"))
+	(junction (at 156.21 46.99) (diameter 0) (color 0 0 0 0) (uuid "c37a0d5f-fa9d-4b92-ad35-204bb7a4bb29"))
+	(wire (pts (xy 210.82 115.57) (xy 210.82 129.54)) (stroke (width 0) (type default)) (uuid "8105e0c8-eb06-4728-9a76-6d199bbf8692"))
+	(wire (pts (xy 210.82 129.54) (xy 210.82 144.78)) (stroke (width 0) (type default)) (uuid "49e5c1d4-d615-4085-92dc-1e6e95114a9b"))
+	(wire (pts (xy 148.59 46.99) (xy 148.59 68.58)) (stroke (width 0) (type default)) (uuid "56b9db29-aae8-49ce-9ef1-a353655f3ffb"))
+	(junction (at 83.82 129.54) (diameter 0) (color 0 0 0 0) (uuid "d0cc4cdd-a45b-4ffb-ab38-66c3ceb316d9"))
+	(wire (pts (xy 83.82 129.54) (xy 81.28 129.54)) (stroke (width 0) (type default)) (uuid "794d95cb-ff2e-47a8-965f-f64ca24a7165"))
+	(junction (at 210.82 129.54) (diameter 0) (color 0 0 0 0) (uuid "1465d9c1-c723-47c8-8af6-7b1b3dd43ea4"))
+	(wire (pts (xy 210.82 129.54) (xy 213.36 129.54)) (stroke (width 0) (type default)) (uuid "ab8c9469-fe3f-4bf6-af7f-b2f6e0cea2b1"))
 )

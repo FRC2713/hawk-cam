@@ -5,254 +5,9 @@
 	(uuid "5cd9df14-51fd-598c-9b24-9b003731368b")
 	(paper "USLetter")
 	(title_block
-		(title "rvcam - Camera and Ethernet")
+		(title "rvcam - Camera")
 	)
 	(lib_symbols
-		(symbol "Connector_Generic:Conn_01x05"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x05"
-				(at 0 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_01x05_1_1"
-				(rectangle
-					(start -1.27 6.35)
-					(end 1.27 -6.35)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start -1.27 5.207)
-					(end 0 4.953)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 2.667)
-					(end 0 2.413)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -4.953)
-					(end 0 -5.207)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 5.08 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 2.54 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -5.08 0)
-					(length 3.81)
-					(name "Pin_5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -1537,19 +1292,6 @@
 		)
 	)
 	(rectangle
-		(start 193.04 60.96)
-		(end 264.16 105.41)
-		(stroke
-			(width 0.25)
-			(type dash)
-			(color 100 120 140 1)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "64dbe45a-ad65-5700-994d-f662ea61f866")
-	)
-	(rectangle
 		(start 15.24 12.7)
 		(end 190.5 165.1)
 		(stroke
@@ -1594,17 +1336,6 @@
 			(justify left bottom)
 		)
 		(uuid "46e2b4bb-98b6-4e12-af3c-a459ff3124ce")
-	)
-	(text "Ethernet PHY"
-		(exclude_from_sim no)
-		(at 198.12 68.58 0)
-		(effects
-			(font
-				(size 2.25 2.25)
-			)
-			(justify left bottom)
-		)
-		(uuid "bd3f9901-9b8a-4f52-a844-a9005e45125e")
 	)
 	(text "Host bypass capacitors   /   place at H1"
 		(exclude_from_sim no)
@@ -1673,6 +1404,12 @@
 	(no_connect
 		(at 110.49 72.39)
 		(uuid "f0ba3aa9-f1b3-45e1-bdd1-c4abcfc96d52")
+	)
+	(junction
+		(at 133.35 135.89)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5ee91f9e-553b-4d28-9b75-6381dd5226dc")
 	)
 	(wire
 		(pts
@@ -1746,26 +1483,6 @@
 	)
 	(wire
 		(pts
-			(xy 241.3 85.09) (xy 237.49 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2b72d9f9-633c-4880-ad89-8140473c4d00")
-	)
-	(wire
-		(pts
-			(xy 241.3 82.55) (xy 237.49 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "36fdea41-6fd5-4a67-9021-9ecf14b857b9")
-	)
-	(wire
-		(pts
 			(xy 130.81 82.55) (xy 135.89 82.55)
 		)
 		(stroke
@@ -1773,16 +1490,6 @@
 			(type default)
 		)
 		(uuid "397bcc46-8224-45b2-8099-c13b111bdc51")
-	)
-	(wire
-		(pts
-			(xy 241.3 92.71) (xy 237.49 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "445fc684-3a8f-4a44-bba0-5ca12d532c55")
 	)
 	(wire
 		(pts
@@ -1813,16 +1520,6 @@
 			(type default)
 		)
 		(uuid "6a266b57-4252-4a88-85ac-9d8b1a9050d5")
-	)
-	(wire
-		(pts
-			(xy 241.3 90.17) (xy 237.49 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6ed8ff55-8f9b-4f40-8892-6583f78312f6")
 	)
 	(wire
 		(pts
@@ -2066,16 +1763,6 @@
 	)
 	(wire
 		(pts
-			(xy 241.3 87.63) (xy 237.49 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cb053fa2-3d80-477f-865c-2dee715a13d7")
-	)
-	(wire
-		(pts
 			(xy 58.42 135.89) (xy 86.36 135.89)
 		)
 		(stroke
@@ -2205,94 +1892,28 @@
 		(uuid "f8d8d6b3-a44b-4dd4-8e09-9380c632463a")
 	)
 	(label "MIPI_LVDS_MCLK0"
-		(at 135.89 82.55 0)
+		(at 151.13 82.55 180)
 		(effects
 			(font
 				(size 1 1)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "707b72a0-d99a-405a-a68b-8275494fec61")
 	)
 	(label "MIPI_LVDS_MCLK0"
-		(at 64.77 43.18 0)
+		(at 80.01 43.18 180)
 		(effects
 			(font
 				(size 1 1)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "bd570c10-0966-4aea-b885-20bf1185a166")
 	)
-	(global_label "GND"
-		(shape passive)
-		(at 125.73 93.98 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
-		)
-		(uuid "0319df3e-a0f4-4611-a097-71517123311a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 125.73 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "GND"
-		(shape passive)
-		(at 237.49 87.63 180)
-		(effects
-			(font
-				(size 1.08 1.08)
-			)
-			(justify right)
-		)
-		(uuid "0fd94e29-2a0d-42b3-8820-804d01a04290")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 237.49 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "GND"
-		(shape passive)
-		(at 135.89 85.09 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
-		)
-		(uuid "1c2d3a43-05e8-4641-97c6-3c4f76ac69d6")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 135.89 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "CAM_VCORE_1V15"
 		(shape passive)
-		(at 93.98 107.95 0)
+		(at 96.52 107.95 0)
 		(effects
 			(font
 				(size 1 1)
@@ -2312,53 +1933,9 @@
 			)
 		)
 	)
-	(global_label "GND"
-		(shape passive)
-		(at 135.89 64.77 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
-		)
-		(uuid "23aa50e2-9505-4382-a43b-477344d86448")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 135.89 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "GND"
-		(shape passive)
-		(at 135.89 80.01 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
-		)
-		(uuid "25ab2a7e-6400-4aff-a769-a1c1265a85b4")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 135.89 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "VCC_1V8"
 		(shape passive)
-		(at 142.24 107.95 0)
+		(at 144.78 107.95 0)
 		(effects
 			(font
 				(size 1 1)
@@ -2400,28 +1977,6 @@
 			)
 		)
 	)
-	(global_label "GND"
-		(shape passive)
-		(at 93.98 121.92 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
-		)
-		(uuid "33ce86bf-599c-487e-940a-b5512ca1250c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 93.98 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "MIPI_CLK"
 		(shape passive)
 		(at 41.91 43.18 180)
@@ -2444,58 +1999,14 @@
 			)
 		)
 	)
-	(global_label "GND"
-		(shape passive)
-		(at 105.41 52.07 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right)
-		)
-		(uuid "446e2cf2-6533-4602-bba5-21060ca61901")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 105.41 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "ETH_T_P"
-		(shape passive)
-		(at 237.49 92.71 180)
-		(effects
-			(font
-				(size 1.08 1.08)
-			)
-			(justify right)
-		)
-		(uuid "5568014c-60ed-4080-a9e9-5b0afb308a7d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 237.49 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "MIPI_I2C_SCL"
 		(shape passive)
-		(at 63.5 83.82 180)
+		(at 66.04 83.82 0)
 		(effects
 			(font
 				(size 1 1)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "584fcbad-127d-4c84-a860-f9aec1c25ea0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
@@ -2510,36 +2021,14 @@
 			)
 		)
 	)
-	(global_label "GND"
+	(global_label "MIPI_I2C_SDA"
 		(shape passive)
-		(at 125.73 40.64 0)
+		(at 41.91 83.82 0)
 		(effects
 			(font
 				(size 1 1)
 			)
 			(justify left)
-		)
-		(uuid "5b20c03a-a6d0-4e20-af72-01f79bddc786")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 125.73 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "MIPI_I2C_SDA"
-		(shape passive)
-		(at 39.37 83.82 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right)
 		)
 		(uuid "5d63461c-6ee9-4ac7-8d8d-3db206c3e111")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
@@ -2598,31 +2087,9 @@
 			)
 		)
 	)
-	(global_label "GND"
-		(shape passive)
-		(at 135.89 57.15 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
-		)
-		(uuid "6846e8f7-eb83-4fdc-98a4-f3d009b42782")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 135.89 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "CAM_VANA_2V8"
 		(shape passive)
-		(at 45.72 107.95 0)
+		(at 48.26 107.95 0)
 		(effects
 			(font
 				(size 1 1)
@@ -2632,94 +2099,6 @@
 		(uuid "70d11e80-92aa-47a7-9d31-3deca260b411")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 45.72 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "GND"
-		(shape passive)
-		(at 135.89 49.53 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
-		)
-		(uuid "7ba25c50-39f2-4e9f-899c-c75c3deb4fab")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 135.89 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "ETH_R_P"
-		(shape passive)
-		(at 237.49 85.09 180)
-		(effects
-			(font
-				(size 1.08 1.08)
-			)
-			(justify right)
-		)
-		(uuid "8238b00f-46dd-4d08-a0d0-84c606784b9e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 237.49 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "ETH_R_N"
-		(shape passive)
-		(at 237.49 82.55 180)
-		(effects
-			(font
-				(size 1.08 1.08)
-			)
-			(justify right)
-		)
-		(uuid "88695be8-5dba-47da-b0d8-45fce7ae2b21")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 237.49 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "GND"
-		(shape passive)
-		(at 135.89 72.39 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
-		)
-		(uuid "9682d5ec-7f53-457d-b599-33b9ec6cafe0")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 135.89 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2818,94 +2197,6 @@
 			)
 		)
 	)
-	(global_label "ETH_T_N"
-		(shape passive)
-		(at 237.49 90.17 180)
-		(effects
-			(font
-				(size 1.08 1.08)
-			)
-			(justify right)
-		)
-		(uuid "b0b14501-596e-4f63-95db-ebec51b768e0")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 237.49 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "GND"
-		(shape passive)
-		(at 142.24 121.92 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
-		)
-		(uuid "bc4256a2-3f23-4b1d-a4bf-19f7f32d698c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 142.24 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "GND"
-		(shape passive)
-		(at 105.41 85.09 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right)
-		)
-		(uuid "bd02f392-32aa-40dd-b422-d37ce5158956")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 105.41 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "GND"
-		(shape passive)
-		(at 105.41 77.47 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right)
-		)
-		(uuid "c7717ae8-beed-4ba4-8ac1-c2f6b2130a1e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 105.41 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "MIPI_I2C_SDA"
 		(shape passive)
 		(at 105.41 82.55 180)
@@ -2918,28 +2209,6 @@
 		(uuid "ce363669-7b62-47ba-a236-5b68e59de46d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 105.41 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "GND"
-		(shape passive)
-		(at 45.72 121.92 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
-		)
-		(uuid "d9d1bd3b-354e-49c4-8ff0-7b062057bed9")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 45.72 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3028,28 +2297,6 @@
 		(uuid "f638b0aa-9cfd-4b52-9077-185b5f34c3be")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 135.89 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "GND"
-		(shape passive)
-		(at 105.41 69.85 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right)
-		)
-		(uuid "f729c5d1-d79d-425c-a3f8-ff2ab51d0fc9")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 105.41 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3238,7 +2485,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "22uF"
 			(at 96.52 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3249,7 +2496,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 94.945 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -3260,7 +2507,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/c508c8c9fb74608de8f27609d6b601ea.pdf?productCode=C315248"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C12891"
 			(at 93.98 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -3282,7 +2529,7 @@
 				)
 			)
 		)
-		(property "Voltage" "10V"
+		(property "Voltage" "25V"
 			(at 93.98 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -3293,7 +2540,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "20%"
+		(property "Tolerance" "10%"
 			(at 93.98 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -3326,7 +2573,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05A106MP5NUNC"
+		(property "MPN" "CL31A226KAHNNNE"
 			(at 93.98 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -3337,7 +2584,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C315248"
+		(property "LCSC Part" "C12891"
 			(at 93.98 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -3348,7 +2595,7 @@
 				)
 			)
 		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C315248.html"
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C12891.html"
 			(at 93.98 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -3599,160 +2846,6 @@
 			(project "rvcam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c"
 					(reference "#PWR0050")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x05")
-		(at 246.38 87.63 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5a2dffb4-42f5-4c41-952a-384bccad5366")
-		(property "Reference" "P4"
-			(at 246.38 74.93 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Ethernet"
-			(at 246.38 77.47 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical"
-			(at 246.38 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3b85a1cdf6ed945f2e278f00c1e42442.pdf?productCode=C492404"
-			(at 246.38 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 246.38 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "XFCN"
-			(at 246.38 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "PZ254V-11-05P"
-			(at 246.38 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C492404"
-			(at 246.38 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C492404.html"
-			(at 246.38 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Pitch" "2.54mm"
-			(at 246.38 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Rated Current" "3A"
-			(at 246.38 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b28b89f9-df20-4074-ab7c-441fd4914aea")
-		)
-		(pin "2"
-			(uuid "6c54adde-22f7-4fe1-bee7-e44c388e23aa")
-		)
-		(pin "3"
-			(uuid "db2b60d9-2303-4982-a741-04c6ebb47d41")
-		)
-		(pin "4"
-			(uuid "474576c5-4a8e-40ef-9140-37168efdfee8")
-		)
-		(pin "5"
-			(uuid "11dc6ee1-11a8-440c-b5a0-73ca78c5782c")
-		)
-		(instances
-			(project "rvcam"
-				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c"
-					(reference "P4")
 					(unit 1)
 				)
 			)
@@ -4395,7 +3488,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/f00257c5d5f895760eced21f9a373840.pdf?productCode=C2903663"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307380"
 			(at 133.35 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -4450,7 +3543,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "CCTC"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 133.35 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -4461,7 +3554,7 @@
 				)
 			)
 		)
-		(property "MPN" "TCC0201X5R104K160ZT"
+		(property "MPN" "CL03A104KO3NNNC"
 			(at 133.35 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -4472,7 +3565,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2903663"
+		(property "LCSC Part" "C307380"
 			(at 133.35 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -4483,7 +3576,7 @@
 				)
 			)
 		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C2903663.html"
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C307380.html"
 			(at 133.35 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -4761,7 +3854,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "22uF"
 			(at 48.26 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4772,7 +3865,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 46.685 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -4783,7 +3876,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/c508c8c9fb74608de8f27609d6b601ea.pdf?productCode=C315248"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C12891"
 			(at 45.72 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -4805,7 +3898,7 @@
 				)
 			)
 		)
-		(property "Voltage" "10V"
+		(property "Voltage" "25V"
 			(at 45.72 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -4816,7 +3909,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "20%"
+		(property "Tolerance" "10%"
 			(at 45.72 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -4849,7 +3942,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05A106MP5NUNC"
+		(property "MPN" "CL31A226KAHNNNE"
 			(at 45.72 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -4860,7 +3953,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C315248"
+		(property "LCSC Part" "C12891"
 			(at 45.72 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -4871,7 +3964,7 @@
 				)
 			)
 		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C315248.html"
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C12891.html"
 			(at 45.72 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -4971,5 +4064,111 @@
 				)
 			)
 		)
+	)
+	(wire (pts (xy 93.98 107.95) (xy 96.52 107.95)) (stroke (width 0) (type default)) (uuid "a467d14b-3dcb-4118-97bc-10cbd0c00717"))
+	(wire (pts (xy 142.24 107.95) (xy 144.78 107.95)) (stroke (width 0) (type default)) (uuid "628b0d9d-a54d-403a-be4d-c3ab7de30275"))
+	(wire (pts (xy 63.5 83.82) (xy 66.04 83.82)) (stroke (width 0) (type default)) (uuid "df6f0fa5-a610-4fa6-b99e-1be0ce68ee35"))
+	(wire (pts (xy 39.37 83.82) (xy 41.91 83.82)) (stroke (width 0) (type default)) (uuid "79331c8d-94b4-4159-9ae6-bf3397b8988f"))
+	(wire (pts (xy 45.72 107.95) (xy 48.26 107.95)) (stroke (width 0) (type default)) (uuid "00558715-0d0a-407c-8975-5bd388e45736"))
+	(wire (pts (xy 135.89 82.55) (xy 151.13 82.55)) (stroke (width 0) (type default)) (uuid "f095ee76-bedf-4c19-a7fd-a2e705f1374d"))
+	(wire (pts (xy 64.77 43.18) (xy 80.01 43.18)) (stroke (width 0) (type default)) (uuid "024c8100-8f2e-49f3-be1e-67b661b7b20f"))
+	(symbol (lib_id "power:GND") (at 125.73 93.98 0) (unit 1) (in_bom yes) (on_board yes) (uuid "e299a7ac-16b8-44f8-b12c-03651381790d")
+		(property "Reference" "#PWR0104" (at 125.73 93.98 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 125.73 98.425 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "58cef2ac-ed66-4dc3-8edc-c7bf7ac1225a"))
+		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c" (reference "#PWR0104") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 135.89 85.09 0) (unit 1) (in_bom yes) (on_board yes) (uuid "3f438f0d-0b57-4c77-af1e-dd1d26fbe613")
+		(property "Reference" "#PWR0105" (at 135.89 85.09 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 135.89 89.535 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "15820d87-02d2-4089-a293-a59a5f48aa38"))
+		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c" (reference "#PWR0105") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 153.67 64.77 0) (unit 1) (in_bom yes) (on_board yes) (uuid "a56028c7-85c4-4966-96a6-38bf8aa4dccb")
+		(property "Reference" "#PWR0106" (at 153.67 64.77 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 153.67 69.215 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "be540e9d-dca0-4c60-82cb-1705cf0c6a36"))
+		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c" (reference "#PWR0106") (unit 1))))
+	)
+	(wire (pts (xy 135.89 64.77) (xy 153.67 64.77)) (stroke (width 0) (type default)) (uuid "1eba7d69-ccdd-49e9-a034-09ce54cb471e"))
+	(symbol (lib_id "power:GND") (at 153.67 80.01 0) (unit 1) (in_bom yes) (on_board yes) (uuid "5971cbe4-46d4-4620-b43f-ed8bd12765ac")
+		(property "Reference" "#PWR0107" (at 153.67 80.01 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 153.67 84.455 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "8f6ec037-a02b-460a-a4ca-eae4247b6836"))
+		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c" (reference "#PWR0107") (unit 1))))
+	)
+	(wire (pts (xy 135.89 80.01) (xy 153.67 80.01)) (stroke (width 0) (type default)) (uuid "cf5a3403-e424-48ee-8087-b6d88ce3dd0f"))
+	(symbol (lib_id "power:GND") (at 93.98 121.92 0) (unit 1) (in_bom yes) (on_board yes) (uuid "00a2fded-f2bf-4667-a4d3-735486985605")
+		(property "Reference" "#PWR0108" (at 93.98 121.92 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 93.98 126.365 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "a4bb3b71-bdeb-4b34-9e43-4de891847095"))
+		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c" (reference "#PWR0108") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 96.52 52.07 0) (unit 1) (in_bom yes) (on_board yes) (uuid "f05c56b0-cc2f-4686-8142-b2cc258ccd75")
+		(property "Reference" "#PWR0109" (at 96.52 52.07 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 96.52 56.515 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "dbca7d31-cd14-4efe-a2ae-fe7456be0272"))
+		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c" (reference "#PWR0109") (unit 1))))
+	)
+	(wire (pts (xy 105.41 52.07) (xy 96.52 52.07)) (stroke (width 0) (type default)) (uuid "54db7bf7-a815-4308-9b47-16c1ee013df9"))
+	(symbol (lib_id "power:GND") (at 125.73 40.64 0) (unit 1) (in_bom yes) (on_board yes) (uuid "bf192059-e61f-4c91-a7f3-0c7454933f4c")
+		(property "Reference" "#PWR0110" (at 125.73 40.64 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 125.73 45.085 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "a9ca1e16-f696-4b48-b4c8-8e3b7039b83a"))
+		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c" (reference "#PWR0110") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 151.13 57.15 0) (unit 1) (in_bom yes) (on_board yes) (uuid "5a87730a-c53f-40ab-a36d-fa1f928d0590")
+		(property "Reference" "#PWR0111" (at 151.13 57.15 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 151.13 61.595 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "7ed3e326-2fc8-4f66-bd57-5e004154a3a1"))
+		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c" (reference "#PWR0111") (unit 1))))
+	)
+	(wire (pts (xy 135.89 57.15) (xy 151.13 57.15)) (stroke (width 0) (type default)) (uuid "5dae0f53-a5a6-482a-bd43-5cab8199c684"))
+	(symbol (lib_id "power:GND") (at 138.43 46.99 0) (unit 1) (in_bom yes) (on_board yes) (uuid "d6a27fa9-34e8-415f-bbe5-e8df470fcdd1")
+		(property "Reference" "#PWR0112" (at 138.43 46.99 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 138.43 51.435 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "15ba2353-59a4-4796-b932-8d497cf11de5"))
+		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c" (reference "#PWR0112") (unit 1))))
+	)
+	(wire (pts (xy 135.89 49.53) (xy 135.89 46.99)) (stroke (width 0) (type default)) (uuid "6d9fbefe-ab37-40c9-8e01-8fac16082af1"))
+	(wire (pts (xy 135.89 46.99) (xy 138.43 46.99)) (stroke (width 0) (type default)) (uuid "cc97f792-f7e7-4694-a28d-90afac3a820c"))
+	(symbol (lib_id "power:GND") (at 151.13 72.39 0) (unit 1) (in_bom yes) (on_board yes) (uuid "731b0d64-0edf-4395-8ff2-28dceafcf045")
+		(property "Reference" "#PWR0113" (at 151.13 72.39 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 151.13 76.835 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "f97e259a-ac29-4d41-9e64-94529e5483d1"))
+		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c" (reference "#PWR0113") (unit 1))))
+	)
+	(wire (pts (xy 135.89 72.39) (xy 151.13 72.39)) (stroke (width 0) (type default)) (uuid "8b4d8d18-ecf7-474a-9dee-73aff1b45525"))
+	(symbol (lib_id "power:GND") (at 142.24 121.92 0) (unit 1) (in_bom yes) (on_board yes) (uuid "ffd6fba9-0122-4ddb-abc8-d66a9a231e83")
+		(property "Reference" "#PWR0114" (at 142.24 121.92 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 142.24 126.365 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "39fb89cb-e58b-435a-b824-3dfef37ea6d5"))
+		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c" (reference "#PWR0114") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 105.41 85.09 0) (unit 1) (in_bom yes) (on_board yes) (uuid "c2f1034b-022e-4dfb-8e35-349e4baf3865")
+		(property "Reference" "#PWR0115" (at 105.41 85.09 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 105.41 89.535 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "48a852db-4ae6-4fe1-801f-186fe07692af"))
+		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c" (reference "#PWR0115") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 102.87 74.93 0) (unit 1) (in_bom yes) (on_board yes) (uuid "a9f0075b-6410-4d25-95f3-ea43b4571c91")
+		(property "Reference" "#PWR0116" (at 102.87 74.93 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 102.87 79.375 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "2d6b860b-e015-4090-a619-91c4676bded2"))
+		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c" (reference "#PWR0116") (unit 1))))
+	)
+	(wire (pts (xy 105.41 77.47) (xy 105.41 74.93)) (stroke (width 0) (type default)) (uuid "7048810a-73e9-431a-af6d-d53a95beb802"))
+	(wire (pts (xy 105.41 74.93) (xy 102.87 74.93)) (stroke (width 0) (type default)) (uuid "354a3dc5-618f-4155-9a3e-9bce9e41ac37"))
+	(symbol (lib_id "power:GND") (at 45.72 121.92 0) (unit 1) (in_bom yes) (on_board yes) (uuid "b20f31a3-b810-4892-9bee-cde4e8271b1f")
+		(property "Reference" "#PWR0117" (at 45.72 121.92 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 45.72 126.365 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "121140f1-b470-404f-9bc2-2a45977563d4"))
+		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c" (reference "#PWR0117") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 105.41 69.85 0) (unit 1) (in_bom yes) (on_board yes) (uuid "dcecda44-eb8b-4793-94a6-424584698023")
+		(property "Reference" "#PWR0118" (at 105.41 69.85 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 105.41 74.295 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "46623498-490c-4a21-94d6-4ab601e166eb"))
+		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c" (reference "#PWR0118") (unit 1))))
 	)
 )
