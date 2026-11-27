@@ -1,0 +1,13 @@
+# Input switch and camera rails
+
+## USB-C to `VSYS_5V`
+
+Follow J1 VBUS to U5 TPS22917DBVR VIN pin 1 and C66, then U5 VOUT pin 6 to the downstream bulk, U4 VIN1/2/3 and VCC, and U6 VIN. Distinguish capacitance directly visible at cable insertion from capacitance behind U5. Include cable and switch drop at the combined operating load to bound VIN at both bucks. Relate the available input current to the intended USB source and board power budget. [USB input sheet](../../../../schematics/usb-input.kicad_sch) · [Project USB power assumptions](../../../../references/luckfox-pico/README.md#usb-input-power)
+
+C67 runs from CT pin 4 to **VIN**. R42/C68 delay ON pin 3. Leaving QOD pin 5 open disables quick output discharge. Estimate the capacitor charging current with `I = Ceff(V) × dV/dt`, then add the converters’ startup and load current. Use TI’s rise-time definition and test conditions. For the fitted 4.7 nF CT capacitor at 5 V the typical 10–90% rise time is about 8.46 ms. That interval spans 4 V. Check insertion droop at J1, ramp at `VSYS_5V`, and retained charge on a rapid reconnect. [TI TPS22917, Table 6-1, §§7.6 and 9.3](https://www.ti.com/lit/ds/symlink/tps22917.pdf) · [Capacitor audit and bias curves](../../../../bom/capacitor-audit.md)
+
+## Camera analog, core, and I/O supplies
+
+Trace U7 NCP163ASN280T1G IN/EN pins 1/3 on `VCC_3V3`, OUT pin 5 through `CAM_VANA_2V8` to H1 pad 1, and GND pin 2. Check worst-case input headroom against dropout at the intended load and temperature. Inspect C76 at IN and C77 at OUT and their returns. onsemi recommends at least 1 µF at IN and specifies 0.7 µF minimum effective output capacitance and ESR below 2 Ω. Include charging the camera bulk in the startup load. [Core and camera regulators](../../../../schematics/core-camera-power.kicad_sch) · [onsemi NCP163, pp. 2, 4 and 14](https://www.onsemi.com/pdf/datasheet/ncp163-d.pdf#page=14)
+
+Check H1 **carrier** pad numbers against the mating connector drawing. C69 at H1-1 (VANA), C70 at H1-29 (VCORE after L2), and C71 at H1-3 (1.8 V I/O via FB3) are the host-side capacitors. Check 10, 10, and 1 µF effective respectively at operating voltage, with short local returns at H1. Distinguish the module’s onboard bypass from these host values and U7’s local stability capacitor. ST allows any order for the three supplies and EXTCLK while RESETN is low. Verify H1-28 releases after the rails and clock settle. [Carrier camera sheet](../../../../schematics/camera.kicad_sch) · [ST module drawing, Fig. 1 note 2](../../../../references/cam-5943-081clr/CAM-5943-081CLR-schematic.pdf#page=1) · [VD5943, Table 7 and §4.2](../../../../references/cam-5943-081clr/VD5943-datasheet.pdf#page=18)

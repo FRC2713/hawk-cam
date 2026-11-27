@@ -1,0 +1,3 @@
+interface:
+  display_name: "KiCad Power Review"
+  short_description: "Review buck layout and processor power delivery"
