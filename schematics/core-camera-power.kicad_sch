@@ -2724,7 +2724,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b322e2c5418a720f91470a94c6dd8af9.pdf?productCode=C602037"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/467da0ada41276798cd90c623222a037.pdf?productCode=C86816"
 			(at 40.64 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -2745,7 +2745,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "muRata"
 			(at 40.64 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -2756,7 +2756,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A226MAYNNNE"
+		(property "MPN" "GRM21BR61E226ME44L"
 			(at 40.64 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -2767,7 +2767,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C602037"
+		(property "LCSC Part" "C86816"
 			(at 40.64 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -2778,7 +2778,7 @@
 				)
 			)
 		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C602037.html"
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C86816.html"
 			(at 40.64 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -3643,7 +3643,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C368809"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/9874915bdca4316f79bdc7cb48f2493d.pdf?productCode=C318563"
 			(at 118.11 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -3675,7 +3675,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05A475KP5NRNC"
+		(property "MPN" "CL05A475MO5NUNC"
 			(at 118.11 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -3686,7 +3686,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C368809"
+		(property "LCSC Part" "C318563"
 			(at 118.11 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -3697,7 +3697,7 @@
 				)
 			)
 		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C368809.html"
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C318563.html"
 			(at 118.11 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -3708,7 +3708,7 @@
 				)
 			)
 		)
-		(property "Voltage" "10V"
+		(property "Voltage" "16V"
 			(at 118.11 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -3719,7 +3719,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "10%"
+		(property "Tolerance" "20%"
 			(at 118.11 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -4234,7 +4234,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C368809"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/9874915bdca4316f79bdc7cb48f2493d.pdf?productCode=C318563"
 			(at 40.64 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -4266,7 +4266,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05A475KP5NRNC"
+		(property "MPN" "CL05A475MO5NUNC"
 			(at 40.64 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -4277,7 +4277,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C368809"
+		(property "LCSC Part" "C318563"
 			(at 40.64 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -4288,7 +4288,7 @@
 				)
 			)
 		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C368809.html"
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C318563.html"
 			(at 40.64 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -4299,7 +4299,7 @@
 				)
 			)
 		)
-		(property "Voltage" "10V"
+		(property "Voltage" "16V"
 			(at 40.64 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -4310,7 +4310,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "10%"
+		(property "Tolerance" "20%"
 			(at 40.64 144.78 0)
 			(hide yes)
 			(show_name no)

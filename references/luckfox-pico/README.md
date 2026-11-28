@@ -34,7 +34,7 @@ U1 pins 67–70 are open. Keep the GMAC disabled in the rvcam device tree. Pin 6
 
 ### Captured prototype
 
-rvcam boots from the W25N01KV SPI NAND at U2, as on the Mini B. R21 and C54 are DNP. R20 selects 3.3 V for VCCIO6. FB3 is fitted at 0 Ω on rvcam. The Mini drawing's net index shows no alternate onboard feed to VCC_1V8.
+rvcam boots from the W25N01KV SPI NAND at U2, as on the Mini B. R21, C39 and C54 are DNP. R20 selects 3.3 V for VCCIO6. FB3 is fitted at 0 Ω on rvcam. The Mini drawing's net index shows no alternate onboard feed to VCC_1V8.
 
 | Fitted processor supply path | U1 pins |
 |---|---|
@@ -79,9 +79,9 @@ Use a 3.3 V logic-level USB-to-UART adapter at **115200 baud, 8N1, no flow contr
 
 Rev A supports USB programming with the PC awake. PC suspend is outside the Rev A requirements.
 
-J1 VBUS feeds U5 (TI TPS22917DBVR, LCSC C2681320) with 4.7 µF nominal directly across its input at C66. U5 supplies U4 and U6 through `VSYS_5V`. The capacitors on the switched rail total 107.5 µF nominal, with about 46 µF effective at 5 V from typical DC-bias curves. C67 (4.7 nF, CT to VIN) sets the ramp. R42 (10 kΩ) and C68 (100 nF) delay the enable edge. U5 QOD is open. [Capacitor audit](../../bom/capacitor-audit.md) · [TI datasheet, §§7.6, 9.3–9.4](https://www.ti.com/lit/ds/symlink/tps22917.pdf) · [LCSC switch listing](https://www.lcsc.com/product-detail/C2681320.html)
+J1 VBUS feeds U5 (TI TPS22917DBVR, LCSC C2681320) with 4.7 µF nominal directly across its input at C66. U5 supplies U4 and U6 through `VSYS_5V`. The capacitors on the switched rail total 97.5 µF nominal, with 46.11 µF effective at 5 V from typical DC-bias curves. C67 (4.7 nF, CT to VIN) sets the ramp. R42 (10 kΩ) and C68 (100 nF) delay the enable edge. U5 QOD is open. [Capacitor audit](../../bom/capacitor-audit.md) · [TI datasheet, §§7.6, 9.3–9.4](https://www.ti.com/lit/ds/symlink/tps22917.pdf) · [LCSC switch listing](https://www.lcsc.com/product-detail/C2681320.html)
 
-At 5 V the typical 10–90% rise time is 8.5 ms. Using nominal capacitance, charging the bank through the middle 4 V of that ramp gives about 51 mA. Actual charging current depends on capacitance throughout the ramp, and USB also supplies the regulators and board load. Check J1 VBUS, VSYS_5V and total USB current at plug-in with the camera attached. J1 is the product's power input. [TI datasheet, §§7.5–7.6, 9.4](https://www.ti.com/lit/ds/symlink/tps22917.pdf)
+At 5 V the typical 10–90% rise time is 8.5 ms. Using nominal capacitance, charging the bank through the middle 4 V of that ramp gives about 46 mA. Actual charging current depends on capacitance throughout the ramp, and USB also supplies the regulators and board load. Check J1 VBUS, VSYS_5V and total USB current at plug-in with the camera attached. J1 is the product's power input. [TI datasheet, §§7.5–7.6, 9.4](https://www.ti.com/lit/ds/symlink/tps22917.pdf)
 
 ### USB cable presence
 

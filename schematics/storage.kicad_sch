@@ -1558,7 +1558,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C14445"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C52923"
 			(at 201.93 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -1580,7 +1580,7 @@
 				)
 			)
 		)
-		(property "Voltage" "10V"
+		(property "Voltage" "25V"
 			(at 201.93 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -1624,7 +1624,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05A105KP5NNNC"
+		(property "MPN" "CL05A105KA5NQNC"
 			(at 201.93 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -1635,7 +1635,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14445"
+		(property "LCSC Part" "C52923"
 			(at 201.93 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -1646,7 +1646,7 @@
 				)
 			)
 		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C14445.html"
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C52923.html"
 			(at 201.93 41.91 0)
 			(hide yes)
 			(show_name no)

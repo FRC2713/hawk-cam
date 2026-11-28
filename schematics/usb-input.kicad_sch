@@ -4623,7 +4623,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/61ea68bfd9114bb188d3b5500037ea97.pdf?productCode=C69335"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307467"
 			(at 162.56 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -4645,7 +4645,7 @@
 				)
 			)
 		)
-		(property "Voltage" "25V"
+		(property "Voltage" "35V"
 			(at 162.56 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -4689,7 +4689,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10A475KA8NQNC"
+		(property "MPN" "CL10A475KL8NRNC"
 			(at 162.56 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -4700,7 +4700,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C69335"
+		(property "LCSC Part" "C307467"
 			(at 162.56 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -4711,7 +4711,7 @@
 				)
 			)
 		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C69335.html"
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C307467.html"
 			(at 162.56 62.23 0)
 			(hide yes)
 			(show_name no)
