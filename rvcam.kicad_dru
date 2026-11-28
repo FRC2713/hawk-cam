@@ -6,7 +6,7 @@
 # These routing classes inherit Default's clearance. Limit the internal-land
 # allowance to their exact class sets so later, stricter net classes keep theirs.
 (rule "JLC SMD lands in the same footprint"
-    (condition "A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD' && A.Parent == B.Parent && (A.hasExactNetclass('Default') || A.hasExactNetclass('CSI_100ohm,Default') || A.hasExactNetclass('USB_90ohm,Default') || A.hasExactNetclass('FSPI_50ohm,Default') || A.hasExactNetclass('Power,Default')) && (B.hasExactNetclass('Default') || B.hasExactNetclass('CSI_100ohm,Default') || B.hasExactNetclass('USB_90ohm,Default') || B.hasExactNetclass('FSPI_50ohm,Default') || B.hasExactNetclass('Power,Default'))")
+    (condition "A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD' && A.Parent == B.Parent && (A.hasExactNetclass('Default') || A.hasExactNetclass('CSI_100ohm,Default') || A.hasExactNetclass('USB_90ohm,Default') || A.hasExactNetclass('FSPI_50ohm,Default') || A.hasExactNetclass('Camera_MCLK,Default') || A.hasExactNetclass('Crystal,Default') || A.hasExactNetclass('Analog_Sense,Default') || A.hasExactNetclass('Core_Power,Default') || A.hasExactNetclass('Power,Default') || A.hasExactNetclass('Local_Supply,Default') || A.hasExactNetclass('Buck_SW,Default') || A.hasExactNetclass('Core_SW,Default') || A.hasExactNetclass('Ground,Default')) && (B.hasExactNetclass('Default') || B.hasExactNetclass('CSI_100ohm,Default') || B.hasExactNetclass('USB_90ohm,Default') || B.hasExactNetclass('FSPI_50ohm,Default') || B.hasExactNetclass('Camera_MCLK,Default') || B.hasExactNetclass('Crystal,Default') || B.hasExactNetclass('Analog_Sense,Default') || B.hasExactNetclass('Core_Power,Default') || B.hasExactNetclass('Power,Default') || B.hasExactNetclass('Local_Supply,Default') || B.hasExactNetclass('Buck_SW,Default') || B.hasExactNetclass('Core_SW,Default') || B.hasExactNetclass('Ground,Default'))")
     (constraint clearance (min 0.15mm)))
 
 (rule "U1 and H1 track escape at 0.35 mm pitch"
@@ -17,53 +17,225 @@
 # The project net classes supply the routing widths and differential gap.
 (rule "Controlled impedance tracks on outer layers only"
     (layer inner)
-    (condition "A.hasNetclass('CSI_100ohm') || A.hasNetclass('USB_90ohm') || A.hasNetclass('FSPI_50ohm')")
+    (condition "A.hasNetclass('CSI_100ohm') || A.hasNetclass('USB_90ohm') || A.hasNetclass('FSPI_50ohm') || A.hasNetclass('Camera_MCLK')")
     (constraint disallow track))
 
 (rule "Outer microstrip clearance to same-layer pours"
     (layer outer)
-    (condition "A.Type == 'Zone' && (B.Type == 'Track' || B.Type == 'Arc') && (B.hasNetclass('CSI_100ohm') || B.hasNetclass('USB_90ohm') || B.hasNetclass('FSPI_50ohm'))")
+    (condition "A.Type == 'Zone' && (B.Type == 'Track' || B.Type == 'Arc') && (B.hasNetclass('CSI_100ohm') || B.hasNetclass('USB_90ohm') || B.hasNetclass('FSPI_50ohm') || B.hasNetclass('Camera_MCLK'))")
     (constraint clearance (min 0.50mm)))
 
-# Review parallel runs outside the 8 mil design gap +/- 1 mil. The width
-# and gap advisories describe CAD geometry; JLCPCB controls finished impedance.
+# Review coupled runs outside 8 mil +/- 1 mil. JLCPCB controls finished impedance.
 (rule "Review camera and USB coupled trace gap"
     (layer outer)
     (condition "A.hasNetclass('CSI_100ohm') || A.hasNetclass('USB_90ohm')")
     (constraint diff_pair_gap (min 7mil) (opt 8mil) (max 9mil))
     (severity warning))
 
-# Warn on a wrong CAD width on longer segments, including imported tracks.
-# A 5 um rounding allowance and short pin escapes are intentional.
-(rule "Review CSI trunk width"
-    (layer outer)
-    (condition "A.hasNetclass('CSI_100ohm') && (A.Width < 0.114mm || A.Width > 0.124mm)")
-    (constraint track_segment_length (max 1mm))
-    (severity warning))
+(rule "Default routing width"
+    (constraint track_width (min 0.2mm) (opt 0.2mm) (max 0.2mm)))
 
-(rule "Review USB trunk width"
-    (layer outer)
-    (condition "A.hasNetclass('USB_90ohm') && (A.Width < 0.149mm || A.Width > 0.159mm)")
-    (constraint track_segment_length (max 1mm))
-    (severity warning))
+(rule "CSI_100ohm routing width"
+    (condition "A.hasNetclass('CSI_100ohm')")
+    (constraint track_width (min 0.119mm) (opt 0.119mm) (max 0.119mm)))
 
-(rule "Review FSPI trunk width"
-    (layer outer)
-    (condition "A.hasNetclass('FSPI_50ohm') && (A.Width < 0.146mm || A.Width > 0.156mm)")
-    (constraint track_segment_length (max 1mm))
-    (severity warning))
+(rule "USB_90ohm / FSPI_50ohm / Camera_MCLK / Crystal / Analog_Sense routing width"
+    (condition "A.hasNetclass('USB_90ohm') || A.hasNetclass('FSPI_50ohm') || A.hasNetclass('Camera_MCLK') || A.hasNetclass('Crystal') || A.hasNetclass('Analog_Sense')")
+    (constraint track_width (min 6mil) (opt 6mil) (max 6mil)))
+
+(rule "Core_Power routing width"
+    (condition "A.hasNetclass('Core_Power')")
+    (constraint track_width (min 1mm) (opt 1mm) (max 1mm)))
+
+(rule "Power / Buck_SW routing width"
+    (condition "A.hasNetclass('Power') || A.hasNetclass('Buck_SW')")
+    (constraint track_width (min 0.5mm) (opt 0.5mm) (max 0.5mm)))
+
+(rule "Local_Supply routing width"
+    (condition "A.hasNetclass('Local_Supply')")
+    (constraint track_width (min 0.3mm) (opt 0.3mm) (max 0.3mm)))
+
+(rule "Core_SW routing width"
+    (condition "A.hasNetclass('Core_SW')")
+    (constraint track_width (min 0.8mm) (opt 0.8mm) (max 0.8mm)))
+
+(rule "Ground routing width"
+    (condition "A.hasNetclass('Ground')")
+    (constraint track_width (min 0.25mm) (opt 0.25mm) (max 0.25mm)))
+
+# Each footprint landing has a small contact marker inside its pad. A short track may
+# use the listed width only when its copper touches the marker and fits wholly in the
+# matching landing on the pad layer. Normal class widths also work at the landing.
+(rule "AVDD1V8_USB 0.14mm pad exit"
+    (condition "A.NetName == 'AVDD1V8_USB' && A.Width == 0.14mm && A.intersectsArea('Contact 0.14 AVDD1V8_USB') && A.enclosedByArea('Landing 0.14 AVDD1V8_USB')")
+    (constraint track_width (min 0.14mm) (opt 0.14mm) (max 0.14mm)))
+
+(rule "CAM_VANA_2V8 0.14mm pad exit"
+    (condition "A.NetName == 'CAM_VANA_2V8' && A.Width == 0.14mm && A.intersectsArea('Contact 0.14 CAM_VANA_2V8') && A.enclosedByArea('Landing 0.14 CAM_VANA_2V8')")
+    (constraint track_width (min 0.14mm) (opt 0.14mm) (max 0.14mm)))
+
+(rule "CAM_VCORE_1V15 0.14mm pad exit"
+    (condition "A.NetName == 'CAM_VCORE_1V15' && A.Width == 0.14mm && A.intersectsArea('Contact 0.14 CAM_VCORE_1V15') && A.enclosedByArea('Landing 0.14 CAM_VCORE_1V15')")
+    (constraint track_width (min 0.14mm) (opt 0.14mm) (max 0.14mm)))
+
+(rule "CPU_SWCLK 0.14mm pad exit"
+    (condition "A.NetName == 'CPU_SWCLK' && A.Width == 0.14mm && A.intersectsArea('Contact 0.14 CPU_SWCLK') && A.enclosedByArea('Landing 0.14 CPU_SWCLK')")
+    (constraint track_width (min 0.14mm) (opt 0.14mm) (max 0.14mm)))
+
+(rule "CPU_SWDIO 0.14mm pad exit"
+    (condition "A.NetName == 'CPU_SWDIO' && A.Width == 0.14mm && A.intersectsArea('Contact 0.14 CPU_SWDIO') && A.enclosedByArea('Landing 0.14 CPU_SWDIO')")
+    (constraint track_width (min 0.14mm) (opt 0.14mm) (max 0.14mm)))
+
+(rule "GND 0.14mm pad exit"
+    (condition "A.NetName == 'GND' && A.Width == 0.14mm && A.intersectsArea('Contact 0.14 GND') && A.enclosedByArea('Landing 0.14 GND')")
+    (constraint track_width (min 0.14mm) (opt 0.14mm) (max 0.14mm)))
+
+(rule "GPIO1_A2_D 0.14mm pad exit"
+    (condition "A.NetName == 'GPIO1_A2_D' && A.Width == 0.14mm && A.intersectsArea('Contact 0.14 GPIO1_A2_D') && A.enclosedByArea('Landing 0.14 GPIO1_A2_D')")
+    (constraint track_width (min 0.14mm) (opt 0.14mm) (max 0.14mm)))
+
+(rule "GPIO3_C6_D 0.14mm pad exit"
+    (condition "A.NetName == 'GPIO3_C6_D' && A.Width == 0.14mm && A.intersectsArea('Contact 0.14 GPIO3_C6_D') && A.enclosedByArea('Landing 0.14 GPIO3_C6_D')")
+    (constraint track_width (min 0.14mm) (opt 0.14mm) (max 0.14mm)))
+
+(rule "MIPI_CSI_AVDD_1V8 0.14mm pad exit"
+    (condition "A.NetName == 'MIPI_CSI_AVDD_1V8' && A.Width == 0.14mm && A.intersectsArea('Contact 0.14 MIPI_CSI_AVDD_1V8') && A.enclosedByArea('Landing 0.14 MIPI_CSI_AVDD_1V8')")
+    (constraint track_width (min 0.14mm) (opt 0.14mm) (max 0.14mm)))
+
+(rule "MIPI_I2C_SCL 0.14mm pad exit"
+    (condition "A.NetName == 'MIPI_I2C_SCL' && A.Width == 0.14mm && A.intersectsArea('Contact 0.14 MIPI_I2C_SCL') && A.enclosedByArea('Landing 0.14 MIPI_I2C_SCL')")
+    (constraint track_width (min 0.14mm) (opt 0.14mm) (max 0.14mm)))
+
+(rule "MIPI_I2C_SDA 0.14mm pad exit"
+    (condition "A.NetName == 'MIPI_I2C_SDA' && A.Width == 0.14mm && A.intersectsArea('Contact 0.14 MIPI_I2C_SDA') && A.enclosedByArea('Landing 0.14 MIPI_I2C_SDA')")
+    (constraint track_width (min 0.14mm) (opt 0.14mm) (max 0.14mm)))
+
+(rule "MIPI_LVDS_RST 0.14mm pad exit"
+    (condition "A.NetName == 'MIPI_LVDS_RST' && A.Width == 0.14mm && A.intersectsArea('Contact 0.14 MIPI_LVDS_RST') && A.enclosedByArea('Landing 0.14 MIPI_LVDS_RST')")
+    (constraint track_width (min 0.14mm) (opt 0.14mm) (max 0.14mm)))
+
+(rule "OTP_ETH_TSADC_1V8 0.14mm pad exit"
+    (condition "A.NetName == 'OTP_ETH_TSADC_1V8' && A.Width == 0.14mm && A.intersectsArea('Contact 0.14 OTP_ETH_TSADC_1V8') && A.enclosedByArea('Landing 0.14 OTP_ETH_TSADC_1V8')")
+    (constraint track_width (min 0.14mm) (opt 0.14mm) (max 0.14mm)))
+
+(rule "UART2_RX_SOC 0.14mm pad exit"
+    (condition "A.NetName == 'UART2_RX_SOC' && A.Width == 0.14mm && A.intersectsArea('Contact 0.14 UART2_RX_SOC') && A.enclosedByArea('Landing 0.14 UART2_RX_SOC')")
+    (constraint track_width (min 0.14mm) (opt 0.14mm) (max 0.14mm)))
+
+(rule "UART2_TX_SOC 0.14mm pad exit"
+    (condition "A.NetName == 'UART2_TX_SOC' && A.Width == 0.14mm && A.intersectsArea('Contact 0.14 UART2_TX_SOC') && A.enclosedByArea('Landing 0.14 UART2_TX_SOC')")
+    (constraint track_width (min 0.14mm) (opt 0.14mm) (max 0.14mm)))
+
+(rule "VCC1V8_CODEC 0.14mm pad exit"
+    (condition "A.NetName == 'VCC1V8_CODEC' && A.Width == 0.14mm && A.intersectsArea('Contact 0.14 VCC1V8_CODEC') && A.enclosedByArea('Landing 0.14 VCC1V8_CODEC')")
+    (constraint track_width (min 0.14mm) (opt 0.14mm) (max 0.14mm)))
+
+(rule "VCCIO6 0.14mm pad exit"
+    (condition "A.NetName == 'VCCIO6' && A.Width == 0.14mm && A.intersectsArea('Contact 0.14 VCCIO6') && A.enclosedByArea('Landing 0.14 VCCIO6')")
+    (constraint track_width (min 0.14mm) (opt 0.14mm) (max 0.14mm)))
+
+(rule "VCC_1V8 0.14mm pad exit"
+    (condition "A.NetName == 'VCC_1V8' && A.Width == 0.14mm && A.intersectsArea('Contact 0.14 VCC_1V8') && A.enclosedByArea('Landing 0.14 VCC_1V8')")
+    (constraint track_width (min 0.14mm) (opt 0.14mm) (max 0.14mm)))
+
+(rule "VCC_3V3 0.14mm pad exit"
+    (condition "A.NetName == 'VCC_3V3' && A.Width == 0.14mm && A.intersectsArea('Contact 0.14 VCC_3V3') && A.enclosedByArea('Landing 0.14 VCC_3V3')")
+    (constraint track_width (min 0.14mm) (opt 0.14mm) (max 0.14mm)))
+
+(rule "VCC_DDR 0.14mm pad exit"
+    (condition "A.NetName == 'VCC_DDR' && A.Width == 0.14mm && A.intersectsArea('Contact 0.14 VCC_DDR') && A.enclosedByArea('Landing 0.14 VCC_DDR')")
+    (constraint track_width (min 0.14mm) (opt 0.14mm) (max 0.14mm)))
+
+(rule "VDD_0V9 0.14mm pad exit"
+    (condition "A.NetName == 'VDD_0V9' && A.Width == 0.14mm && A.intersectsArea('Contact 0.14 VDD_0V9') && A.enclosedByArea('Landing 0.14 VDD_0V9')")
+    (constraint track_width (min 0.14mm) (opt 0.14mm) (max 0.14mm)))
+
+(rule "GND 0.2mm pad exit"
+    (condition "A.NetName == 'GND' && A.Width == 0.2mm && A.intersectsArea('Contact 0.20 GND') && A.enclosedByArea('Landing 0.20 GND')")
+    (constraint track_width (min 0.2mm) (opt 0.2mm) (max 0.2mm)))
+
+(rule "LX1 0.2mm pad exit"
+    (condition "A.NetName == 'LX1' && A.Width == 0.2mm && A.intersectsArea('Contact 0.20 LX1') && A.enclosedByArea('Landing 0.20 LX1')")
+    (constraint track_width (min 0.2mm) (opt 0.2mm) (max 0.2mm)))
+
+(rule "LX2 0.2mm pad exit"
+    (condition "A.NetName == 'LX2' && A.Width == 0.2mm && A.intersectsArea('Contact 0.20 LX2') && A.enclosedByArea('Landing 0.20 LX2')")
+    (constraint track_width (min 0.2mm) (opt 0.2mm) (max 0.2mm)))
+
+(rule "LX3 0.2mm pad exit"
+    (condition "A.NetName == 'LX3' && A.Width == 0.2mm && A.intersectsArea('Contact 0.20 LX3') && A.enclosedByArea('Landing 0.20 LX3')")
+    (constraint track_width (min 0.2mm) (opt 0.2mm) (max 0.2mm)))
+
+(rule "VCC_3V3 0.2mm pad exit"
+    (condition "A.NetName == 'VCC_3V3' && A.Width == 0.2mm && A.intersectsArea('Contact 0.20 VCC_3V3') && A.enclosedByArea('Landing 0.20 VCC_3V3')")
+    (constraint track_width (min 0.2mm) (opt 0.2mm) (max 0.2mm)))
+
+(rule "VSYS_5V 0.2mm pad exit"
+    (condition "A.NetName == 'VSYS_5V' && A.Width == 0.2mm && A.intersectsArea('Contact 0.20 VSYS_5V') && A.enclosedByArea('Landing 0.20 VSYS_5V')")
+    (constraint track_width (min 0.2mm) (opt 0.2mm) (max 0.2mm)))
+
+(rule "Net-(U6-SW) 0.25mm pad exit"
+    (condition "A.NetName == 'Net-(U6-SW)' && A.Width == 0.25mm && A.intersectsArea('Contact 0.25 Net-(U6-SW)') && A.enclosedByArea('Landing 0.25 Net-(U6-SW)')")
+    (constraint track_width (min 0.25mm) (opt 0.25mm) (max 0.25mm)))
+
+(rule "VSYS_5V 0.25mm pad exit"
+    (condition "A.NetName == 'VSYS_5V' && A.Width == 0.25mm && A.intersectsArea('Contact 0.25 VSYS_5V') && A.enclosedByArea('Landing 0.25 VSYS_5V')")
+    (constraint track_width (min 0.25mm) (opt 0.25mm) (max 0.25mm)))
+
+(rule "VBUS 0.3mm pad exit"
+    (condition "A.NetName == 'VBUS' && A.Width == 0.3mm && A.intersectsArea('Contact 0.30 VBUS') && A.enclosedByArea('Landing 0.30 VBUS')")
+    (constraint track_width (min 0.3mm) (opt 0.3mm) (max 0.3mm)))
+
+(rule "VSYS_5V 0.3mm pad exit"
+    (condition "A.NetName == 'VSYS_5V' && A.Width == 0.3mm && A.intersectsArea('Contact 0.30 VSYS_5V') && A.enclosedByArea('Landing 0.30 VSYS_5V')")
+    (constraint track_width (min 0.3mm) (opt 0.3mm) (max 0.3mm)))
+
+(rule "VCC_1V8 0.35mm pad exit"
+    (condition "A.NetName == 'VCC_1V8' && A.Width == 0.35mm && A.intersectsArea('Contact 0.35 VCC_1V8') && A.enclosedByArea('Landing 0.35 VCC_1V8')")
+    (constraint track_width (min 0.35mm) (opt 0.35mm) (max 0.35mm)))
+
+(rule "VCC_DDR 0.35mm pad exit"
+    (condition "A.NetName == 'VCC_DDR' && A.Width == 0.35mm && A.intersectsArea('Contact 0.35 VCC_DDR') && A.enclosedByArea('Landing 0.35 VCC_DDR')")
+    (constraint track_width (min 0.35mm) (opt 0.35mm) (max 0.35mm)))
+
+(rule "VDD_0V9 0.35mm pad exit"
+    (condition "A.NetName == 'VDD_0V9' && A.Width == 0.35mm && A.intersectsArea('Contact 0.35 VDD_0V9') && A.enclosedByArea('Landing 0.35 VDD_0V9')")
+    (constraint track_width (min 0.35mm) (opt 0.35mm) (max 0.35mm)))
+
+(rule "Feedback divider supply pickups"
+    (condition "A.Width == 0.2mm && ((A.NetName == 'VCC_3V3' && A.intersectsCourtyard('R30')) || (A.NetName == 'CAM_VCORE_1V15' && A.intersectsCourtyard('R34')) || (A.NetName == 'VCC_DDR' && A.intersectsCourtyard('R36')) || (A.NetName == 'VDD_0V9' && A.intersectsCourtyard('R43'))) && A.intersectsArea('Contact 0.20 feedback pickup') && A.enclosedByArea('Landing 0.20 feedback pickup')")
+    (constraint track_width (min 0.2mm) (opt 0.2mm) (max 0.2mm)))
+
+(rule "Crystal signals stay on the component layer"
+    (condition "A.hasNetclass('Crystal')")
+    (constraint via_count (max 0)))
+
+(rule "Buck switching nodes stay on the component layer"
+    (condition "A.hasNetclass('Buck_SW') || A.hasNetclass('Core_SW')")
+    (constraint via_count (max 0)))
+
+# Track-to-track trunk clearances. Short enclosed pin launches inherit ordinary clearance.
+(rule "FSPI bus trunk spacing"
+    (condition "(A.Type == 'Track' || A.Type == 'Arc') && (B.Type == 'Track' || B.Type == 'Arc') && (A.hasNetclass('FSPI_50ohm') && !A.enclosedByArea('Signal launch FSPI_50ohm')) && (B.hasNetclass('FSPI_50ohm') && !B.enclosedByArea('Signal launch FSPI_50ohm'))")
+    (constraint clearance (min 12mil)))
+
+(rule "CSI spacing to other signal trunks"
+    (condition "(A.Type == 'Track' || A.Type == 'Arc') && (B.Type == 'Track' || B.Type == 'Arc') && (A.hasNetclass('CSI_100ohm') && !A.enclosedByArea('Signal launch CSI_100ohm')) && !AB.isCoupledDiffPair() && !B.enclosedByArea('Signal launch *')")
+    (constraint clearance (min 0.357mm)))
+
+(rule "USB spacing to other signal trunks"
+    (condition "(A.Type == 'Track' || A.Type == 'Arc') && (B.Type == 'Track' || B.Type == 'Arc') && (A.hasNetclass('USB_90ohm') && !A.enclosedByArea('Signal launch USB_90ohm')) && !AB.isCoupledDiffPair() && !B.enclosedByArea('Signal launch *')")
+    (constraint clearance (min 0.51mm)))
 
 # Rockchip RV1103G hardware guide, sections 3.3.3 and 3.3.6.
 (rule "CSI P to N skew within each pair"
     (condition "A.hasNetclass('CSI_100ohm')")
     (constraint skew (max 24mil) (within_diff_pairs)))
 
-# Each USB net branches at the reversible connector. Check both J1 paths
-# individually after routing, even when this total-copper screen passes.
-(rule "Review USB total copper skew across both branches"
+# J1 pins 2 and 3 carry the single USB data pair through D1 to U1.
+(rule "USB pair skew"
     (condition "A.hasNetclass('USB_90ohm')")
-    (constraint skew (max 30mil) (within_diff_pairs))
-    (severity warning))
+    (constraint skew (max 30mil) (within_diff_pairs)))
 
 (rule "JLC through vias only"
     (constraint disallow blind_via buried_via micro_via))
@@ -140,19 +312,19 @@
 # Later, more specific physical_clearance rules take precedence.
 (rule "JLC small chip to small chip land spacing"
     (layer outer)
-    (condition "A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD' && A.Parent != B.Parent && !A.Do_not_Populate && !B.Do_not_Populate && A.Library_Link == '*_SMD:*_0?0?_*Metric' && B.Library_Link == '*_SMD:*_0?0?_*Metric'")
+    (condition "A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD' && A.Parent != B.Parent && !A.Do_not_Populate && !B.Do_not_Populate && (A.Library_Link == '*_SMD:*_0?0?_*Metric' || A.Library_Link == 'rvlib:*_SenseTap_0?0?_*Metric' || A.Library_Link == 'rvlib:*_CoreEscape_0?0?_*Metric' || A.Library_Link == 'rvlib:*_RailLink_0?0?_*Metric') && (B.Library_Link == '*_SMD:*_0?0?_*Metric' || B.Library_Link == 'rvlib:*_SenseTap_0?0?_*Metric' || B.Library_Link == 'rvlib:*_CoreEscape_0?0?_*Metric' || B.Library_Link == 'rvlib:*_RailLink_0?0?_*Metric')")
     (constraint physical_clearance (min 0.15mm))
     (severity warning))
 
 (rule "JLC 0603 or 0805 to small chip land spacing"
     (layer outer)
-    (condition "A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD' && A.Parent != B.Parent && !A.Do_not_Populate && !B.Do_not_Populate && (A.Library_Link == '*_SMD:*_0603_*Metric' || A.Library_Link == '*_SMD:*_0805_*Metric') && B.Library_Link == '*_SMD:*_0?0?_*Metric'")
+    (condition "A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD' && A.Parent != B.Parent && !A.Do_not_Populate && !B.Do_not_Populate && (A.Library_Link == '*_SMD:*_0603_*Metric' || A.Library_Link == '*_SMD:*_0805_*Metric') && (B.Library_Link == '*_SMD:*_0?0?_*Metric' || B.Library_Link == 'rvlib:*_SenseTap_0?0?_*Metric' || B.Library_Link == 'rvlib:*_CoreEscape_0?0?_*Metric' || B.Library_Link == 'rvlib:*_RailLink_0?0?_*Metric')")
     (constraint physical_clearance (min 0.18mm))
     (severity warning))
 
 (rule "JLC 1206 to small chip land spacing"
     (layer outer)
-    (condition "A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD' && A.Parent != B.Parent && !A.Do_not_Populate && !B.Do_not_Populate && A.Library_Link == '*_SMD:*_1206_*Metric' && B.Library_Link == '*_SMD:*_0?0?_*Metric'")
+    (condition "A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD' && A.Parent != B.Parent && !A.Do_not_Populate && !B.Do_not_Populate && A.Library_Link == '*_SMD:*_1206_*Metric' && (B.Library_Link == '*_SMD:*_0?0?_*Metric' || B.Library_Link == 'rvlib:*_SenseTap_0?0?_*Metric' || B.Library_Link == 'rvlib:*_CoreEscape_0?0?_*Metric' || B.Library_Link == 'rvlib:*_RailLink_0?0?_*Metric')")
     (constraint physical_clearance (min 0.25mm))
     (severity warning))
 
@@ -164,7 +336,7 @@
 
 (rule "JLC SOT to chip land spacing"
     (layer outer)
-    (condition "A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD' && A.Parent != B.Parent && !A.Do_not_Populate && !B.Do_not_Populate && A.Library_Link == 'Package_TO_SOT_SMD:SOT-23*' && (B.Library_Link == '*_SMD:*_0?0?_*Metric' || B.Library_Link == '*_SMD:*_1206_*Metric')")
+    (condition "A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD' && A.Parent != B.Parent && !A.Do_not_Populate && !B.Do_not_Populate && A.Library_Link == 'Package_TO_SOT_SMD:SOT-23*' && ((B.Library_Link == '*_SMD:*_0?0?_*Metric' || B.Library_Link == 'rvlib:*_SenseTap_0?0?_*Metric' || B.Library_Link == 'rvlib:*_CoreEscape_0?0?_*Metric' || B.Library_Link == 'rvlib:*_RailLink_0?0?_*Metric') || B.Library_Link == '*_SMD:*_1206_*Metric')")
     (constraint physical_clearance (min 0.20mm))
     (severity warning))
 
@@ -176,6 +348,11 @@
 
 (rule "JLC QFN to chip, SOT or QFN land spacing"
     (layer outer)
-    (condition "A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD' && A.Parent != B.Parent && !A.Do_not_Populate && !B.Do_not_Populate && A.Library_Link == 'rvlib:*QFN-*' && (B.Library_Link == '*_SMD:*_0?0?_*Metric' || B.Library_Link == '*_SMD:*_1206_*Metric' || B.Library_Link == 'Package_TO_SOT_SMD:SOT-23*' || B.Library_Link == 'rvlib:*QFN-*')")
+    (condition "A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD' && A.Parent != B.Parent && !A.Do_not_Populate && !B.Do_not_Populate && A.Library_Link == 'rvlib:*QFN-*' && ((B.Library_Link == '*_SMD:*_0?0?_*Metric' || B.Library_Link == 'rvlib:*_SenseTap_0?0?_*Metric' || B.Library_Link == 'rvlib:*_CoreEscape_0?0?_*Metric' || B.Library_Link == 'rvlib:*_RailLink_0?0?_*Metric') || B.Library_Link == '*_SMD:*_1206_*Metric' || B.Library_Link == 'Package_TO_SOT_SMD:SOT-23*' || B.Library_Link == 'rvlib:*QFN-*')")
     (constraint physical_clearance (min 1.0mm))
     (severity warning))
+
+# The mechanical NPTH is the only pad permitted inside a screw clearance.
+(rule "M2 screw clearance for copper pads"
+    (condition "A.Type == 'Pad' && A.Pad_Type != 'NPTH, mechanical' && A.intersectsArea('M2 screw and boss clearance')")
+    (constraint disallow pad))

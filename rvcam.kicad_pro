@@ -77,7 +77,7 @@
       "rule_severities": {
         "annular_width": "error",
         "clearance": "error",
-        "connection_width": "warning",
+        "connection_width": "error",
         "copper_edge_clearance": "error",
         "copper_sliver": "warning",
         "courtyards_overlap": "error",
@@ -208,8 +208,16 @@
       ],
       "track_widths": [
         0.0,
-        0.1,
-        0.15
+        0.119,
+        0.14,
+        0.1524,
+        0.2,
+        0.25,
+        0.3,
+        0.35,
+        0.5,
+        0.8,
+        1.0
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -530,6 +538,22 @@
         "wire_width": 6
       },
       {
+        "name": "Analog_Sense",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 5,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.1524,
+        "tuning_profile": ""
+      },
+      {
+        "name": "Buck_SW",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 9,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "tuning_profile": ""
+      },
+      {
         "diff_pair_gap": 0.2032,
         "diff_pair_width": 0.119,
         "name": "CSI_100ohm",
@@ -542,31 +566,81 @@
         "via_drill": 0.2
       },
       {
-        "name": "FSPI_50ohm",
+        "name": "Camera_MCLK",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 2,
+        "priority": 3,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.151,
+        "track_width": 0.1524,
         "tuning_profile": "",
         "via_diameter": 0.45,
         "via_drill": 0.2
       },
       {
+        "name": "Core_Power",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 6,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 1,
+        "tuning_profile": ""
+      },
+      {
+        "name": "Core_SW",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 10,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.8,
+        "tuning_profile": ""
+      },
+      {
+        "name": "Crystal",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 4,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.1524,
+        "tuning_profile": ""
+      },
+      {
+        "name": "FSPI_50ohm",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.1524,
+        "tuning_profile": "",
+        "via_diameter": 0.45,
+        "via_drill": 0.2
+      },
+      {
+        "name": "Ground",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 11,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.25,
+        "tuning_profile": ""
+      },
+      {
+        "name": "Local_Supply",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 8,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.3,
+        "tuning_profile": ""
+      },
+      {
         "name": "Power",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 3,
+        "priority": 7,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.5,
         "tuning_profile": ""
       },
       {
         "diff_pair_gap": 0.2032,
-        "diff_pair_width": 0.154,
+        "diff_pair_width": 0.1524,
         "name": "USB_90ohm",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.154,
+        "track_width": 0.1524,
         "tuning_profile": "",
         "via_diameter": 0.45,
         "via_drill": 0.2
@@ -578,6 +652,78 @@
     "net_colors": {},
     "netclass_assignments": {},
     "netclass_patterns": [
+      {
+        "netclass": "Default",
+        "pattern": "CPU_SWCLK"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "CPU_SWDIO"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "UART2_RX_SOC"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "UART2_TX_SOC"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Clock, recovery and debug/UART2_RX"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Clock, recovery and debug/UART2_TX"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "MIPI_I2C_SCL"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "MIPI_I2C_SDA"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "MIPI_LVDS_RST"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "GPIO1_A2_D"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "GPIO3_C6_D"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Clock, recovery and debug/NetLED1_A"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Clock, recovery and debug/NetLED2_A"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/Clock, recovery and debug/RECOVERY_KEY"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "CORE_PG"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/PMIC and buck outputs/EN1"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/PMIC and buck outputs/EN2"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/PMIC and buck outputs/EN3"
+      },
       {
         "netclass": "CSI_100ohm",
         "pattern": "MIPI_LVDS_CLK_P"
@@ -639,16 +785,88 @@
         "pattern": "FSPI_D3"
       },
       {
+        "netclass": "Camera_MCLK",
+        "pattern": "MIPI_CLK"
+      },
+      {
+        "netclass": "Camera_MCLK",
+        "pattern": "/Camera/MIPI_LVDS_MCLK0"
+      },
+      {
+        "netclass": "Crystal",
+        "pattern": "OSC_XIN"
+      },
+      {
+        "netclass": "Crystal",
+        "pattern": "OSC_XOUT"
+      },
+      {
+        "netclass": "Crystal",
+        "pattern": "/Clock, recovery and debug/XTAL_X2"
+      },
+      {
+        "netclass": "Analog_Sense",
+        "pattern": "FB1_SENSE"
+      },
+      {
+        "netclass": "Analog_Sense",
+        "pattern": "FB2_SENSE"
+      },
+      {
+        "netclass": "Analog_Sense",
+        "pattern": "FB3_SENSE"
+      },
+      {
+        "netclass": "Analog_Sense",
+        "pattern": "/Core and camera regulators/CORE_FB"
+      },
+      {
+        "netclass": "Analog_Sense",
+        "pattern": "/USB and input power/EFUSE_EN"
+      },
+      {
+        "netclass": "Analog_Sense",
+        "pattern": "/USB and input power/EFUSE_OV"
+      },
+      {
+        "netclass": "Analog_Sense",
+        "pattern": "Net-(U5-DVDT)"
+      },
+      {
+        "netclass": "Analog_Sense",
+        "pattern": "Net-(U5-ILM)"
+      },
+      {
+        "netclass": "Analog_Sense",
+        "pattern": "DRAM_ZQ"
+      },
+      {
+        "netclass": "Analog_Sense",
+        "pattern": "FEPHY_REXT"
+      },
+      {
+        "netclass": "Analog_Sense",
+        "pattern": "CODEC_VCM"
+      },
+      {
+        "netclass": "Analog_Sense",
+        "pattern": "RECOVERY"
+      },
+      {
+        "netclass": "Analog_Sense",
+        "pattern": "SARADC_IN1"
+      },
+      {
+        "netclass": "Core_Power",
+        "pattern": "VDD_0V9"
+      },
+      {
         "netclass": "Power",
         "pattern": "VBUS"
       },
       {
         "netclass": "Power",
         "pattern": "VSYS_5V"
-      },
-      {
-        "netclass": "Power",
-        "pattern": "VDD_0V9"
       },
       {
         "netclass": "Power",
@@ -661,6 +879,54 @@
       {
         "netclass": "Power",
         "pattern": "VCC_1V8"
+      },
+      {
+        "netclass": "Local_Supply",
+        "pattern": "AVDD1V8_USB"
+      },
+      {
+        "netclass": "Local_Supply",
+        "pattern": "MIPI_CSI_AVDD_1V8"
+      },
+      {
+        "netclass": "Local_Supply",
+        "pattern": "OTP_ETH_TSADC_1V8"
+      },
+      {
+        "netclass": "Local_Supply",
+        "pattern": "VCC1V8_CODEC"
+      },
+      {
+        "netclass": "Local_Supply",
+        "pattern": "VCCIO6"
+      },
+      {
+        "netclass": "Local_Supply",
+        "pattern": "CAM_VANA_2V8"
+      },
+      {
+        "netclass": "Local_Supply",
+        "pattern": "CAM_VCORE_1V15"
+      },
+      {
+        "netclass": "Buck_SW",
+        "pattern": "LX1"
+      },
+      {
+        "netclass": "Buck_SW",
+        "pattern": "LX2"
+      },
+      {
+        "netclass": "Buck_SW",
+        "pattern": "LX3"
+      },
+      {
+        "netclass": "Core_SW",
+        "pattern": "Net-(U6-SW)"
+      },
+      {
+        "netclass": "Ground",
+        "pattern": "GND"
       }
     ]
   },

@@ -19,7 +19,7 @@
 		)
 		(uuid "043115f0-3e67-53cf-9038-487d32c415f7")
 	)
-	(text "USB-C connector and controlled 5 V ramp"
+	(text "USB harness and controlled 5 V input"
 		(exclude_from_sim no)
 		(at 21.78 116.83 0)
 		(effects
@@ -151,7 +151,7 @@
 		)
 		(uuid "c2036a12-5e6c-5510-84ab-a9ebc057e330")
 	)
-	(text "Crystal, recovery switch, debug pads and LEDs"
+	(text "Crystal, recovery switch, debug header and LEDs"
 		(exclude_from_sim no)
 		(at 146.24 148.58 0)
 		(effects

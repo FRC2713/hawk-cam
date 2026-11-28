@@ -4066,7 +4066,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "rvlib:C_CoreEscape_0402_1005Metric"
 			(at 218.44 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -4529,7 +4529,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "rvlib:R_SenseTap_0402_1005Metric"
 			(at 190.5 60.96 0)
 			(hide yes)
 			(show_name no)
