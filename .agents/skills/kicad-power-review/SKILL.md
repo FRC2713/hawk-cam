@@ -15,7 +15,7 @@ For physical claims, inspect the relevant footprints and their transformed pads,
 
 Read the reference for the circuit under review. The project mappings are starting points to verify against the checkout.
 
-- For U4 or U6 placement, feedback, passives, and return paths, use [Buck regulators](references/buck-regulators.md).
+- For U4 processor and U8 camera buck placement, feedback, passives, and return paths, use [Buck regulators](references/buck-regulators.md).
 - For U1 supply pins, decoupling, load margin, or power-up order, use [RV1103G1 power delivery](references/processor-delivery.md).
 - For USB input, inrush, or camera supply loads, use [Input switch and camera rails](references/input-camera.md).
 

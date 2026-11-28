@@ -862,7 +862,7 @@
 		)
 		(uuid "6ce87656-2710-497a-ae4e-1a1be6f00aa5")
 	)
-	(text "U2 stores the boot image. Program it through the USB-C recovery port."
+	(text "Program U2 through J1 using the dedicated USB-A data harness."
 		(exclude_from_sim no)
 		(at 39.37 83.82 0)
 		(effects

@@ -78,6 +78,10 @@
     (condition "A.NetName == 'CAM_VCORE_1V15' && A.Width == 0.14mm && A.intersectsArea('Contact 0.14 CAM_VCORE_1V15') && A.enclosedByArea('Landing 0.14 CAM_VCORE_1V15')")
     (constraint track_width (min 0.14mm) (opt 0.14mm) (max 0.14mm)))
 
+(rule "CAM_IO_1V8 0.14mm pad exit"
+    (condition "A.NetName == 'CAM_IO_1V8' && A.Width == 0.14mm && A.intersectsArea('Contact 0.14 CAM_IO_1V8') && A.enclosedByArea('Landing 0.14 CAM_IO_1V8')")
+    (constraint track_width (min 0.14mm) (opt 0.14mm) (max 0.14mm)))
+
 (rule "CPU_SWCLK 0.14mm pad exit"
     (condition "A.NetName == 'CPU_SWCLK' && A.Width == 0.14mm && A.intersectsArea('Contact 0.14 CPU_SWCLK') && A.enclosedByArea('Landing 0.14 CPU_SWCLK')")
     (constraint track_width (min 0.14mm) (opt 0.14mm) (max 0.14mm)))
@@ -174,8 +178,8 @@
     (condition "A.NetName == 'VSYS_5V' && A.Width == 0.2mm && A.intersectsArea('Contact 0.20 VSYS_5V') && A.enclosedByArea('Landing 0.20 VSYS_5V')")
     (constraint track_width (min 0.2mm) (opt 0.2mm) (max 0.2mm)))
 
-(rule "Net-(U6-SW) 0.25mm pad exit"
-    (condition "A.NetName == 'Net-(U6-SW)' && A.Width == 0.25mm && A.intersectsArea('Contact 0.25 Net-(U6-SW)') && A.enclosedByArea('Landing 0.25 Net-(U6-SW)')")
+(rule "SW_CAM 0.25mm pad exit"
+    (condition "A.NetName == '/Core and camera regulators/SW_CAM' && A.Width == 0.25mm && A.intersectsArea('Contact 0.25 SW_CAM') && A.enclosedByArea('Landing 0.25 SW_CAM')")
     (constraint track_width (min 0.25mm) (opt 0.25mm) (max 0.25mm)))
 
 (rule "VSYS_5V 0.25mm pad exit"
@@ -203,7 +207,7 @@
     (constraint track_width (min 0.35mm) (opt 0.35mm) (max 0.35mm)))
 
 (rule "Feedback divider supply pickups"
-    (condition "A.Width == 0.2mm && ((A.NetName == 'VCC_3V3' && A.intersectsCourtyard('R30')) || (A.NetName == 'CAM_VCORE_1V15' && A.intersectsCourtyard('R34')) || (A.NetName == 'VCC_DDR' && A.intersectsCourtyard('R36')) || (A.NetName == 'VDD_0V9' && A.intersectsCourtyard('R43'))) && A.intersectsArea('Contact 0.20 feedback pickup') && A.enclosedByArea('Landing 0.20 feedback pickup')")
+    (condition "A.Width == 0.2mm && ((A.NetName == 'VCC_3V3' && A.intersectsCourtyard('R30')) || (A.NetName == 'VDD_0V9' && A.intersectsCourtyard('R34')) || (A.NetName == 'VCC_DDR' && A.intersectsCourtyard('R36')) || (A.NetName == 'CAM_VCORE_1V15' && A.intersectsCourtyard('R51'))) && A.intersectsArea('Contact 0.20 feedback pickup') && A.enclosedByArea('Landing 0.20 feedback pickup')")
     (constraint track_width (min 0.2mm) (opt 0.2mm) (max 0.2mm)))
 
 (rule "Crystal signals stay on the component layer"

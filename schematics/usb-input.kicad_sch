@@ -3227,7 +3227,7 @@
 			)
 		)
 	)
-	(text "OVLO 5.36 V nominal. Current limit 0.65 A nominal." (exclude_from_sim no) (at 127 147.32 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "2f05ed6f-7a6a-4423-ba91-06d4b145e803"))
+	(text "R59 DNP. Nominal OVLO trip 5.69 V, reconnect 5.17 V.\nU4 input operating limit 5.5 V. U5 current limit 0.65 A nominal." (exclude_from_sim no) (at 127 147.32 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "2f05ed6f-7a6a-4423-ba91-06d4b145e803"))
 	(text "DVDT 4.7 nF to GND. ITIMER open for minimum blanking." (exclude_from_sim no) (at 127 152.4 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "91aa5e55-b0f1-44d4-9082-7483d6869bc8"))
 	(wire (pts (xy 57.15 110.49) (xy 57.15 104.14)) (stroke (width 0) (type default)) (uuid "28f21f06-5d59-4566-842c-b771a22a9e8d"))
 	(global_label "VBUS" (shape bidirectional) (at 57.15 104.14 0) (effects (font (size 1 1)) (justify left)) (uuid "263e392e-4036-4b3c-a7c7-9116f43f4fe3"))
@@ -3267,7 +3267,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "fb95c9e2-9f3d-4923-bb06-2080da6584c8")
 		(property "Reference" "R59"
 			(at 80.010 113.030 0)

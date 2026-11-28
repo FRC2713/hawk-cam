@@ -63,7 +63,7 @@
 		)
 		(uuid "53ed97d7-a299-505e-9a64-d98fa134c1d8")
 	)
-	(text "EA3036C enables, feedback and output filters"
+	(text "U4 EA3036C processor supplies and sequencing"
 		(exclude_from_sim no)
 		(at 21.78 148.58 0)
 		(effects
@@ -129,7 +129,7 @@
 		)
 		(uuid "ac959eac-75b0-5013-aa16-268cf20f97ca")
 	)
-	(text "Processor core buck and camera analog LDO"
+	(text "U8 camera core, analog and I/O supplies"
 		(exclude_from_sim no)
 		(at 146.24 53.33 0)
 		(effects
