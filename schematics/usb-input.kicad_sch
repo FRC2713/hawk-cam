@@ -3227,7 +3227,7 @@
 			)
 		)
 	)
-	(text "OVLO 5.69 V nominal. Current limit 0.65 A nominal." (exclude_from_sim no) (at 127 147.32 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "2f05ed6f-7a6a-4423-ba91-06d4b145e803"))
+	(text "OVLO 5.36 V nominal. Current limit 0.65 A nominal." (exclude_from_sim no) (at 127 147.32 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "2f05ed6f-7a6a-4423-ba91-06d4b145e803"))
 	(text "DVDT 4.7 nF to GND. ITIMER open for minimum blanking." (exclude_from_sim no) (at 127 152.4 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "91aa5e55-b0f1-44d4-9082-7483d6869bc8"))
 	(wire (pts (xy 57.15 110.49) (xy 57.15 104.14)) (stroke (width 0) (type default)) (uuid "28f21f06-5d59-4566-842c-b771a22a9e8d"))
 	(global_label "VBUS" (shape bidirectional) (at 57.15 104.14 0) (effects (font (size 1 1)) (justify left)) (uuid "263e392e-4036-4b3c-a7c7-9116f43f4fe3"))
@@ -3258,4 +3258,166 @@
 	(wire (pts (xy 177.8 113.03) (xy 177.8 125.73)) (stroke (width 0) (type default)) (uuid "84ec9d65-19b1-45e0-941c-c2c664c3d59c"))
 	(wire (pts (xy 177.8 133.35) (xy 177.8 139.7)) (stroke (width 0) (type default)) (uuid "425f6594-901e-4d94-8b3c-16502efc2148"))
 	(global_label "GND" (shape bidirectional) (at 177.8 139.7 0) (effects (font (size 1 1)) (justify left)) (uuid "3a18895d-1c87-46eb-b1ed-90130c69a3c7"))
+	(symbol
+		(lib_id "Device:R")
+		(at 77.470 114.300 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fb95c9e2-9f3d-4923-bb06-2080da6584c8")
+		(property "Reference" "R59"
+			(at 80.010 113.030 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47K-1%"
+			(at 80.010 115.570 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "rvlib:R_SenseTap_0201_0603Metric"
+			(at 75.692 114.300 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C270345.pdf"
+			(at 77.470 114.300 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 77.470 114.300 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 77.470 114.300 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0201WMF4702TEE"
+			(at 77.470 114.300 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C270345"
+			(at 77.470 114.300 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C270345.html"
+			(at 77.470 114.300 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "50mW"
+			(at 77.470 114.300 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 77.470 114.300 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 77.470 114.300 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ff683f34-b010-45f3-a79f-f8ff58d5571e")
+		)
+		(pin "2"
+			(uuid "dd77a211-faed-4cc1-a85c-21562a018736")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
+					(reference "R59")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 77.47 110.49) (xy 77.47 104.14)) (stroke(width 0)(type default))(uuid "74f73560-7f53-4ffe-a09f-74175b0e9ede"))
+	(wire (pts (xy 77.47 104.14) (xy 93.98 104.14)) (stroke(width 0)(type default))(uuid "34253bd1-386d-4b65-82d4-477f403727b2"))
+	(wire (pts (xy 77.47 118.11) (xy 77.47 127)) (stroke(width 0)(type default))(uuid "320fc238-2ee6-458e-9ef5-7c69d2e1538b"))
+	(wire (pts (xy 77.47 127) (xy 93.98 127)) (stroke(width 0)(type default))(uuid "a4a80d65-e98f-412f-836c-383ffbf8e3b2"))
 )

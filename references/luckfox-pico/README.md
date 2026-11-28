@@ -40,7 +40,7 @@ rvcam boots from the W25N01KV SPI NAND at U2, as on the Mini B. R21, C39 and C54
 |---|---|
 | LX1 → L1, 3.251 V nominal | 7, 20, 27, 43, 51, 71 |
 | LX1 → L1 → R20 | 59 |
-| U6 TPS62823 → L4, 0.899 V nominal | 6, 36, 39, 44, 58, 73, 74, 75 |
+| LX2 → L2, 0.882 V nominal | 6, 36, 39, 44, 58, 73, 74, 75 |
 | LX3 → L3, 1.800 V nominal | 34, 35, 40 |
 | LX3 → L3 → FB3 | 38, 47 |
 | LX3 → L3 → FB3 → R2 | 17 |
@@ -48,13 +48,13 @@ rvcam boots from the W25N01KV SPI NAND at U2, as on the Mini B. R21, C39 and C54
 | LX3 → L3 → FB3 → FB2 | 66 |
 | LX3 → L3 → FB3 → R25 | 88 |
 
-U6 power-good releases the R33/C55 delay for U4 EN3 (DDR and 1.8 V I/O). DDR then charges R41/C60 for EN1 (3.251 V). The 3.251 V rail enables U4 EN2 (camera core) and U7 (camera analog). Measure rail order and spacing at cold start and rapid restart on the assembled board.
+VSYS_5V feeds all three U4 enables as on the Mini. R32 (10 kΩ) starts EN2 with C54 DNP. R33/C55 (100 kΩ/100 nF) delay EN3. R41/C60 (200 kΩ/100 nF) delay EN1. Measure core, DDR and 3.3 V spacing at the processor on cold plug and rapid restart. At 0.882 V nominal the shared core has only 32 mV to the 0.85 V operating minimum before regulator, divider and transient errors.
 
 U1 pins 41 and 89 connect to ground. Before the USB input switch was added, the KiCad export matched the Mini drawing across 118 electrical components and 419 contact assignments after connector and package mappings. ERC went from 59 errors and 18 warnings to zero errors and zero warnings.
 
 J1 is a right-angle 1 mm JST SH header. Build a dedicated USB-A data cable using the SHR-04V-S-B housing and SSH-003T-P0.2 contacts. Wire by molded pin number at each end. Pin 1 is +5 V, 2 D−, 3 D+, 4 GND. Maintain a twisted 90 Ω differential pair to the termination, minimize the unshielded pigtail and anchor the jacket to the enclosure. The board connector has no shield contact. A USB-C source requires a cable or adapter with the correct sink termination at its Type-C interface. Mark the device end USB 5 V to distinguish it from Qwiic/STEMMA QT cables. [JST board connector](https://www.lcsc.com/product-detail/C160404.html) · [Housing C394367](https://www.lcsc.com/product-detail/C394367.html) · [Contacts C160231](https://www.lcsc.com/product-detail/C160231.html) · [JST SH drawing](https://datasheet.lcsc.com/datasheet/pdf/40c649e22fa9bda892cfec952005fd51.pdf?productCode=C160404)
 
-H1 is the 30-contact Hirose BM28 camera receptacle (C3643247) for the CAM-5943-081CLR module. U4 LX2 supplies H1 pad 29 at 1.146 V. U7 supplies pad 1 at 2.8 V. FB3 feeds the 1.8 V I/O rail at pad 3. R46 holds camera reset low until the host drives it high after supplies and EXTCLK stabilize. The ST module schematic and VD5943 datasheet give the connector mapping, reset timing and host capacitor requirements. [CAM-5943-081CLR review and source drawings](../cam-5943-081clr/README.md)
+H1 is the 30-contact Hirose BM28 camera receptacle (C3643247) for the CAM-5943-081CLR module. U8 supplies H1 pad 29 at 1.146 V, pad 1 at 2.800 V and pad 3 at 1.805 V. U1-54 enables U8 after boot. The processor CSI receiver retains its own R25 feed. R46 holds camera reset low until the host drives it high after supplies and EXTCLK stabilize. The ST module schematic and VD5943 datasheet give the connector mapping, reset timing and host capacitor requirements. [CAM-5943-081CLR review and source drawings](../cam-5943-081clr/README.md)
 
 ### Programming and debug
 
@@ -81,9 +81,17 @@ Use a 3.3 V logic-level USB-to-UART adapter at **115200 baud, 8N1, no flow contr
 
 Rev A supports USB programming with the PC awake. PC suspend is outside the Rev A requirements.
 
-J1 VBUS feeds U5, the TPS259470ARPWR eFuse, through pin 5. C66 provides 4.7 µF at the input. U5 pin 6 supplies U4 and U6 on VSYS_5V. R42 (10 kΩ), R50 (5.1 kΩ) and C68 (100 nF) delay enable. R47 (3.74 kΩ) and R48 (1 kΩ), both 0.1%, set a nominal 5.69 V OVLO rising threshold (about 5.60–5.81 V including comparator limits and resistor tolerance). The nominal reconnect threshold is 5.17 V. Test hot-plug at a sustained 5.50 V: an insertion spike that trips OVLO may keep U5 off until VBUS drops below its reconnect threshold. R49 (5.1 kΩ) sets a nominal 0.654 A fault limit. Host current allocation must still be respected during normal operation. [TI datasheet](https://www.ti.com/lit/ds/symlink/tps25947.pdf) · [LCSC eFuse](https://www.lcsc.com/product-detail/C3662799.html)
+J1 VBUS feeds U5, the TPS259470ARPWR eFuse, through pin 5. C66 provides 4.7 µF at the input. U5 pin 6 supplies U4 and U8 on VSYS_5V. R42 (10 kΩ), R50 (5.1 kΩ) and C68 (100 nF) delay enable. R47 (3.74 kΩ) in parallel with R59 (47 kΩ) forms the upper OVLO leg above R48 (1 kΩ). Nominal trip and recovery are 5.357 V and 4.866 V. Using the TI rising/falling limits, resistor initial tolerances, worst-direction TCR mismatch over −40 to +85 °C and ±0.1 µA pin leakage gives 5.253–5.489 V rising and 4.778–5.009 V falling. Only 11 mV remains to U4’s 5.5 V operating limit at the upper static corner. During a spike the 1.2 µs typical cutoff delay allows overshoot. A return to 5.0 V may keep U5 off until a deeper input dip. R49 (5.1 kΩ) sets a nominal 0.654 A fault limit. Host current allocation must still be respected during normal operation. [TI datasheet](https://www.ti.com/lit/ds/symlink/tps25947.pdf) · [LCSC eFuse](https://www.lcsc.com/product-detail/C3662799.html)
 
-C67 (4.7 nF from DVDT to GND) sets a typical cold-start slope of 0.426 V/ms. With C39 unpopulated, the downstream bank is 97.5 µF nominal and 46.11 µF typical at 5 V. Charging the nominal bank at that slope draws about 42 mA near the start of the ramp. Measure J1 current and VSYS_5V during cold plug, rapid reconnect and recovery from overvoltage with the camera attached. Check USB high-speed enumeration and sustained camera streaming with the intended harness. The 470 variant recovers from OVLO in current limit and bypasses the DVDT ramp. [TI datasheet, §§7.3.3 and 7.3.5](https://www.ti.com/lit/ds/symlink/tps25947.pdf) · [Capacitor audit](../../bom/capacitor-audit.md)
+C67 (4.7 nF from DVDT to GND) sets a typical cold-start slope of 0.426 V/ms. With C39 unpopulated, the downstream bank is 106.9 µF nominal and 51.35 µF typical at 5 V. Charging the nominal bank at that slope draws about 46 mA near the start of the ramp. Measure J1 current and VSYS_5V during cold plug, rapid reconnect and recovery from overvoltage with the camera attached. Check USB high-speed enumeration and sustained camera streaming with the intended harness. The 470 variant recovers from OVLO in current limit and bypasses the DVDT ramp. [TI datasheet, §§7.3.3 and 7.3.5](https://www.ti.com/lit/ds/symlink/tps25947.pdf) · [Capacitor audit](../../bom/capacitor-audit.md)
+
+### One-camera USB power budget
+
+ST Table 25 gives 39.5 mA analog, 176 mA core and 0.52 mA I/O for full-frame global shutter at 60 fps, four lanes and 25 MHz. At 5 V input, the LDOs draw about 0.203 W including their feedback dividers. At an assumed 85–90% buck efficiency, VCORE adds 0.224–0.237 W. The resulting camera estimate is **0.43–0.44 W at USB**. Measure the two-lane, 24 MHz subsampled mode. [ST Tables 23 and 25](../cam-5943-081clr/VD5943-datasheet.pdf)
+
+A Pico Mini B measured 0.320 W running a CPU/USB RNDIS workload. Using it as a baseline gives **about 0.76 W plus the change in processor, DDR, ISP, encoder, USB and board losses under the intended stream**. The 2 W target allows roughly 1.56 W total for those non-camera loads. Record J1 voltage × current during sustained capture with the intended firmware and ambient temperature. Capture boot and camera-enable peaks separately. [Mini B workload and meter reading](https://github.com/themrleon/luckfox-pico-mini-b#but-can-it-run-doom-)
+
+U8 enables are ganged on default-low GPIO1_D3. VANA has about 47.7 µF nominal including C69, C77 and the module. Charging 80% of 2.8 V in TI’s typical 200 µs ramp would demand about 0.53 A on that LDO alone. Its rated output is 0.30 A. Bias, current limiting and load will change the ramp. Enable after boot and adequate USB allocation. Scope rail settling at H1 before releasing reset. Check VANA across temperature and load. ST allows only ±100 mV, while 3.5% of nominal consumes 98 mV before divider error. TI characterizes LDO accuracy at 1.2 V. Confirm the 2.8 V setting with TI for production limits. [TI §§8.5–8.6](https://www.ti.com/lit/ds/symlink/tps65000.pdf) · [ST §§4.2 and 7.2](../cam-5943-081clr/VD5943-datasheet.pdf)
 
 ### USB cable presence
 

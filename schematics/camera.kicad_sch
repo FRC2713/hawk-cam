@@ -1441,7 +1441,7 @@
 		)
 		(uuid "400c138e-4dd0-46bf-8e14-9eacc84c7dca")
 	)
-	(text "CAM-5943-081CLR   /   two-lane CSI-2, 24 MHz EXTCLK"
+	(text "CAM-5943-081CLR   /   1280 x 992 at 60 fps, two-lane CSI-2, 24 MHz EXTCLK"
 		(exclude_from_sim no)
 		(at 20.32 28 0)
 		(effects
@@ -2707,7 +2707,7 @@
 				)
 			)
 		)
-		(property "Value" "VCC_1V8"
+		(property "Value" "CAM_IO_1V8"
 			(at 98.11 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3775,7 +3775,7 @@
 				)
 			)
 		)
-		(property "Value" "VCC_1V8"
+		(property "Value" "CAM_IO_1V8"
 			(at 39.37 56.51 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5508,7 +5508,7 @@
 				)
 			)
 		)
-		(property "Value" "VCC_1V8"
+		(property "Value" "CAM_IO_1V8"
 			(at 152.08 107.95 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5780,6 +5780,84 @@
 			(project "rvcam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c"
 					(reference "#PWR0114")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 93.98 107.95 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "16b3875c-0238-43dc-9ce0-11b880d29d4a")
+		(property "Reference" "#FLG0112"
+			(at 93.98 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 93.98 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 93.98 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.98 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 93.98 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5fdf38b8-e53b-46b4-a157-e5408bd2714f")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c"
+					(reference "#FLG0112")
 					(unit 1)
 				)
 			)

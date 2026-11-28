@@ -1436,7 +1436,7 @@
 		)
 		(uuid "f827fc55-5511-53c0-b0b1-bce535825c2a")
 	)
-	(text "LX2   /   CAM_VCORE_1V15     1.146 V nominal"
+	(text "LX2   /   VDD_0V9     0.882 V nominal"
 		(exclude_from_sim no)
 		(at 115.57 80.01 0)
 		(effects
@@ -2430,16 +2430,7 @@
 		)
 		(uuid "587e606c-ed3f-437a-a5f8-19a9d122853b")
 	)
-	(wire
-		(pts
-			(xy 222.25 90.17) (xy 232.41 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5e092acc-c8b8-41a9-8bc6-5836c25f6cf7")
-	)
+
 	(wire
 		(pts
 			(xy 57.15 167.64) (xy 57.15 171.45)
@@ -3624,7 +3615,7 @@
 			)
 		)
 	)
-	(global_label "CORE_PG"
+	(global_label "VSYS_5V"
 		(shape passive)
 		(at 87.63 138.43 0)
 		(effects
@@ -4540,7 +4531,7 @@
 				)
 			)
 		)
-		(property "Value" "VCC_DDR"
+		(property "Value" "VSYS_5V"
 			(at 27.94 133.98 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4750,84 +4741,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 232.41 90.17 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "16b3875c-0238-43dc-9ce0-11b880d29d4a")
-		(property "Reference" "#FLG0112"
-			(at 232.41 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 232.41 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 232.41 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 232.41 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 232.41 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5fdf38b8-e53b-46b4-a157-e5408bd2714f")
-		)
-		(instances
-			(project "rvcam"
-				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/3dd2fcdc-6545-5c48-aa55-8646591d34fd"
-					(reference "#FLG0112")
-					(unit 1)
-				)
-			)
-		)
-	)
+
 	(symbol
 		(lib_id "Device:C")
 		(at 45.72 109.22 0)
@@ -5548,7 +5462,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "91K-1%"
+		(property "Value" "47K-1%"
 			(at 177.8 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5570,7 +5484,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C473474"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C270345.pdf"
 			(at 175.26 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -5603,7 +5517,7 @@
 				)
 			)
 		)
-		(property "MPN" "0201WMF9102TEE"
+		(property "MPN" "0201WMF4702TEE"
 			(at 175.26 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -5614,7 +5528,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C473474"
+		(property "LCSC Part" "C270345"
 			(at 175.26 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -5625,7 +5539,7 @@
 				)
 			)
 		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C473474.html"
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C270345.html"
 			(at 175.26 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -5929,7 +5843,7 @@
 				)
 			)
 		)
-		(property "Value" "VCC_3V3"
+		(property "Value" "VSYS_5V"
 			(at 57.15 133.985 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6476,7 +6390,7 @@
 				)
 			)
 		)
-		(property "Value" "1uF"
+		(property "Value" "100nF"
 			(at 91.44 165.1 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6486,7 +6400,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
 			(at 86.055 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -6497,7 +6411,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C14445"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307380"
 			(at 85.09 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -6519,7 +6433,7 @@
 				)
 			)
 		)
-		(property "Voltage" "10V"
+		(property "Voltage" "16V"
 			(at 85.09 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -6563,7 +6477,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05A105KP5NNNC"
+		(property "MPN" "CL03A104KO3NNNC"
 			(at 85.09 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -6574,7 +6488,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14445"
+		(property "LCSC Part" "C307380"
 			(at 85.09 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -6585,7 +6499,7 @@
 				)
 			)
 		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C14445.html"
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C307380.html"
 			(at 85.09 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -8980,7 +8894,7 @@
 				)
 			)
 		)
-		(property "Value" "CAM_VCORE_1V15"
+		(property "Value" "VDD_0V9"
 			(at 222.25 85.72 0)
 			(show_name no)
 			(do_not_autoplace no)

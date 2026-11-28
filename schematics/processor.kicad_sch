@@ -2019,10 +2019,8 @@
 		(at 231.14 127)
 		(uuid "29e35b0c-2272-4431-8e44-2bd7640f976e")
 	)
-	(no_connect
-		(at 231.14 129.54)
-		(uuid "3b8e37cb-e415-4454-9371-f11a9d4408a3")
-	)
+	(wire (pts (xy 231.140 129.540) (xy 236.220 129.540)) (stroke (width 0) (type default)) (uuid "e7fc00a2-d380-4ad8-a65a-887960f504ff"))
+	(global_label "CAM_EN" (shape passive) (at 236.220 129.540 0) (effects (font (size 0.9 0.9)) (justify left)) (uuid "b4a9ce8b-39dd-4cd9-bb48-07c753e82451"))
 	(no_connect
 		(at 231.14 132.08)
 		(uuid "3ce97555-6a63-426d-902a-f76f54ca0031")
