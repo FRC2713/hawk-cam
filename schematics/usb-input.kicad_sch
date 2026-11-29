@@ -948,7 +948,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Diode:SMF13A"
+		(symbol "Diode:SMF6V5A"
 			(pin_numbers
 				(hide yes)
 			)
@@ -971,7 +971,7 @@
 					)
 				)
 			)
-			(property "Value" "SMF13A"
+			(property "Value" "SMF6V5A"
 				(at 0 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1003,7 +1003,7 @@
 					)
 				)
 			)
-			(property "Description" "200W unidirectional Transil Transient Voltage Suppressor, 13Vrwm, SMF"
+			(property "Description" "200W unidirectional Transil Transient Voltage Suppressor, 6.5Vrwm, SMF"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1036,7 +1036,7 @@
 					)
 				)
 			)
-			(symbol "SMF13A_0_1"
+			(symbol "SMF6V5A_0_1"
 				(polyline
 					(pts
 						(xy -0.762 1.27) (xy -1.27 1.27) (xy -1.27 -1.27)
@@ -1062,7 +1062,7 @@
 					)
 				)
 			)
-			(symbol "SMF13A_1_1"
+			(symbol "SMF6V5A_1_1"
 				(pin passive line
 					(at -3.81 0 0)
 					(length 2.54)
@@ -1623,7 +1623,7 @@
 	(wire (pts (xy 146.05 49.53) (xy 156.21 49.53)) (stroke (width 0) (type default)) (uuid "52c9c765-1f3c-4c58-b4bd-702c55eaba91"))
 	(global_label "GND" (shape bidirectional) (at 156.21 49.53 0) (effects (font (size 1 1)) (justify left)) (uuid "2b62d9a2-6cfc-49be-bb7f-76b6c7261096"))
 	(symbol
-		(lib_id "Diode:SMF13A")
+		(lib_id "Diode:SMF6V5A")
 		(at 195.58 49.53 270)
 		(unit 1)
 		(body_style 1)
@@ -1644,7 +1644,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "SMF13A"
+		(property "Value" "SMF6.5A"
 			(at 192.4 50.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1666,7 +1666,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C3720690.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C720056.pdf"
 			(at 195.58 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -1677,7 +1677,7 @@
 				)
 			)
 		)
-		(property "Description" "200W unidirectional TVS diode, 13Vrwm, SOD-123FL (SMF)"
+		(property "Description" "200W unidirectional TVS diode, 6.5Vrwm, 11.2Vc max, SOD-123FL (SMF)"
 			(at 195.58 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -1688,7 +1688,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Meritek"
+		(property "Manufacturer" "Littelfuse"
 			(at 195.58 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -1699,7 +1699,7 @@
 				)
 			)
 		)
-		(property "MPN" "SMF13A"
+		(property "MPN" "SMF6.5A"
 			(at 195.58 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -1710,7 +1710,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C3720690"
+		(property "LCSC Part" "C720056"
 			(at 195.58 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -1721,7 +1721,7 @@
 				)
 			)
 		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C3720690.html"
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C720056.html"
 			(at 195.58 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -3202,7 +3202,7 @@
 			)
 		)
 	)
-	(text "R59 DNP. Nominal OVLO trip 5.69 V, reconnect 5.17 V.\nTPS62903 bucks rated 3–17 V VIN; D2 SMF13A clamps >13 V surges. U5 ILIM 0.65 A typ." (exclude_from_sim no) (at 127 147.32 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "2f05ed6f-7a6a-4423-ba91-06d4b145e803"))
+	(text "R59 DNP. Nominal OVLO trip 5.69 V (5.82 V max), reconnect 5.17 V.\nD2 SMF6.5A (6.5 Vrwm, 11.2 Vc max) keeps U5 EN/UVLO <= 3.78 V (<6.5 V abs max). U5 ILIM 0.65 A typ." (exclude_from_sim no) (at 127 147.32 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "2f05ed6f-7a6a-4423-ba91-06d4b145e803"))
 	(text "DVDT 4.7 nF to GND. ITIMER open for minimum blanking." (exclude_from_sim no) (at 127 152.4 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "91aa5e55-b0f1-44d4-9082-7483d6869bc8"))
 	(wire (pts (xy 57.15 110.49) (xy 57.15 104.14)) (stroke (width 0) (type default)) (uuid "28f21f06-5d59-4566-842c-b771a22a9e8d"))
 	(global_label "VBUS" (shape bidirectional) (at 57.15 104.14 0) (effects (font (size 1 1)) (justify left)) (uuid "263e392e-4036-4b3c-a7c7-9116f43f4fe3"))
