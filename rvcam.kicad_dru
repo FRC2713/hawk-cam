@@ -154,16 +154,12 @@
     (condition "A.NetName == 'GND' && A.Width == 0.2mm && A.intersectsArea('Contact 0.20 GND') && A.enclosedByArea('Landing 0.20 GND')")
     (constraint track_width (min 0.2mm) (opt 0.2mm) (max 0.2mm)))
 
-(rule "LX1 0.2mm pad exit"
-    (condition "A.NetName == 'LX1' && A.Width == 0.2mm && A.intersectsArea('Contact 0.20 LX1') && A.enclosedByArea('Landing 0.20 LX1')")
+(rule "TPS62903 SW 0.2mm pad exit"
+    (condition "(A.NetName == 'LX1' || A.NetName == 'LX2' || A.NetName == 'LX3' || A.NetName == '/Core and camera regulators/SW_CAM') && A.Width == 0.2mm && A.intersectsArea('Contact 0.20 buck_sw') && A.enclosedByArea('Landing 0.20 buck_sw')")
     (constraint track_width (min 0.2mm) (opt 0.2mm) (max 0.2mm)))
 
-(rule "LX2 0.2mm pad exit"
-    (condition "A.NetName == 'LX2' && A.Width == 0.2mm && A.intersectsArea('Contact 0.20 LX2') && A.enclosedByArea('Landing 0.20 LX2')")
-    (constraint track_width (min 0.2mm) (opt 0.2mm) (max 0.2mm)))
-
-(rule "LX3 0.2mm pad exit"
-    (condition "A.NetName == 'LX3' && A.Width == 0.2mm && A.intersectsArea('Contact 0.20 LX3') && A.enclosedByArea('Landing 0.20 LX3')")
+(rule "TPS62903 VOS 0.2mm pad exit"
+    (condition "(A.NetName == 'VDD_0V9' || A.NetName == 'VCC_DDR' || A.NetName == 'VCC_3V3' || A.NetName == 'CAM_VCORE_1V15') && A.Width == 0.2mm && A.intersectsArea('Contact 0.20 buck_vos') && A.enclosedByArea('Landing 0.20 buck_vos')")
     (constraint track_width (min 0.2mm) (opt 0.2mm) (max 0.2mm)))
 
 (rule "VCC_3V3 0.2mm pad exit"
@@ -173,14 +169,6 @@
 (rule "VSYS_5V 0.2mm pad exit"
     (condition "A.NetName == 'VSYS_5V' && A.Width == 0.2mm && A.intersectsArea('Contact 0.20 VSYS_5V') && A.enclosedByArea('Landing 0.20 VSYS_5V')")
     (constraint track_width (min 0.2mm) (opt 0.2mm) (max 0.2mm)))
-
-(rule "SW_CAM 0.25mm pad exit"
-    (condition "A.NetName == '/Core and camera regulators/SW_CAM' && A.Width == 0.25mm && A.intersectsArea('Contact 0.25 SW_CAM') && A.enclosedByArea('Landing 0.25 SW_CAM')")
-    (constraint track_width (min 0.25mm) (opt 0.25mm) (max 0.25mm)))
-
-(rule "VSYS_5V 0.25mm pad exit"
-    (condition "A.NetName == 'VSYS_5V' && A.Width == 0.25mm && A.intersectsArea('Contact 0.25 VSYS_5V') && A.enclosedByArea('Landing 0.25 VSYS_5V')")
-    (constraint track_width (min 0.25mm) (opt 0.25mm) (max 0.25mm)))
 
 (rule "VBUS 0.3mm pad exit"
     (condition "A.NetName == 'VBUS' && A.Width == 0.3mm && A.intersectsArea('Contact 0.30 VBUS') && A.enclosedByArea('Landing 0.30 VBUS')")
@@ -336,19 +324,19 @@
 
 (rule "JLC SOT to chip land spacing"
     (layer outer)
-    (condition "A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD' && A.Parent != B.Parent && !A.Do_not_Populate && !B.Do_not_Populate && A.Library_Link == 'Package_TO_SOT_SMD:SOT-23*' && ((B.Library_Link == '*_SMD:*_0?0?_*Metric' || B.Library_Link == 'rvlib:*_SenseTap_0?0?_*Metric' || B.Library_Link == 'rvlib:*_CoreEscape_0?0?_*Metric' || B.Library_Link == 'rvlib:*_RailLink_0?0?_*Metric') || B.Library_Link == '*_SMD:*_1206_*Metric')")
+    (condition "A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD' && A.Parent != B.Parent && !A.Do_not_Populate && !B.Do_not_Populate && (A.Library_Link == 'Package_TO_SOT_SMD:SOT-23*' || A.Library_Link == 'Package_TO_SOT_SMD:SOT-363*') && ((B.Library_Link == '*_SMD:*_0?0?_*Metric' || B.Library_Link == 'rvlib:*_SenseTap_0?0?_*Metric' || B.Library_Link == 'rvlib:*_CoreEscape_0?0?_*Metric' || B.Library_Link == 'rvlib:*_RailLink_0?0?_*Metric') || B.Library_Link == '*_SMD:*_1206_*Metric' || B.Library_Link == 'Diode_SMD:D_SMF')")
     (constraint physical_clearance (min 0.20mm))
     (severity warning))
 
 (rule "JLC SOT to SOT land spacing"
     (layer outer)
-    (condition "A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD' && A.Parent != B.Parent && !A.Do_not_Populate && !B.Do_not_Populate && A.Library_Link == 'Package_TO_SOT_SMD:SOT-23*' && B.Library_Link == 'Package_TO_SOT_SMD:SOT-23*'")
+    (condition "A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD' && A.Parent != B.Parent && !A.Do_not_Populate && !B.Do_not_Populate && (A.Library_Link == 'Package_TO_SOT_SMD:SOT-23*' || A.Library_Link == 'Package_TO_SOT_SMD:SOT-363*') && (B.Library_Link == 'Package_TO_SOT_SMD:SOT-23*' || B.Library_Link == 'Package_TO_SOT_SMD:SOT-363*')")
     (constraint physical_clearance (min 0.40mm))
     (severity warning))
 
 (rule "JLC QFN to chip, SOT or QFN land spacing"
     (layer outer)
-    (condition "A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD' && A.Parent != B.Parent && !A.Do_not_Populate && !B.Do_not_Populate && A.Library_Link == 'rvlib:*QFN-*' && ((B.Library_Link == '*_SMD:*_0?0?_*Metric' || B.Library_Link == 'rvlib:*_SenseTap_0?0?_*Metric' || B.Library_Link == 'rvlib:*_CoreEscape_0?0?_*Metric' || B.Library_Link == 'rvlib:*_RailLink_0?0?_*Metric') || B.Library_Link == '*_SMD:*_1206_*Metric' || B.Library_Link == 'Package_TO_SOT_SMD:SOT-23*' || B.Library_Link == 'rvlib:*QFN-*')")
+    (condition "A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD' && A.Parent != B.Parent && !A.Do_not_Populate && !B.Do_not_Populate && A.Library_Link == 'rvlib:*QFN-*' && ((B.Library_Link == '*_SMD:*_0?0?_*Metric' || B.Library_Link == 'rvlib:*_SenseTap_0?0?_*Metric' || B.Library_Link == 'rvlib:*_CoreEscape_0?0?_*Metric' || B.Library_Link == 'rvlib:*_RailLink_0?0?_*Metric') || B.Library_Link == '*_SMD:*_1206_*Metric' || B.Library_Link == 'Diode_SMD:D_SMF' || B.Library_Link == 'Package_TO_SOT_SMD:SOT-23*' || B.Library_Link == 'Package_TO_SOT_SMD:SOT-363*' || B.Library_Link == 'rvlib:*QFN-*')")
     (constraint physical_clearance (min 1.0mm))
     (severity warning))
 

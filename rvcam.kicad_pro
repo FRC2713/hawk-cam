@@ -702,15 +702,23 @@
       },
       {
         "netclass": "Default",
-        "pattern": "/PMIC and buck outputs/EN1"
+        "pattern": "CAM_EN"
       },
       {
         "netclass": "Default",
-        "pattern": "/PMIC and buck outputs/EN2"
+        "pattern": "/PMIC and buck outputs/EN_CORE"
       },
       {
         "netclass": "Default",
-        "pattern": "/PMIC and buck outputs/EN3"
+        "pattern": "/PMIC and buck outputs/PG_0V9_EN_DDR"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/PMIC and buck outputs/PG_DDR_EN_3V3"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(U9-QOD)"
       },
       {
         "netclass": "CSI_100ohm",
@@ -810,11 +818,23 @@
       },
       {
         "netclass": "Analog_Sense",
-        "pattern": "/Core and camera regulators/FB_ANA"
+        "pattern": "/PMIC and buck outputs/SS_CORE"
       },
       {
         "netclass": "Analog_Sense",
-        "pattern": "/Core and camera regulators/FB_IO"
+        "pattern": "/PMIC and buck outputs/SS_DDR"
+      },
+      {
+        "netclass": "Analog_Sense",
+        "pattern": "/PMIC and buck outputs/SS_3V3"
+      },
+      {
+        "netclass": "Analog_Sense",
+        "pattern": "/PMIC and buck outputs/SCONF_CORE"
+      },
+      {
+        "netclass": "Analog_Sense",
+        "pattern": "/Core and camera regulators/SS_CAM"
       },
       {
         "netclass": "Analog_Sense",
@@ -914,15 +934,15 @@
       },
       {
         "netclass": "Buck_SW",
-        "pattern": "LX2"
-      },
-      {
-        "netclass": "Buck_SW",
         "pattern": "LX3"
       },
       {
-        "netclass": "Core_SW",
+        "netclass": "Buck_SW",
         "pattern": "/Core and camera regulators/SW_CAM"
+      },
+      {
+        "netclass": "Core_SW",
+        "pattern": "LX2"
       },
       {
         "netclass": "Ground",

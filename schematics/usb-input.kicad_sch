@@ -948,14 +948,21 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "rvlib:ESDA7P120-1U1M"
+		(symbol "Diode:SMF13A"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "D"
-				(at 0 5.08 0)
+				(at 0 2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -964,18 +971,29 @@
 					)
 				)
 			)
-			(property "Value" "ESDA7P120-1U1M"
+			(property "Value" "SMF13A"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Diode_SMD:D_SMF"
 				(at 0 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Footprint" "rvlib:SGP1610N2_L1.6-W1.0-P1.1-RD"
-				(at 0 -7.62 0)
+			(property "Datasheet" "https://www.vishay.com/doc?85881"
+				(at -1.27 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -985,18 +1003,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.lcsc.com/datasheet/C2969802.pdf"
-				(at 0 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
+			(property "Description" "200W unidirectional Transil Transient Voltage Suppressor, 13Vrwm, SMF"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1007,8 +1014,8 @@
 					)
 				)
 			)
-			(property "Manufacturer" "ST(意法半导体)"
-				(at 0 -12.7 0)
+			(property "ki_keywords" "diode TVS voltage suppressor"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1018,8 +1025,8 @@
 					)
 				)
 			)
-			(property "MPN" "ESDA7P120-1U1M"
-				(at 0 -15.24 0)
+			(property "ki_fp_filters" "D*SMF*"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1029,70 +1036,37 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C2969802"
-				(at 0 -17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
+			(symbol "SMF13A_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy -1.27 1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
 					)
 				)
 			)
-			(symbol "ESDA7P120-1U1M_0_1"
-				(polyline
-					(pts
-						(xy -1.78 2.29) (xy -1.78 2.29) (xy -1.27 1.78) (xy -1.27 -1.78) (xy -0.76 -2.29) (xy -0.76 -2.29)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 0) (xy -2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 1.78) (xy -1.27 0) (xy 1.27 -1.78) (xy 1.27 1.78)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 0) (xy 1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
+			(symbol "SMF13A_1_1"
 				(pin passive line
-					(at -5.08 0 0)
+					(at -3.81 0 0)
 					(length 2.54)
-					(name "C"
+					(name "A1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1108,9 +1082,9 @@
 					)
 				)
 				(pin passive line
-					(at 5.08 0 180)
+					(at 3.81 0 180)
 					(length 2.54)
-					(name "A"
+					(name "A2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1649,7 +1623,7 @@
 	(wire (pts (xy 146.05 49.53) (xy 156.21 49.53)) (stroke (width 0) (type default)) (uuid "52c9c765-1f3c-4c58-b4bd-702c55eaba91"))
 	(global_label "GND" (shape bidirectional) (at 156.21 49.53 0) (effects (font (size 1 1)) (justify left)) (uuid "2b62d9a2-6cfc-49be-bb7f-76b6c7261096"))
 	(symbol
-		(lib_id "rvlib:ESDA7P120-1U1M")
+		(lib_id "Diode:SMF13A")
 		(at 195.58 49.53 270)
 		(unit 1)
 		(body_style 1)
@@ -1660,7 +1634,7 @@
 		(dnp no)
 		(uuid "5a5fca75-c0fe-4a1b-ba01-335024734bcb")
 		(property "Reference" "D2"
-			(at 193.04 48.13 90)
+			(at 192.4 48.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1670,8 +1644,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "ESDA7P120-1U1M"
-			(at 193.04 50.93 90)
+		(property "Value" "SMF13A"
+			(at 192.4 50.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1681,30 +1655,31 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "rvlib:SGP1610N2_L1.6-W1.0-P1.1-RD"
-			(at 195.58 49.53 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.st.com/resource/en/datasheet/esda7p120-1u1m.pdf"
-			(at 195.58 49.53 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Description" ""
+		(property "Footprint" "Diode_SMD:D_SMF"
 			(at 195.58 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C3720690.pdf"
+			(at 195.58 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" "200W unidirectional TVS diode, 13Vrwm, SOD-123FL (SMF)"
+			(at 195.58 49.53 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1713,8 +1688,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "STMicroelectronics"
-			(at 195.58 49.53 90)
+		(property "Manufacturer" "Meritek"
+			(at 195.58 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1724,8 +1699,8 @@
 				)
 			)
 		)
-		(property "MPN" "ESDA7P120-1U1M"
-			(at 195.58 49.53 90)
+		(property "MPN" "SMF13A"
+			(at 195.58 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1735,8 +1710,8 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2969802"
-			(at 195.58 49.53 90)
+		(property "LCSC Part" "C3720690"
+			(at 195.58 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1746,8 +1721,8 @@
 				)
 			)
 		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C2969802.html"
-			(at 195.58 49.53 90)
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C3720690.html"
+			(at 195.58 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1772,9 +1747,9 @@
 			)
 		)
 	)
-	(wire (pts (xy 195.58 44.45) (xy 195.58 39.37)) (stroke (width 0) (type default)) (uuid "b79cf308-9e53-4629-b3cc-83c21032267a"))
+	(wire (pts (xy 195.58 45.72) (xy 195.58 39.37)) (stroke (width 0) (type default)) (uuid "b79cf308-9e53-4629-b3cc-83c21032267a"))
 	(global_label "VBUS" (shape bidirectional) (at 195.58 39.37 0) (effects (font (size 1 1)) (justify left)) (uuid "5afb97e3-00d7-4b89-9477-9c6294b5d211"))
-	(wire (pts (xy 195.58 54.61) (xy 195.58 59.69)) (stroke (width 0) (type default)) (uuid "ffff7033-5a91-446e-9504-cf5fc3f31f23"))
+	(wire (pts (xy 195.58 53.34) (xy 195.58 59.69)) (stroke (width 0) (type default)) (uuid "ffff7033-5a91-446e-9504-cf5fc3f31f23"))
 	(global_label "GND" (shape bidirectional) (at 195.58 59.69 0) (effects (font (size 1 1)) (justify left)) (uuid "f69aaaf0-5dcd-4d8f-8d2a-bdbd822e7ca2"))
 	(symbol
 		(lib_id "power:PWR_FLAG")
@@ -3227,7 +3202,7 @@
 			)
 		)
 	)
-	(text "R59 DNP. Nominal OVLO trip 5.69 V, reconnect 5.17 V.\nU4 input operating limit 5.5 V. U5 current limit 0.65 A nominal." (exclude_from_sim no) (at 127 147.32 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "2f05ed6f-7a6a-4423-ba91-06d4b145e803"))
+	(text "R59 DNP. Nominal OVLO trip 5.69 V, reconnect 5.17 V.\nTPS62903 bucks rated 3–17 V VIN; D2 SMF13A clamps >13 V surges. U5 ILIM 0.65 A typ." (exclude_from_sim no) (at 127 147.32 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "2f05ed6f-7a6a-4423-ba91-06d4b145e803"))
 	(text "DVDT 4.7 nF to GND. ITIMER open for minimum blanking." (exclude_from_sim no) (at 127 152.4 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "91aa5e55-b0f1-44d4-9082-7483d6869bc8"))
 	(wire (pts (xy 57.15 110.49) (xy 57.15 104.14)) (stroke (width 0) (type default)) (uuid "28f21f06-5d59-4566-842c-b771a22a9e8d"))
 	(global_label "VBUS" (shape bidirectional) (at 57.15 104.14 0) (effects (font (size 1 1)) (justify left)) (uuid "263e392e-4036-4b3c-a7c7-9116f43f4fe3"))
@@ -3291,7 +3266,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "rvlib:R_SenseTap_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
 			(at 75.692 114.300 90)
 			(hide yes)
 			(show_name no)

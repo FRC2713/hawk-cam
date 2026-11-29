@@ -751,7 +751,7 @@
 		)
 		(uuid "90ea1cd5-add3-5a8a-91f3-280805f0d05a")
 	)
-	(text "CPU, logic and NPU   /   0.8994 V"
+	(text "CPU, logic and NPU   /   0.9060 V"
 		(exclude_from_sim no)
 		(at 19.05 19.05 0)
 		(effects
@@ -966,12 +966,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "60c68794-1add-437e-9d40-0539242d31af")
-	)
-	(junction
-		(at 124.46 71.12)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "69d2a262-1457-4fc7-9821-8991345370ab")
 	)
 	(junction
 		(at 25.4 86.36)
@@ -2350,16 +2344,6 @@
 			(type default)
 		)
 		(uuid "c656b8ad-1ba5-494c-a25a-cf8545dc1365")
-	)
-	(wire
-		(pts
-			(xy 124.46 71.12) (xy 140.97 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c9e1bf4b-c889-4dad-a604-c9aab3a17d64")
 	)
 	(wire
 		(pts
@@ -11711,6 +11695,83 @@
 			(project "rvcam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/832f0d4b-a5ce-522f-9450-4e73f56df502"
 					(reference "#PWR0018")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 140.97 71.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "87f24bc0-b122-56cb-a6bc-772a530873b7")
+		(property "Reference" "#PWR0161"
+			(at 140.97 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "OTP_ETH_TSADC_1V8"
+			(at 140.97 67.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 140.97 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 140.97 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 140.97 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2e8855ae-54ec-55ba-a10f-e4f6823051b2")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/832f0d4b-a5ce-522f-9450-4e73f56df502"
+					(reference "#PWR0161")
 					(unit 1)
 				)
 			)
