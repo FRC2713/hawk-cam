@@ -2098,6 +2098,10 @@
 		(uuid "d93fe9d2-7bf1-44c3-9c86-7ae2d66bfb36")
 	)
 	(no_connect
+		(at 48.26 44.45)
+		(uuid "ddf7d036-6919-4208-b8bb-da333494a839")
+	)
+	(no_connect
 		(at 231.14 101.6)
 		(uuid "ec908b6e-7f3f-452e-ad7c-579669c6d2d3")
 	)
@@ -2302,16 +2306,6 @@
 			(type default)
 		)
 		(uuid "4cdc67ed-9bfc-46ca-806d-f0ebbd7ca86e")
-	)
-	(wire
-		(pts
-			(xy 48.26 44.45) (xy 44.45 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "56412c20-975f-426e-8a4c-301578a41bcb")
 	)
 	(wire
 		(pts
@@ -3261,28 +3255,6 @@
 		(uuid "ad9660ee-cd4a-4d00-a262-c107d95c50ec")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 234.95 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "GPIO3_C6_D"
-		(shape passive)
-		(at 44.45 44.45 180)
-		(effects
-			(font
-				(size 1.08 1.08)
-			)
-			(justify right)
-		)
-		(uuid "b93e1442-2011-46bf-82df-6e7808b0e33d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 44.45 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

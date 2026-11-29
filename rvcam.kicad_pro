@@ -694,14 +694,6 @@
       },
       {
         "netclass": "Default",
-        "pattern": "GPIO3_C6_D"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "/Clock, recovery and debug/NetLED1_A"
-      },
-      {
-        "netclass": "Default",
         "pattern": "/Clock, recovery and debug/NetLED2_A"
       },
       {

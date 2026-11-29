@@ -1436,7 +1436,7 @@
 		)
 		(uuid "f827fc55-5511-53c0-b0b1-bce535825c2a")
 	)
-	(text "LX2   /   VDD_0V9     0.882 V nominal"
+	(text "LX2   /   VDD_0V9     0.8994 V nominal"
 		(exclude_from_sim no)
 		(at 115.57 80.01 0)
 		(effects
@@ -5462,7 +5462,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47K-1%"
+		(property "Value" "49.9K-1%"
 			(at 177.8 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5484,7 +5484,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C270345.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C473512"
 			(at 175.26 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -5517,7 +5517,7 @@
 				)
 			)
 		)
-		(property "MPN" "0201WMF4702TEE"
+		(property "MPN" "0201WMF4992TEE"
 			(at 175.26 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -5528,7 +5528,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C270345"
+		(property "LCSC Part" "C473512"
 			(at 175.26 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -5539,7 +5539,7 @@
 				)
 			)
 		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C270345.html"
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C473512.html"
 			(at 175.26 96.52 0)
 			(hide yes)
 			(show_name no)

@@ -12,7 +12,7 @@ For a fitted-only KiCad purchasing export, exclude DNP parts and group by MPN an
 
 ## Mini power supply
 
-U4 on rvcam uses the Mini’s EA3036C and its three feedback and enable networks. [Mini schematic, lower right](Hardware/Schematic/Luckfox-Pico-Mini.pdf) · [rvcam PMIC sheet](../../schematics/pmic.kicad_sch)
+U4 on rvcam uses the Mini’s EA3036C and enable networks. The table gives the Mini’s feedback values. On rvcam, R34 is 49.9 kΩ and R35 is 100 kΩ, setting LX2 to 0.8994 V nominal. [Mini schematic, lower right](Hardware/Schematic/Luckfox-Pico-Mini.pdf) · [rvcam PMIC sheet](../../schematics/pmic.kicad_sch)
 
 | Channel | Mini output | Upper / lower feedback resistors | Calculated nominal |
 |---|---|---|---:|
@@ -40,7 +40,7 @@ rvcam boots from the W25N01KV SPI NAND at U2, as on the Mini B. R21, R59, C39 an
 |---|---|
 | LX1 → L1, 3.251 V nominal | 7, 20, 27, 43, 51, 71 |
 | LX1 → L1 → R20 | 59 |
-| LX2 → L2, 0.882 V nominal | 6, 36, 39, 44, 58, 73, 74, 75 |
+| LX2 → L2, 0.8994 V nominal | 6, 36, 39, 44, 58, 73, 74, 75 |
 | LX3 → L3, 1.800 V nominal | 34, 35, 40 |
 | LX3 → L3 → FB3 | 38, 47 |
 | LX3 → L3 → FB3 → R2 | 17 |
@@ -48,7 +48,7 @@ rvcam boots from the W25N01KV SPI NAND at U2, as on the Mini B. R21, R59, C39 an
 | LX3 → L3 → FB3 → FB2 | 66 |
 | LX3 → L3 → FB3 → R25 | 88 |
 
-VSYS_5V feeds all three U4 enables as on the Mini. R32 (10 kΩ) starts EN2 with C54 DNP. R33/C55 (100 kΩ/100 nF) delay EN3. R41/C60 (200 kΩ/100 nF) delay EN1. Measure core, DDR and 3.3 V spacing at the processor on cold plug and rapid restart. At 0.882 V nominal the shared core has only 32 mV to the 0.85 V operating minimum before regulator, divider and transient errors.
+VSYS_5V feeds all three U4 enables as on the Mini. R32 (10 kΩ) starts EN2 with C54 DNP. R33/C55 (100 kΩ/100 nF) delay EN3. R41/C60 (200 kΩ/100 nF) delay EN1. Measure core, DDR and 3.3 V spacing at the processor on cold plug and rapid restart. At 5 V input and 25 °C, the 0.588–0.612 V reference range and ±1% divider tolerances give 0.8756–0.9236 V at the sensed core output. The low end leaves 25.6 mV above U1’s 0.85 V operating minimum for distribution loss, ripple and load transients. [EA3036C electrical characteristics, p. 5](https://storage.googleapis.com/graviton-electric-symbols/document_assets/lcsc/2005300208_Everanalog-IC-design-EA3036CQBR_C570857.pdf#page=5) · [Rockchip Table 3-2](Docs/datasheets/Rockchip_RV1103_Datasheet_V1.5-20251212.pdf)
 
 U1 pins 41 and 89 connect to ground. Before the USB input switch was added, the KiCad export matched the Mini drawing across 118 electrical components and 419 contact assignments after connector and package mappings. ERC went from 59 errors and 18 warnings to zero errors and zero warnings.
 
@@ -78,6 +78,8 @@ J2 is a Samtec FTSH-103-01-L-D unshrouded 2 × 3 header on 1.27 mm centers. The 
 | 6 | CPU SWDIO | U1 pin 13, JTAG_CPU_TMS_M0 (CPU_SWDIO) |
 
 Use a 3.3 V logic-level USB-to-UART adapter at **115200 baud, 8N1, no flow control** for boot logs and the Linux console. Power through J1 and leave the adapter supply disconnected. For CPU halt and single-step, Rockchip documents an Arm DSTREAM probe in two-wire SWD mode. U1 pin 8 (SDMMC_DET/GPIO3_A1_u) uses its internal pull-up to select debug at startup. J2 pins 5 and 6 connect directly to the CPU debug pins. Verify serial output and probe attachment on first hardware. [Rockchip hardware guide, §§2.1.4–2.1.5 and 2.3.9](Hardware/Rockchip-RV1103G-RV1106G-hardware-design-guide-CN.pdf) · [RV1103G1 pin table](RV1103G1-pins.csv) · [Console configuration](SDK/rv1106.dtsi)
+
+LED2 is the status indicator. U1 pin 48 (GPIO1_A2) drives it active high through R15 (1 kΩ). When adapting the Mini device tree, assign `work_led` to `<&gpio1 RK_PA2 GPIO_ACTIVE_HIGH>` and keep the optional SPI LCD disabled because its D/C signal uses the same pin. [Status LED circuit](../../schematics/expansion.kicad_sch) · [Mini reference device tree](SDK/rv1103-luckfox-pico-ipc.dtsi)
 
 ### First-board measurements
 

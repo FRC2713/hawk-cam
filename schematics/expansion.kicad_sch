@@ -1520,7 +1520,7 @@
 		)
 		(uuid "30f09439-c0e8-49b5-80aa-5c6482a6a452")
 	)
-	(text "Activity and user LEDs"
+	(text "Status LED   /   GPIO1_A2, active high"
 		(exclude_from_sim no)
 		(at 180.34 19.05 0)
 		(effects
@@ -1655,16 +1655,6 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 45.72) (xy 208.28 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1a5ca2c9-607d-4ba1-bdfa-52dc5aed18e1")
-	)
-	(wire
-		(pts
 			(xy 162.56 119.38) (xy 162.56 133.35)
 		)
 		(stroke
@@ -1715,26 +1705,6 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 45.72) (xy 236.22 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3c5e4753-eb5c-4d31-a8e7-7937655ef4ba")
-	)
-	(wire
-		(pts
-			(xy 243.84 45.72) (xy 254 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "413caea7-b26b-44d8-81b0-4321016ee7da")
-	)
-	(wire
-		(pts
 			(xy 176.53 133.35) (xy 190.5 133.35)
 		)
 		(stroke
@@ -1775,7 +1745,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 69.85) (xy 208.28 69.85)
+			(xy 190.5 53.34) (xy 208.28 53.34)
 		)
 		(stroke
 			(width 0)
@@ -1865,7 +1835,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 69.85) (xy 236.22 69.85)
+			(xy 215.9 53.34) (xy 236.22 53.34)
 		)
 		(stroke
 			(width 0)
@@ -1905,7 +1875,7 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 69.85) (xy 254 69.85)
+			(xy 243.84 53.34) (xy 254 53.34)
 		)
 		(stroke
 			(width 0)
@@ -2023,16 +1993,6 @@
 		)
 		(uuid "fea2235d-f0ee-46ba-ac15-317211f67402")
 	)
-	(label "NetLED1_A"
-		(at 227.33 45.72 0)
-		(effects
-			(font
-				(size 1.15 1.15)
-			)
-			(justify left bottom)
-		)
-		(uuid "27d6b5ab-9e37-426c-87fa-d90bed4afeca")
-	)
 	(label "XTAL_X2"
 		(at 60.96 130.81 0)
 		(effects
@@ -2044,7 +2004,7 @@
 		(uuid "2ce5d82d-2f9b-4c52-b885-26f0648a1d94")
 	)
 	(label "NetLED2_A"
-		(at 227.33 69.85 0)
+		(at 227.33 53.34 0)
 		(effects
 			(font
 				(size 1.15 1.15)
@@ -2127,31 +2087,9 @@
 			)
 		)
 	)
-	(global_label "GPIO3_C6_D"
-		(shape passive)
-		(at 190.5 45.72 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "4011759f-a328-472c-a788-434c070de665")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 190.5 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "GPIO1_A2_D"
 		(shape passive)
-		(at 190.5 69.85 180)
+		(at 190.5 53.34 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2160,7 +2098,7 @@
 		)
 		(uuid "6a93db4a-6afa-4ac4-bbda-5b63f56f68ca")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 190.5 69.85 0)
+			(at 190.5 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2492,81 +2430,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 254 45.72 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1452effa-d288-4758-aa61-be7cebf6eb34")
-		(property "Reference" "#PWR0056"
-			(at 254 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 254 50.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 254 45.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 254 45.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 254 45.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1854962d-896a-44e4-9076-6efa4d6fb75e")
-		)
-		(instances
-			(project "rvcam"
-				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5"
-					(reference "#PWR0056")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 73.66 125.73 0)
 		(unit 1)
 		(body_style 1)
@@ -2872,7 +2735,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 212.09 69.85 270)
+		(at 212.09 53.34 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2882,7 +2745,7 @@
 		(dnp no)
 		(uuid "41c9c8c0-3484-40f4-bf5a-8d6fcc882eb1")
 		(property "Reference" "R15"
-			(at 212.09 63.5 90)
+			(at 212.09 46.99 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2892,7 +2755,7 @@
 			)
 		)
 		(property "Value" "1K"
-			(at 212.09 66.04 90)
+			(at 212.09 49.53 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2902,7 +2765,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
-			(at 210.312 69.85 90)
+			(at 210.312 53.34 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2913,7 +2776,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C270365"
-			(at 212.09 69.85 0)
+			(at 212.09 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2924,7 +2787,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 212.09 69.85 0)
+			(at 212.09 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2935,7 +2798,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at 212.09 69.85 0)
+			(at 212.09 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2946,7 +2809,7 @@
 			)
 		)
 		(property "MPN" "0201WMF1001TEE"
-			(at 212.09 69.85 0)
+			(at 212.09 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2957,7 +2820,7 @@
 			)
 		)
 		(property "LCSC Part" "C270365"
-			(at 212.09 69.85 0)
+			(at 212.09 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2968,7 +2831,7 @@
 			)
 		)
 		(property "LCSC URL" "https://www.lcsc.com/product-detail/C270365.html"
-			(at 212.09 69.85 0)
+			(at 212.09 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2979,7 +2842,7 @@
 			)
 		)
 		(property "Power" "50mW"
-			(at 212.09 69.85 0)
+			(at 212.09 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2990,7 +2853,7 @@
 			)
 		)
 		(property "Voltage" "25V"
-			(at 212.09 69.85 0)
+			(at 212.09 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3001,7 +2864,7 @@
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 212.09 69.85 0)
+			(at 212.09 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3770,7 +3633,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 240.03 69.85 180)
+		(at 240.03 53.34 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3780,7 +3643,7 @@
 		(dnp no)
 		(uuid "8482ff2d-b678-4f90-ab01-ab4f9fa63053")
 		(property "Reference" "LED2"
-			(at 240.03 62.23 0)
+			(at 240.03 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3790,7 +3653,7 @@
 			)
 		)
 		(property "Value" "Red"
-			(at 240.03 64.77 0)
+			(at 240.03 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3800,7 +3663,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 240.03 69.85 0)
+			(at 240.03 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3811,7 +3674,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/e0b145fc4cdc213570afd0254f6ce79d.pdf?productCode=C25503345"
-			(at 240.03 69.85 0)
+			(at 240.03 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3822,7 +3685,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 240.03 69.85 0)
+			(at 240.03 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3833,7 +3696,7 @@
 			)
 		)
 		(property "Manufacturer" "XINGLIGHT"
-			(at 240.03 69.85 0)
+			(at 240.03 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3844,7 +3707,7 @@
 			)
 		)
 		(property "MPN" "XL-1005SURC"
-			(at 240.03 69.85 0)
+			(at 240.03 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3855,7 +3718,7 @@
 			)
 		)
 		(property "LCSC Part" "C25503345"
-			(at 240.03 69.85 0)
+			(at 240.03 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3866,7 +3729,7 @@
 			)
 		)
 		(property "LCSC URL" "https://www.lcsc.com/product-detail/C25503345.html"
-			(at 240.03 69.85 0)
+			(at 240.03 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3877,7 +3740,7 @@
 			)
 		)
 		(property "Color" "Red"
-			(at 240.03 69.85 0)
+			(at 240.03 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3888,7 +3751,7 @@
 			)
 		)
 		(property "Peak Wavelength" "625nm"
-			(at 240.03 69.85 0)
+			(at 240.03 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3899,7 +3762,7 @@
 			)
 		)
 		(property "Forward Current (max)" "20mA"
-			(at 240.03 69.85 0)
+			(at 240.03 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3910,7 +3773,7 @@
 			)
 		)
 		(property "Forward Voltage" "1.8–2.1V at 20mA"
-			(at 240.03 69.85 0)
+			(at 240.03 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3921,7 +3784,7 @@
 			)
 		)
 		(property "Viewing Angle" "120°"
-			(at 240.03 69.85 0)
+			(at 240.03 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3948,7 +3811,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 254 69.85 0)
+		(at 254 53.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3958,7 +3821,7 @@
 		(dnp no)
 		(uuid "8b211dba-7f6a-42b9-bfc8-1f6c7895c887")
 		(property "Reference" "#PWR0057"
-			(at 254 69.85 0)
+			(at 254 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3969,7 +3832,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 254 74.3 0)
+			(at 254 57.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3980,7 +3843,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 254 69.85 0)
+			(at 254 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3990,7 +3853,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 254 69.85 0)
+			(at 254 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4000,7 +3863,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 254 69.85 0)
+			(at 254 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4526,184 +4389,6 @@
 			(project "rvcam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5"
 					(reference "#PWR0061")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 240.03 45.72 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b279e0e6-297e-402d-a108-0cd9ac321f01")
-		(property "Reference" "LED1"
-			(at 240.03 38.1 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Red"
-			(at 240.03 40.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
-			(at 240.03 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/e0b145fc4cdc213570afd0254f6ce79d.pdf?productCode=C25503345"
-			(at 240.03 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Light emitting diode"
-			(at 240.03 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "XINGLIGHT"
-			(at 240.03 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "XL-1005SURC"
-			(at 240.03 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C25503345"
-			(at 240.03 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C25503345.html"
-			(at 240.03 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Color" "Red"
-			(at 240.03 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Peak Wavelength" "625nm"
-			(at 240.03 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Forward Current (max)" "20mA"
-			(at 240.03 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Forward Voltage" "1.8–2.1V at 20mA"
-			(at 240.03 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Viewing Angle" "120°"
-			(at 240.03 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b9d5f45c-c58b-442e-b90b-63070a6722da")
-		)
-		(pin "2"
-			(uuid "12c8e13d-bbb9-459b-8546-18e250d5b301")
-		)
-		(instances
-			(project "rvcam"
-				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5"
-					(reference "LED1")
 					(unit 1)
 				)
 			)
@@ -5476,163 +5161,6 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:R")
-		(at 212.09 45.72 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "dffdb1e1-8fe1-47ce-8364-9ca08730f158")
-		(property "Reference" "R14"
-			(at 212.09 39.37 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100R"
-			(at 212.09 41.91 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
-			(at 210.312 45.72 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C270366"
-			(at 212.09 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 212.09 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at 212.09 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0201WMF1000TEE"
-			(at 212.09 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C270366"
-			(at 212.09 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C270366.html"
-			(at 212.09 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Power" "50mW"
-			(at 212.09 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "25V"
-			(at 212.09 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "1%"
-			(at 212.09 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2dfc5d50-b517-496b-a198-387e7390fe91")
-		)
-		(pin "2"
-			(uuid "04354a89-6ab8-4857-b95c-b23747ad4249")
-		)
-		(instances
-			(project "rvcam"
-				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5"
-					(reference "R14")
-					(unit 1)
-				)
-			)
-		)
-	)
-
 	(wire (pts (xy 76.2 38.1) (xy 81.28 38.1)) (stroke (width 0) (type default)) (uuid "d7038567-6465-45d1-a02e-75edeb1685a5"))
 	(wire (pts (xy 76.2 59.69) (xy 81.28 59.69)) (stroke (width 0) (type default)) (uuid "a8e79fba-9c1d-4fcf-8f2a-3b1dfe560aa8"))
 	(symbol

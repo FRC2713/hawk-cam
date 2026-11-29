@@ -1,6 +1,6 @@
 # rvcam removable camera enclosure
 
-The STEP, print files and fit checks below describe the earlier USB-C carrier and edge keeper. The JST harness, service header and M2 mounting-hole pattern require a new enclosure fit check. [PCB mounting centers](../../references/cam-5943-081clr/README.md#placement-on-the-carrier)
+The STEP, print files and fit checks below describe the earlier USB-C carrier and edge keeper. The JST harness, service header, M2 mounting-hole pattern and LED2 sightline require a new enclosure fit check. [PCB mounting centers](../../references/cam-5943-081clr/README.md#placement-on-the-carrier)
 
 Two M3 screws release the closed camera from the robot. Two steel pins register its position and three raised pads set its aiming plane. The PCB keeper and lens bezel each have their own screws. A releasable cable tie transfers cable pull to the fixed bracket.
 

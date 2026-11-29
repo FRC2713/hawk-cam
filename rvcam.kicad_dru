@@ -98,10 +98,6 @@
     (condition "A.NetName == 'GPIO1_A2_D' && A.Width == 0.14mm && A.intersectsArea('Contact 0.14 GPIO1_A2_D') && A.enclosedByArea('Landing 0.14 GPIO1_A2_D')")
     (constraint track_width (min 0.14mm) (opt 0.14mm) (max 0.14mm)))
 
-(rule "GPIO3_C6_D 0.14mm pad exit"
-    (condition "A.NetName == 'GPIO3_C6_D' && A.Width == 0.14mm && A.intersectsArea('Contact 0.14 GPIO3_C6_D') && A.enclosedByArea('Landing 0.14 GPIO3_C6_D')")
-    (constraint track_width (min 0.14mm) (opt 0.14mm) (max 0.14mm)))
-
 (rule "MIPI_CSI_AVDD_1V8 0.14mm pad exit"
     (condition "A.NetName == 'MIPI_CSI_AVDD_1V8' && A.Width == 0.14mm && A.intersectsArea('Contact 0.14 MIPI_CSI_AVDD_1V8') && A.enclosedByArea('Landing 0.14 MIPI_CSI_AVDD_1V8')")
     (constraint track_width (min 0.14mm) (opt 0.14mm) (max 0.14mm)))

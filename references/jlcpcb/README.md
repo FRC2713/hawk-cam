@@ -1,6 +1,6 @@
 # JLCPCB rules for rvcam
 
-Use **Standard PCB Assembly** for this revision. The schematic has 76 fitted 0201 parts and a 0.35 mm pitch RV1103G1. JLCPCB lists 01005 and 0.35 mm IC pitch for Standard, and 0402 and 0.40 mm for Economic. [Assembly capabilities](https://jlcpcb.com/capabilities/pcb-assembly-capabilities)
+Use **Standard PCB Assembly** for this revision. The schematic has 75 fitted 0201 parts and a 0.35 mm pitch RV1103G1. JLCPCB lists 01005 and 0.35 mm IC pitch for Standard, and 0402 and 0.40 mm for Economic. [Assembly capabilities](https://jlcpcb.com/capabilities/pcb-assembly-capabilities)
 
 The [offline capability archive](capabilities-2026-11-26.zip) contains the full rigid PCB, assembly and stencil tables, the package-spacing matrix, the manufacturer’s diagrams and the original source pages. Extract it and open `index.html`. The snapshot dates to 26 November 2026. [Rigid PCB capabilities](https://jlcpcb.com/capabilities/pcb-capabilities) · [Stencil capabilities](https://jlcpcb.com/capabilities/pcb-stencil-manufacturing) · [Assembly spacing](https://jlcpcb.com/help/article/minimum-spacing-for-smd-components)
 
@@ -36,7 +36,7 @@ USB, FSPI and camera MCLK share a 6 mil CAD width. Their routing and spacing con
 
 | Other routing classes | Exact track width | Use |
 | --- | ---: | --- |
-| `Default` | 0.20 mm | Digital controls, I²C, UART, SWD, sequencing, LEDs and recovery switch. Also applies to new unclassified nets. |
+| `Default` | 0.20 mm | Digital controls, I²C, UART, SWD, sequencing, the status LED and the recovery switch. Also applies to new unclassified nets. |
 | `Crystal`, `Analog_Sense` | 6 mil | Crystal loop and quiet analog nodes, including regulator feedback, ADC, calibration and eFuse controls. Crystal nets allow zero vias. |
 | `Core_Power` | 1.00 mm | U4 LX2 output after L2, `VDD_0V9`. Use broad local copper for distribution. |
 | `Power` | 0.50 mm | `VBUS`, `VSYS_5V`, `VCC_3V3`, `VCC_DDR` and `VCC_1V8`. |
@@ -88,7 +88,7 @@ Run the first command from the project directory to fail on DRC errors, includin
 
 ## Footprint review
 
-The original footprint review used a 144-footprint test board that included TF1 and its protection arrays. The current carrier has 139 electrical positions, 135 fitted. R21, R59, C39 and C54 are DNP. The board also carries three mechanical mounting holes.
+The original footprint review used a 144-footprint test board that included TF1 and its protection arrays. The current carrier has 137 electrical positions, 133 fitted. R21, R59, C39 and C54 are DNP. The board also carries three mechanical mounting holes.
 
 - **U1 RV1103G1.** Use the schematic’s ordering code C5307358. Ground pad 89 has 6.50 × 6.50 mm copper and sixteen 1.30 mm square paste windows on a 1.60 mm pitch. The 0.30 mm webs give 64% nominal paste coverage. Check the stencil proof and thermal via locations together for solder wicking. [U1 footprint](../../lib/rvlib.pretty/QFN-88_L9.0-W9.0-P0.35-TL-EP6.5.kicad_mod) · [QFN stencil design, §4.4](https://www.ti.com/lit/an/slua271c/slua271c.pdf#page=11)
 - **U4 EA3036CQBR.** The copper follows Everanalog’s 3.90 mm outer land span, 0.80 mm length and 1.50 mm square exposed pad. The carrier uses 0.20 mm peripheral land width on 0.40 mm pitch for 0.20 mm copper spacing. Everanalog’s 0.30 mm example would leave 0.10 mm. Center-pad paste uses four 0.60 mm squares with 0.15 mm webs, giving 64% nominal coverage. Confirm paste release at the selected foil thickness. [U4 footprint](../../lib/rvlib.pretty/WQFN-20_L3.0-W3.0-P0.40-BL-EP.kicad_mod) · [Everanalog package drawing, p. 15](https://storage.googleapis.com/graviton-electric-symbols/document_assets/lcsc/2005300208_Everanalog-IC-design-EA3036CQBR_C570857.pdf#page=15)

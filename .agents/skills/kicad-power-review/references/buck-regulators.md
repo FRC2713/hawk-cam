@@ -13,7 +13,7 @@ The three channels share `VSYS_5V` and have separate switching pins, input curre
 | Output after inductor | VIN / power GND pins | LX pin → inductor | FB pin / net | Upper / lower / feed-forward |
 | --- | --- | --- | --- | --- |
 | `VCC_3V3`, 3.251 V nominal | 10 / 12, 13 | 11 → L1 | 14 / `FB1_SENSE` | R30 / R31 / C41 |
-| `VDD_0V9`, 0.882 V nominal | 7 / 4, 5 | 6 → L2 | 3 / `FB2_SENSE` | R34 / R35 / C56 |
+| `VDD_0V9`, 0.8994 V nominal | 7 / 4, 5 | 6 → L2 | 3 / `FB2_SENSE` | R34 / R35 / C56 |
 | `VCC_DDR`, 1.800 V nominal | 19 / 1 | 20 → L3 | 2 / `FB3_SENSE` | R36 / R38 / C62 |
 
 Find which of C45/C48/C51 actually bypasses each VIN/GND pair on the PCB. The shared net cannot establish that assignment. Check VCC pin 16 for its own nearby bypass, AGND pins 15/17 for a direct via path to inner ground, and exposed pad 21 for grounded copper and heat-spreading vias. Everanalog recommends local 10 µF input ceramics per channel and illustrates individual capacitor ground connections. Judge alternatives by their current paths and capacitance at bias. [Everanalog pp. 2, 7 and 14][ea-layout] · [Project capacitor audit](../../../../bom/capacitor-audit.md)

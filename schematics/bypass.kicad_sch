@@ -751,7 +751,7 @@
 		)
 		(uuid "90ea1cd5-add3-5a8a-91f3-280805f0d05a")
 	)
-	(text "CPU, logic and NPU   /   0.882 V"
+	(text "CPU, logic and NPU   /   0.8994 V"
 		(exclude_from_sim no)
 		(at 19.05 19.05 0)
 		(effects

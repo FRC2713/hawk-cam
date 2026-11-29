@@ -2,7 +2,6 @@
 name: kicad-power-review
 description: Review KiCad power designs for buck placement, feedback routing, rail sequencing, and processor power delivery. Use for read-only reviews of rvcam power schematics or PCB layouts, including partially placed or routed boards.
 ---
-
 # KiCad power design review
 
 Return a review in the conversation. Keep the design and project files read-only. Direct exports and diagnostics to a temporary directory. Run tools that save beside their input on a temporary project copy.
@@ -13,10 +12,11 @@ Start from the current root schematic, fitted options, and saved board. Follow t
 
 For physical claims, inspect the relevant footprints and their transformed pads, then follow the tracks, vias, and filled copper on their actual layers. A pad assignment establishes intent. A zone outline, footprint keepout, or ratsnest cannot establish a current path. With placement alone, assess pad orientation and proximity. With absent or incomplete copper, identify the affected checks and finish the schematic review. Use vendor pin tables and layout figures for the exact package when a board note or comparison design disagrees.
 
-Read the reference for the circuit under review. The project mappings are starting points to verify against the checkout.
+Additional references based on what is being reviewed:
 
-- For U4 processor and U8 camera buck placement, feedback, passives, and return paths, use [Buck regulators](references/buck-regulators.md).
-- For U1 supply pins, decoupling, load margin, or power-up order, use [RV1103G1 power delivery](references/processor-delivery.md).
+- [Buck regulators](references/buck-regulators.md).
+
+- For the RV1103 use [RV1103G1 power delivery](references/processor-delivery.md).
 - For USB input, inrush, or camera supply loads, use [Input switch and camera rails](references/input-camera.md).
 
 ## Report blockers first
