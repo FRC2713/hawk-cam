@@ -1408,10 +1408,10 @@
 	)
 	(rectangle
 		(start 15.24 12.7)
-		(end 190.5 165.1)
+		(end 190.5 97.79)
 		(stroke
 			(width 0.25)
-			(type dash)
+			(type dot)
 			(color 100 120 140 1)
 		)
 		(fill
@@ -1454,7 +1454,7 @@
 	)
 	(text "Host bypass capacitors   /   place at H1"
 		(exclude_from_sim no)
-		(at 22.86 103 0)
+		(at 20.32 104.14 0)
 		(effects
 			(font
 				(size 1.4 1.4)
@@ -1481,7 +1481,7 @@
 		(uuid "2acf96db-10d1-4a7b-aade-8cfb5a276ea2")
 	)
 	(junction
-		(at 133.35 135.89)
+		(at 133.35 142.24)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5ee91f9e-553b-4d28-9b75-6381dd5226dc")
@@ -1628,7 +1628,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 52.07) (xy 110.49 52.07)
+			(xy 83.82 52.07) (xy 110.49 52.07)
 		)
 		(stroke
 			(width 0)
@@ -1948,7 +1948,7 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 135.89) (xy 86.36 135.89)
+			(xy 58.42 142.24) (xy 86.36 142.24)
 		)
 		(stroke
 			(width 0)
@@ -1968,7 +1968,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 135.89) (xy 133.35 135.89)
+			(xy 93.98 142.24) (xy 133.35 142.24)
 		)
 		(stroke
 			(width 0)
@@ -1998,7 +1998,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 135.89) (xy 133.35 140.97)
+			(xy 133.35 142.24) (xy 133.35 147.32)
 		)
 		(stroke
 			(width 0)
@@ -2058,7 +2058,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 148.59) (xy 133.35 156.21)
+			(xy 133.35 154.94) (xy 133.35 162.56)
 		)
 		(stroke
 			(width 0)
@@ -2078,7 +2078,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 135.89) (xy 151.13 135.89)
+			(xy 133.35 142.24) (xy 151.13 142.24)
 		)
 		(stroke
 			(width 0)
@@ -2457,7 +2457,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 90.17 135.89 270)
+		(at 90.17 142.24 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2467,7 +2467,7 @@
 		(dnp no)
 		(uuid "0b6a604c-dd11-448e-910a-642c88107699")
 		(property "Reference" "R25"
-			(at 90.17 129.54 90)
+			(at 90.17 135.89 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2477,7 +2477,7 @@
 			)
 		)
 		(property "Value" "1R"
-			(at 90.17 132.08 90)
+			(at 90.17 138.43 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2487,7 +2487,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
-			(at 88.392 135.89 90)
+			(at 88.392 142.24 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2498,7 +2498,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25054"
-			(at 90.17 135.89 0)
+			(at 90.17 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2509,7 +2509,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 90.17 135.89 0)
+			(at 90.17 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2520,7 +2520,7 @@
 			)
 		)
 		(property "Tolerance" "5%"
-			(at 90.17 135.89 0)
+			(at 90.17 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2531,7 +2531,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at 90.17 135.89 0)
+			(at 90.17 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2542,7 +2542,7 @@
 			)
 		)
 		(property "MPN" "0201WMJ010JTEE"
-			(at 90.17 135.89 0)
+			(at 90.17 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2553,7 +2553,7 @@
 			)
 		)
 		(property "LCSC Part" "C25054"
-			(at 90.17 135.89 0)
+			(at 90.17 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2564,7 +2564,7 @@
 			)
 		)
 		(property "LCSC URL" "https://www.lcsc.com/product-detail/C25054.html"
-			(at 90.17 135.89 0)
+			(at 90.17 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2575,7 +2575,7 @@
 			)
 		)
 		(property "Power" "50mW"
-			(at 90.17 135.89 0)
+			(at 90.17 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2586,7 +2586,7 @@
 			)
 		)
 		(property "Voltage" "25V"
-			(at 90.17 135.89 0)
+			(at 90.17 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2634,7 +2634,7 @@
 			)
 		)
 		(property "Value" "CAM_VCORE_1V15"
-			(at 146.69 52.07 90)
+			(at 149.23 52.07 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2708,7 +2708,7 @@
 			)
 		)
 		(property "Value" "CAM_IO_1V8"
-			(at 98.11 54.61 90)
+			(at 95.57 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3075,7 +3075,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 133.35 135.89 0)
+		(at 133.35 142.24 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3085,7 +3085,7 @@
 		(dnp no)
 		(uuid "353fb866-1d52-48c8-8a43-4fbd6dbb60b4")
 		(property "Reference" "#PWR0050"
-			(at 133.35 135.89 0)
+			(at 133.35 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3096,7 +3096,7 @@
 			)
 		)
 		(property "Value" "MIPI_CSI_AVDD_1V8"
-			(at 133.35 131.44 0)
+			(at 133.35 137.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3106,7 +3106,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 133.35 135.89 0)
+			(at 133.35 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3116,7 +3116,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 133.35 135.89 0)
+			(at 133.35 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3126,7 +3126,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 133.35 135.89 0)
+			(at 133.35 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3245,7 +3245,7 @@
 			)
 		)
 		(property "Value" "CAM_VCORE_1V15"
-			(at 107.32 107.95 90)
+			(at 109.86 107.95 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3702,7 +3702,7 @@
 			)
 		)
 		(property "Value" "CAM_VANA_2V8"
-			(at 58.06 107.95 90)
+			(at 60.6 107.95 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4342,7 +4342,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 133.35 144.78 0)
+		(at 133.35 151.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4352,7 +4352,7 @@
 		(dnp no)
 		(uuid "acd1227a-237f-4c23-82ac-c21088bfa22d")
 		(property "Reference" "C37"
-			(at 139.7 143.51 0)
+			(at 139.7 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4362,7 +4362,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 139.7 146.05 0)
+			(at 139.7 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4372,7 +4372,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 134.315 140.97 0)
+			(at 134.315 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4383,7 +4383,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b6cf07d1c4a94e3bb60d5c818c0bcff8.pdf?productCode=C76939"
-			(at 133.35 144.78 0)
+			(at 133.35 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4394,7 +4394,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 133.35 144.78 0)
+			(at 133.35 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4405,7 +4405,7 @@
 			)
 		)
 		(property "Voltage" "25V"
-			(at 133.35 144.78 0)
+			(at 133.35 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4416,7 +4416,7 @@
 			)
 		)
 		(property "Tolerance" "10%"
-			(at 133.35 144.78 0)
+			(at 133.35 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4427,7 +4427,7 @@
 			)
 		)
 		(property "Dielectric" "X5R"
-			(at 133.35 144.78 0)
+			(at 133.35 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4438,7 +4438,7 @@
 			)
 		)
 		(property "Manufacturer" "muRata"
-			(at 133.35 144.78 0)
+			(at 133.35 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4449,7 +4449,7 @@
 			)
 		)
 		(property "MPN" "GRM033R61E104KE14D"
-			(at 133.35 144.78 0)
+			(at 133.35 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4460,7 +4460,7 @@
 			)
 		)
 		(property "LCSC Part" "C76939"
-			(at 133.35 144.78 0)
+			(at 133.35 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4471,7 +4471,7 @@
 			)
 		)
 		(property "LCSC URL" "https://www.lcsc.com/product-detail/C76939.html"
-			(at 133.35 144.78 0)
+			(at 133.35 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4519,7 +4519,7 @@
 			)
 		)
 		(property "Value" "CAM_VANA_2V8"
-			(at 95.61 49.53 90)
+			(at 93.07 49.53 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4797,7 +4797,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 58.42 135.89 0)
+		(at 58.42 142.24 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4807,7 +4807,7 @@
 		(dnp no)
 		(uuid "c31bed30-927e-4ce7-9963-242cb130990b")
 		(property "Reference" "#PWR0053"
-			(at 58.42 135.89 0)
+			(at 58.42 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4818,7 +4818,7 @@
 			)
 		)
 		(property "Value" "VCC_1V8"
-			(at 58.42 131.44 0)
+			(at 58.42 137.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4828,7 +4828,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 58.42 135.89 0)
+			(at 58.42 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4838,7 +4838,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 135.89 0)
+			(at 58.42 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4848,7 +4848,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 58.42 135.89 0)
+			(at 58.42 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5335,7 +5335,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 151.13 135.89 0)
+		(at 151.13 142.24 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5345,7 +5345,7 @@
 		(dnp no)
 		(uuid "e00fe796-fc58-46e1-9085-24b8d59dfccd")
 		(property "Reference" "#FLG0111"
-			(at 151.13 135.89 0)
+			(at 151.13 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5356,7 +5356,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 151.13 135.89 0)
+			(at 151.13 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5367,7 +5367,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 151.13 135.89 0)
+			(at 151.13 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5378,7 +5378,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 151.13 135.89 0)
+			(at 151.13 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5389,7 +5389,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 151.13 135.89 0)
+			(at 151.13 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5509,7 +5509,7 @@
 			)
 		)
 		(property "Value" "CAM_IO_1V8"
-			(at 152.08 107.95 90)
+			(at 154.62 107.95 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5562,7 +5562,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 96.52 52.07 0)
+		(at 83.82 52.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5572,7 +5572,7 @@
 		(dnp no)
 		(uuid "f05c56b0-cc2f-4686-8142-b2cc258ccd75")
 		(property "Reference" "#PWR0109"
-			(at 96.52 52.07 0)
+			(at 83.82 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5583,7 +5583,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 96.52 56.515 0)
+			(at 83.82 56.515 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5594,7 +5594,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 96.52 52.07 0)
+			(at 83.82 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5604,7 +5604,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 96.52 52.07 0)
+			(at 83.82 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5614,7 +5614,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 96.52 52.07 0)
+			(at 83.82 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5637,7 +5637,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 133.35 156.21 0)
+		(at 133.35 162.56 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5647,7 +5647,7 @@
 		(dnp no)
 		(uuid "ffbf0503-1609-45aa-b036-5f0ef409aee8")
 		(property "Reference" "#PWR0055"
-			(at 133.35 156.21 0)
+			(at 133.35 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5658,7 +5658,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 133.35 160.66 0)
+			(at 133.35 167.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5669,7 +5669,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 133.35 156.21 0)
+			(at 133.35 162.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5679,7 +5679,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 133.35 156.21 0)
+			(at 133.35 162.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5689,7 +5689,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 133.35 156.21 0)
+			(at 133.35 162.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5863,4 +5863,9 @@
 			)
 		)
 	)
+	(rectangle (start 15.24 100.33) (end 190.5 127)
+		(stroke (width 0.25) (type dot) (color 100 120 140 1)) (fill (type none)) (uuid "f3a9ab1b-f7c8-5ffd-961a-47366dab084f"))
+	(rectangle (start 15.24 129.54) (end 190.5 167.64)
+		(stroke (width 0.25) (type dot) (color 100 120 140 1)) (fill (type none)) (uuid "27bed2ad-69cd-5149-8226-dd3527bcf639"))
+	(text "CSI receiver analog supply   /   U1 pin 88" (exclude_from_sim no) (at 20.32 134 0) (effects (font (size 1.4 1.4)) (justify left)) (uuid "36c6dc56-c8ee-5109-b8cb-1ff8446a73c8"))
 )

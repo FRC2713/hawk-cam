@@ -44,13 +44,13 @@ Each row below follows a physical pair of facing contacts. ST numbers refer to m
 
 | Sensor rail | rvcam nominal | ST operating range | Host-side decoupling target |
 |---|---:|---:|---:|
-| VANA | 2.800 V | 2.70–2.90 V | 10 µF effective, C69 |
-| VCORE | 1.146 V | 1.05–1.26 V | 10 µF effective, C70 |
-| VDDIO | 1.805 V | 1.70–1.90 V | 1 µF effective, C71 |
+| VANA (U7 TPS7A2028PDBVR) | 2.800 V | 2.70–2.90 V | 10 µF effective, C69 |
+| VCORE (U8 TPS62903RPJR) | 1.146 V | 1.05–1.26 V | 10 µF effective, C70 |
+| VDDIO (U9 TPS22919DCKR) | 1.776 V before switch drop | 1.70–1.90 V | 1 µF effective, C71 |
 
 The module schematic's note 2 calls for extra capacitance on all three host-side rails. Place C69/C70/C71 on the corresponding supply and return paths to H1. Account for DC bias, tolerance, temperature and aging. The module already contains the sensor-pin bypass and charge-pump passives shown in its own schematic. [Module schematic, note 2](CAM-5943-081CLR-schematic.pdf) · [Sensor datasheet, §§3.2.3 and 7.2](VD5943-datasheet.pdf) · [Capacitor audit](../../bom/capacitor-audit.md)
 
-The supplies and EXTCLK may start in any order while RESETN is low. R58 holds the three U8 enables low until firmware drives GPIO1_D3 (U1-54) high after boot and USB current allocation. R46 (10 kΩ) holds RESETN low during startup. Drive it high only after all three rails and EXTCLK are stable. At 25 MHz EXTCLK and 1 MHz I²C, ST lists typical delays of 100 µs from stable power to reset release, down to 1 µs from stable clock to release, and 5.5 ms from release to SYSTEM_UP. Allow margin and poll the sensor state. For an orderly shutdown, stop streaming, wait for software standby, assert RESETN low, then stop EXTCLK. The supplies may then turn off in any order. A dedicated analog-before-core sequencer is unnecessary for this module. [Sensor datasheet, §4.2 and Table 8](VD5943-datasheet.pdf)
+The supplies and EXTCLK may start in any order while RESETN is low. R58 holds CAM_EN low at U7-3, U8-5 and U9-3 until firmware drives GPIO1_D3 (U1-54) high after boot and USB current allocation. R46 (10 kΩ) holds RESETN low during startup. Drive it high only after all three rails and EXTCLK are stable. At 25 MHz EXTCLK and 1 MHz I²C, ST lists typical delays of 100 µs from stable power to reset release, down to 1 µs from stable clock to release, and 5.5 ms from release to SYSTEM_UP. Allow margin and poll the sensor state. For an orderly shutdown, stop streaming, wait for software standby, assert RESETN low, then stop EXTCLK. The supplies may then turn off in any order. A dedicated analog-before-core sequencer is unnecessary for this module. [Sensor datasheet, §4.2 and Table 8](VD5943-datasheet.pdf)
 
 The fitted module straps R1/R4 set CLK_RANGE0 high and CLK_RANGE1 low, selecting **12–24 MHz**, with 24 MHz optimal. Configure U1's MIPI_CLK0_OUT accordingly and verify 24 MHz at H1-17. U1's reset, clock, and I²C pins are in the 1.8 V VCCIO7 domain. R22/R23 pull SDA/SCL to the switched camera I/O rail. Keep U1 pins 4/5 open-drain with internal pulls disabled while the camera is off. Keep EXTCLK low and RESETN asserted until camera power is available. [Module schematic, Fig. 1](CAM-5943-081CLR-schematic.pdf) · [Sensor datasheet, §4.2.4](VD5943-datasheet.pdf) · [Pico Mini reference, U1B VCCIO7](../luckfox-pico/Hardware/Schematic/Luckfox-Pico-Mini.pdf)
 

@@ -753,12 +753,20 @@
         "pattern": "USB_N"
       },
       {
+        "netclass": "USB_90ohm",
+        "pattern": "USB_CONN_P"
+      },
+      {
+        "netclass": "USB_90ohm",
+        "pattern": "USB_CONN_N"
+      },
+      {
         "netclass": "FSPI_50ohm",
         "pattern": "FSPI_CLK_SOC"
       },
       {
         "netclass": "FSPI_50ohm",
-        "pattern": "/Storage/FSPI_CLK"
+        "pattern": "/FSPI_CLK"
       },
       {
         "netclass": "FSPI_50ohm",
@@ -1118,10 +1126,6 @@
     [
       "d05a57d1-3b3b-5846-b388-7caeded1fc0c",
       "Core and camera regulators"
-    ],
-    [
-      "a359e9b1-b20d-55cf-bd01-345083eb2f22",
-      "Storage"
     ],
     [
       "ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c",

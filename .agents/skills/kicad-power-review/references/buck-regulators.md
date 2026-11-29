@@ -4,30 +4,21 @@
 
 1. Overlay the high-side and low-side conduction paths. Their difference is the **input switching loop**. Trace its two PCB connections from the local ceramic’s positive pad to VIN and from the channel’s power ground back to the negative pad. Check both for detours, necks, and remote ground vias. A nearby capacitor body can still have a long return. [Analog Devices AN-136, Figs. 2–3](https://www.analog.com/en/resources/app-notes/an-136.html)
 2. Follow SW/LX to the inductor’s switching pad. Look for a short connection wide enough for peak current, with limited exposed switching copper. Follow the **other** inductor pad through the local output capacitors and their return to the regulator. Identify overlaps with FB, clocks, or analog supplies on adjacent layers and check for an intervening continuous ground plane. Cite the actual interaction before assigning severity. [AN-136, power stage and small-signal layout](https://www.analog.com/en/resources/app-notes/an-136.html)
-3. Trace the **feedback** in three pieces. Follow the quiet post-inductor output capacitor pad to the upper resistor, the high-impedance divider midpoint to the FB pin, and the lower resistor to the regulator’s quiet ground reference. Look for a separate voltage pickup, a short midpoint trace, and shared copper that could inject switching or load-return voltage. Check the feed-forward capacitor across the upper resistor and the divider’s location relative to every nearby LX/SW node. [TI TPS65000, layout section](https://www.ti.com/lit/ds/symlink/tps65000.pdf) · [Everanalog EA3036C v1.4, pp. 13–14][ea-app]
+3. Follow the output capacitor positive pad to VOS (pin 3) and to the upper feedback resistor. Keep the FB/VSET midpoint (pin 9) and the lower resistor’s ground return away from SW. The TPS62903 includes a feed-forward capacitor between VOS and FB. The external 1 nF capacitors at pin 8 program soft start. [TI pin functions, feedback and layout](https://www.ti.com/lit/ds/symlink/tps62903.pdf)
 
-## U4 · Everanalog EA3036CQBR
+## TPS62903RPJR processor and camera rails
 
-The three channels share `VSYS_5V` and have separate switching pins, input current returns and feedback dividers. All pin numbers below are on U4. The upper/lower resistors and regulated nets come from the [PMIC sheet](../../../../schematics/pmic.kicad_sch). [Everanalog pin descriptions, p. 2][ea-pins]
+Each converter takes `VSYS_5V` at VIN-6 and returns to GND-4. Trace each input ceramic directly across that pin pair. Follow SW-2 through its inductor to the local output bank, then check the VOS and divider pickup at that bank. [Processor regulators](../../../../schematics/pmic.kicad_sch) · [Camera regulators](../../../../schematics/core-camera-power.kicad_sch)
 
-| Output after inductor | VIN / power GND pins | LX pin → inductor | FB pin / net | Upper / lower / feed-forward |
-| --- | --- | --- | --- | --- |
-| `VCC_3V3`, 3.251 V nominal | 10 / 12, 13 | 11 → L1 | 14 / `FB1_SENSE` | R30 / R31 / C41 |
-| `VDD_0V9`, 0.8994 V nominal | 7 / 4, 5 | 6 → L2 | 3 / `FB2_SENSE` | R34 / R35 / C56 |
-| `VCC_DDR`, 1.800 V nominal | 19 / 1 | 20 → L3 | 2 / `FB3_SENSE` | R36 / R38 / C62 |
+| Buck and output | Input bypass | Inductor | Upper / lower feedback | Output capacitors | Soft start |
+|---|---|---|---|---|---|
+| U3 · `VDD_0V9`, 0.8994 V | C48 | L2, 2.2 µH | R34/R35, 49.9/100 kΩ | C58, C59 | C56 |
+| U4 · `VCC_DDR`, 1.776 V | C51 | L3, 1.5 µH | R36/R38, 100/51 kΩ | C61, C65, C44 | C62 |
+| U6 · `VCC_3V3`, 3.150 V | C45 | L1, 1.5 µH | R30/R31, 51/12 kΩ | C63, C46, C47, C64 | C41 |
+| U8 · `CAM_VCORE_1V15`, 1.146 V | C72 | L5, 1.5 µH | R51/R52, 91/100 kΩ | C70 at H1 | C80 |
 
-Find which of C45/C48/C51 actually bypasses each VIN/GND pair on the PCB. The shared net cannot establish that assignment. Check VCC pin 16 for its own nearby bypass, AGND pins 15/17 for a direct via path to inner ground, and exposed pad 21 for grounded copper and heat-spreading vias. Everanalog recommends local 10 µF input ceramics per channel and illustrates individual capacitor ground connections. Judge alternatives by their current paths and capacitance at bias. [Everanalog pp. 2, 7 and 14][ea-layout] · [Project capacitor audit](../../../../bom/capacitor-audit.md)
+R40 (13.7 kΩ, ±1%) at U3-7 selects 1 MHz forced PWM with active output discharge. U4, U6 and U8 ground MODE/S-CONF for the 2.5 MHz setting with automatic power-save operation. Recalculate setpoints with `Vout = 0.6 V × (1 + Rupper/Rlower)`. Include divider tolerances, feedback regulation and FB leakage in the output margin. [TI Table 7-1 and §§6.5, 8.2.2.2](https://www.ti.com/lit/ds/symlink/tps62903.pdf)
 
-Recalculate the fitted setpoints with `Vout = Vref × (1 + Rupper/Rlower)`. Bound the divider using resistor tolerances and the applicable Vref range. Check simultaneous loads against the 1 A continuous rating per channel and the datasheet’s combined output-power condition below 6 W. Compute die heating from conversion losses. [Everanalog pp. 1, 5, 13–14][ea-app]
+U4 keeps C65. Its local output bank is about 11.51 µF typical at bias against TI’s 10 µF minimum at 2.5 MHz. For U8, locate L5, C70 and H1-29 together to keep the output and ground path short. The host’s 22 µF and the module’s 21 µF give 43 µF nominal. Check the effective bank and flex response at startup and during a load step. [TI §6.3 and Table 8-3](https://www.ti.com/lit/ds/symlink/tps62903.pdf#page=18) · [Capacitance at bias](../../../../bom/capacitor-audit.md)
 
-## U8 · TI TPS65000RTER
-
-Trace C72 from VINDCDC pin 6 to PGND pin 4. Follow SW pin 5 through L5 to C70 and H1-29 on `CAM_VCORE_1V15`. Sense the quiet output at R51-1. R51/R52 and C80 reach FB_DCDC pin 9 on `FB_CORE`. Check AGND pin 10, PGND and exposed pad 17 against the ground plane. Fit U8, L5 and C70 close together near H1 to keep the regulator loop short and supply the connector locally. [Camera regulator sheet](../../../../schematics/core-camera-power.kicad_sch) · [TI TPS65000, pin functions and layout](https://www.ti.com/lit/ds/symlink/tps65000.pdf)
-
-R51/R52 at 91 kΩ / 100 kΩ set 1.146 V nominal. L5 is 2.2 µH and C70 is 22 µF. The mated ST module adds 21 µF nominal. TI gives a 10–22 µF recommended buck output range. Include flex impedance and DC bias when assessing the load the regulator sees. Scope startup and load steps with the actual module at H1. [TI §§8.3 and 10.2.1.2.1](https://www.ti.com/lit/ds/symlink/tps65000.pdf#page=5) · [Capacitance at project rail voltages](../../../../bom/capacitor-audit.md)
-
-For either buck, screen `Ipeak ≈ Iload + ΔIL/2` in continuous conduction at high VIN, low effective L, and the applicable switching frequency. Compare with the converter’s minimum current limit and the fitted inductor’s inductance-loss and temperature-rise ratings. Use RMS current and DCR for heating. L1–L3 use the Murata DFE252012P-1R5M and L5 uses the DFE322520F-2R2M. [L1–L3 drawing](https://datasheet.lcsc.com/datasheet/pdf/f000b5313295e6b828c059ad93815fba.pdf) · [L5 drawing](https://datasheet.lcsc.com/datasheet/pdf/443eaffd9f2351d22c5933e20a4ea65e.pdf)
-
-[ea-pins]: https://storage.googleapis.com/graviton-electric-symbols/document_assets/lcsc/2005300208_Everanalog-IC-design-EA3036CQBR_C570857.pdf#page=2
-[ea-app]: https://storage.googleapis.com/graviton-electric-symbols/document_assets/lcsc/2005300208_Everanalog-IC-design-EA3036CQBR_C570857.pdf#page=13
-[ea-layout]: https://storage.googleapis.com/graviton-electric-symbols/document_assets/lcsc/2005300208_Everanalog-IC-design-EA3036CQBR_C570857.pdf#page=14
+For each buck, screen `Ipeak ≈ Iload + ΔIL/2` in continuous conduction at high VIN, low effective inductance and the selected frequency. Compare the peak with the converter’s minimum current limit and the fitted inductor’s saturation and temperature-rise ratings. L1/L3/L5 use Murata DFE252012P-1R5M. L2 uses DFE322520F-2R2M. [1.5 µH inductor](https://datasheet.lcsc.com/datasheet/pdf/f000b5313295e6b828c059ad93815fba.pdf) · [2.2 µH inductor](https://datasheet.lcsc.com/datasheet/pdf/443eaffd9f2351d22c5933e20a4ea65e.pdf)

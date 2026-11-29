@@ -1988,7 +1988,7 @@
 		(end 266.7 165.1)
 		(stroke
 			(width 0.25)
-			(type dash)
+			(type dot)
 			(color 100 120 140 1)
 		)
 		(fill

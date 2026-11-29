@@ -2,16 +2,16 @@
 
 ## Trace the fitted rail to the package
 
-U1 is the QFN88 RV1103G1 with embedded DDR2. Use the G1 pinout, Rockchip’s operating limits, and the fitted rvcam schematic. U4 channel 2 powers the shared processor core as on the Pico Mini. The carrier adds the U5 input ramp and U8 switched camera supplies. [Rockchip RV1103 rev. 1.5, §§2.1, 2.6 and Table 3-2][rock-ds] · [G1 pin worksheet](../../../../references/luckfox-pico/RV1103G1-pins.csv) · [Project migration notes](../../../../references/luckfox-pico/README.md)
+U1 is the QFN88 RV1103G1 with embedded DDR2. Use the G1 pinout, Rockchip’s operating limits, and the fitted rvcam schematic. U3 powers the shared processor core. The carrier uses a U5 input ramp, three PG-sequenced processor bucks and GPIO-switched camera supplies. [Rockchip RV1103 rev. 1.5, §§2.1, 2.6 and Table 3-2][rock-ds] · [G1 pin worksheet](../../../../references/luckfox-pico/RV1103G1-pins.csv) · [Project migration notes](../../../../references/luckfox-pico/README.md)
 
-Use these paths to find the relevant pins, then verify population and connectivity in the current files. FB1–FB3 on the bypass sheet are two-terminal links. The similarly named `FBx_SENSE` nets connect to U4’s divider midpoints. [Processor sheet](../../../../schematics/processor.kicad_sch) · [Processor supplies and straps](../../../../schematics/bypass.kicad_sch) · [Camera-side MIPI supply filter](../../../../schematics/camera.kicad_sch)
+Use these paths to find the relevant pins, then verify population and connectivity in the current files. FB1 and FB3 are 0 Ω links. FB2 is the pin-66 ferrite. The `FB1_SENSE`, `FB2_SENSE` and `FB3_SENSE` nets are the U6, U3 and U4 divider midpoints respectively. [Processor sheet](../../../../schematics/processor.kicad_sch) · [Processor supplies and straps](../../../../schematics/bypass.kicad_sch) · [Camera-side MIPI supply filter](../../../../schematics/camera.kicad_sch)
 
 | Source or branch | U1 pin(s) | What to verify |
 | --- | --- | --- |
-| U4 LX2 → L2 → `VDD_0V9` | 6, 36, 39, 58, 73, 75 (DVDD), 74 (CPU), 44 (oscillator/PLL/PMU digital) | All three domains share a fixed voltage. Check the tightest operating window and the supported CPU clock/voltage operating points. |
-| U4 LX3 → L3 → `VCC_DDR` | 34, 35, 40 | All three DDR2 VDDQ pins receive 1.8 V, with a local bypass and return path. |
-| `VCC_DDR` → FB3 → `VCC_1V8` | 38, 47 directly. Branches via R2 to 17, FB1 to 23, FB2 to 66, R25 to 88 | The feed depends on FB3 being fitted at 0 Ω. Verify FB1/FB2 population, branch drop, and load-side decoupling. Pin 66 also supplies OTP and TSADC when Ethernet is unused. |
-| U4 LX1 → L1 → `VCC_3V3` | 7, 20, 27, 43, 51, 71 directly. R20 to 59 | Pin 59 selects VCCIO6 through R20. The alternate 1.8 V strap R21 is DNP. Check the selected voltage against the attached devices. |
+| U3 SW-2 → L2 → `VDD_0V9` | 6, 36, 39, 58, 73, 75 (DVDD), 74 (CPU), 44 (oscillator/PLL/PMU digital) | All three domains share a fixed voltage. Check the tightest operating window and the supported CPU clock/voltage operating points. |
+| U4 SW-2 → L3 → `VCC_DDR` | 34, 35, 40 | All three DDR2 VDDQ pins receive the nominal 1.776 V rail, with a local bypass and return path. |
+| `VCC_DDR` → FB3 → `VCC_1V8` | 38, 47 directly. Branches via R2 to 17, FB1 to 23, FB2 to 66, R25 to 88 | The feed depends on FB3 being fitted at 0 Ω. FB1 stays at 0 Ω with C12 (10 µF) at pin 23. FB2 (120 Ω at 100 MHz, 0.23 Ω maximum DCR) and C28 (100 nF) isolate pin 66 for OTP, TSADC and the PHY. Trace C28 to the pin and its local return. |
+| U6 SW-2 → L1 → `VCC_3V3` | 7, 20, 27, 43, 51, 71 directly. R20 to 59 | Pin 59 selects VCCIO6 through R20. The alternate 1.8 V strap R21 is DNP. Check the selected voltage against the attached devices. |
 | `GND` | 41 (TVSS), 89 (exposed VSS pad) | Inspect pad attachment to the ground plane and the return from each supply bypass. |
 
 ## Check the margin at the load
@@ -24,7 +24,7 @@ Use these paths to find the relevant pins, then verify population and connectivi
 
 Rockchip’s G1 diagram orders `VDD_0V9` first, `VCC_1V8` and `VCC_DDR` together, then `VCC_3V3`. The inter-group intervals T0 and T1 each exceed 1 ms and rail rise time exceeds 100 µs. Fig. 2-5 shows RESET 10 ms after the 3.3 V group (T2). The G1 package implements NPOR internally from the PMU supply. The guide allows simultaneous power-off. [Rockchip §§2.1.2 and 2.2.1–2.2.2, Fig. 2-5][rock-start]
 
-All three U4 enables start from `VSYS_5V`. R32 (10 kΩ, C54 DNP) feeds core EN2 pin 8. R33/C55 (100 kΩ/100 nF) feed DDR EN3 pin 18. R41/C60 (200 kΩ/100 nF) feed 3.3 V EN1 pin 9. Bound startup using U5’s input ramp, U4’s enable thresholds and the timing components. Compare actual output ramps against T0/T1 at the processor bypasses on cold plug, short unplug and recovery from overvoltage. [U4 enable networks](../../../../schematics/pmic.kicad_sch) · [EA3036C electrical characteristics](https://storage.googleapis.com/graviton-electric-symbols/document_assets/lcsc/2005300208_Everanalog-IC-design-EA3036CQBR_C570857.pdf#page=5)
+R32/R39 (100/39 kΩ) set U3-5’s cold-start threshold at about 3.76 V typical on `VSYS_5V`. U3 PG-1 releases the R33/C55 node at U4 EN-5. U4 PG-1 releases R41/C60 at U6 EN-5. Both delay networks use 100 kΩ and 100 nF, with about 2.2 ms typical before the next enable. The 1 nF soft-start capacitors set roughly 333 µs output ramps. Check T0/T1 and the actual rail rise times at U1 on cold plug, rapid reconnect and OVLO recovery. [Enable networks](../../../../schematics/pmic.kicad_sch) · [TI TPS62903](https://www.ti.com/lit/ds/symlink/tps62903.pdf)
 
 [rock-ds]: ../../../../references/luckfox-pico/Docs/datasheets/Rockchip_RV1103_Datasheet_V1.5-20251212.pdf#page=21
 [rock-pdn]: ../../../../references/luckfox-pico/Hardware/Rockchip-RV1103G-RV1106G-hardware-design-guide-CN.pdf#page=21

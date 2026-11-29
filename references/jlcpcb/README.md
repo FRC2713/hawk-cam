@@ -28,8 +28,8 @@ Use F.Cu over ground on In1.Cu and B.Cu over ground on In2.Cu for the controlled
 | KiCad class | Assigned signals | Target | Calculator width | KiCad width / pair gap |
 | --- | --- | --- | ---: | --- |
 | `CSI_100ohm` | `MIPI_LVDS_CLK_P/N`, `MIPI_LVDS_D0_P/N`, `MIPI_LVDS_D1_P/N` | 100 Ω differential ±10% | 4.69 mil | 0.119 / 0.2032 mm |
-| `USB_90ohm` | `USB_P`, `USB_N` | 90 Ω differential ±10% | 6.05 mil | 0.1524 / 0.2032 mm |
-| `FSPI_50ohm` | `FSPI_CLK_SOC`, `/Storage/FSPI_CLK`, `FSPI_CS0N`, `FSPI_D0`–`FSPI_D3` | 50 Ω single-ended ±10% | 5.94 mil | 0.1524 mm |
+| `USB_90ohm` | `USB_P/N` on U1 and `USB_CONN_P/N` on J1/D1 | 90 Ω differential ±10% | 6.05 mil | 0.1524 / 0.2032 mm |
+| `FSPI_50ohm` | `FSPI_CLK_SOC`, `/FSPI_CLK`, `FSPI_CS0N`, `FSPI_D0`–`FSPI_D3` | 50 Ω single-ended ±10% | 5.94 mil | 0.1524 mm |
 | `Camera_MCLK` | `MIPI_CLK` and `/Camera/MIPI_LVDS_MCLK0` across R24 | 50 Ω single-ended design target | 5.94 mil | 0.1524 mm |
 
 USB, FSPI and camera MCLK share a 6 mil CAD width. Their routing and spacing constraints differ. All four controlled classes select 0.45/0.20 mm through vias, use the two modeled outer layers, and require 0.50 mm to same-layer pours. The coupled pair gap target is 8 mil. Parallel sections outside 7–9 mil raise a review warning. The fabrication order specifies finished impedance and tolerance. [JLCPCB impedance calculator](https://jlcpcb.com/pcb-impedance-calculator/) · [Rigid PCB capabilities](https://jlcpcb.com/capabilities/pcb-capabilities)
@@ -38,10 +38,10 @@ USB, FSPI and camera MCLK share a 6 mil CAD width. Their routing and spacing con
 | --- | ---: | --- |
 | `Default` | 0.20 mm | Digital controls, I²C, UART, SWD, sequencing, the status LED and the recovery switch. Also applies to new unclassified nets. |
 | `Crystal`, `Analog_Sense` | 6 mil | Crystal loop and quiet analog nodes, including regulator feedback, ADC, calibration and eFuse controls. Crystal nets allow zero vias. |
-| `Core_Power` | 1.00 mm | U4 LX2 output after L2, `VDD_0V9`. Use broad local copper for distribution. |
+| `Core_Power` | 1.00 mm | U3 output after L2, `VDD_0V9`. Use broad local copper for distribution. |
 | `Power` | 0.50 mm | `VBUS`, `VSYS_5V`, `VCC_3V3`, `VCC_DDR` and `VCC_1V8`. |
 | `Local_Supply` | 0.30 mm | All three camera rails including `CAM_IO_1V8`, VCCIO6 and the four local analog supply branches. |
-| `Buck_SW`, `Core_SW` | 0.50 / 0.80 mm | U4 LX1–LX3 to L1–L3 and U8 pin 5 (`SW_CAM`) to L5, respectively. Switch nodes stay on the component layer with zero vias. |
+| `Buck_SW`, `Core_SW` | 0.50 / 0.80 mm | U6/L1 (LX1), U4/L3 (LX3) and U8/L5 (SW_CAM) use 0.50 mm. U3/L2 (LX2) uses 0.80 mm. Each TPS62903 switch output is pin 2. Switch nodes stay on the component layer with zero vias. |
 | `Ground` | 0.25 mm | Routed stubs. Use ground planes and direct local copper for power, bypass and ESD returns. |
 
 Copper width, clearance, hole sizes and copper-to-edge limits are independent DRC checks. The per-class track-width minimum, preferred value and maximum are equal. Splitting a trace into shorter segments preserves the same width requirement. Size each power trunk or pour for its load and allowable voltage drop. [Exact net assignments](../../rvcam.kicad_pro) · [Native DRC rules](../../rvcam.kicad_dru)
@@ -53,20 +53,19 @@ For a listed landing, select its width preset, route directly outward from the p
 | Physical connection | Permitted local width |
 | --- | ---: |
 | U1 and H1 fine-pitch power, ground and ordinary digital pins with marked exits | 0.14 mm |
-| U4 VIN, VCC, peripheral ground and LX landings | 0.20 mm |
-| U8 SW pin 5 and VIN pins 6, 13 and 16 | 0.25 mm |
+| TPS62903RPJR at U3/U4/U6/U8, marked SW-2, VOS-3, GND-4 and VIN-6 landings | 0.20 mm |
 | U5 eFuse IN and OUT bar pads | 0.30 mm |
 | J2-4 VTREF (either outer layer) and the supply-side pad of R30 (3.3 V), R34 (processor core), R36 (DDR) and R51 (camera core) | 0.20 mm |
 | Supply-side pad of the marked 0201/0402 `VDD_0V9` capacitors and both pads of the FB3 rail link | 0.35 mm |
 
 The project-local passive footprints use the KiCad 10 `Capacitor_SMD` and `Resistor_SMD` land, mask, paste and 3D geometry with pad-local rule areas added. [Upstream KiCad footprints](https://gitlab.com/kicad/libraries/kicad-footprints) · [KiCad library license](https://www.kicad.org/libraries/license/)
 
-FSPI trunk-to-trunk clearance is 12 mil. USB trunks require 0.51 mm and CSI trunks 0.357 mm to unrelated routed signals. Pair mates retain their coupled gap. Short footprint-defined signal launches allow the ordinary track clearance at the relevant U1, H1 or D1 pins. Launch widths follow the net class. On adjacent U1 pins, start just off the pad centerline where needed to keep the 0.20 mm trace-to-trace clearance and the full class width.
+FSPI trunk-to-trunk clearance is 12 mil. USB trunks require 0.51 mm and CSI trunks 0.357 mm to unrelated routed signals. Pair mates retain their coupled gap. Short footprint-defined signal launches allow the ordinary track clearance at the relevant U1, H1 or D1 pins. Launch widths follow the net class. On adjacent U1 pins, start just off the pad centerline where needed to keep the 0.20 mm trace-to-trace clearance and the full class width. At R62 and R63, end each 0.1524 mm USB trace 0.05 mm outward from its pad center along the resistor axis. This leaves 0.588 mm between the opposing trace ends, meeting the 0.51 mm rule.
 
 | Interface | Check after routing |
 | --- | --- |
 | Camera CSI | KiCad checks 24 mil (0.6096 mm) P/N skew separately for each pair. Compare each data pair with the clock pair to the tighter 42 mil (1.0668 mm) package-plus-PCB limit in Rockchip §3.3.6. The U1 footprint has no package flight lengths entered. Include those when available. |
-| USB | Check U1-19 to J1-3 against U1-18 to J1-2. The P/N skew budget is 30 mil (0.762 mm). Route through D1’s protected pads and check its ground returns. |
+| USB | Compare the full D+ path (J1-3 → D1-1 → R62 → U1-19) with D− (J1-2 → D1-2 → R63 → U1-18). KiCad checks the pair on each side of the resistors separately. Sum both copper sections for each polarity. The 30 mil (0.762 mm) skew budget applies end to end. Place D1 by J1 and the matched damping resistors by U1. |
 | SPI NAND | Compare each data and CS route with the sum of U1-33 → R13-1 and R13-2 → U2-6. Rockchip allows 300 mil (7.62 mm) to the clock. Group the two clock nets in Net Inspector to obtain their combined board length. |
 
 The project includes via height in length calculations. The physical reference-plane continuity and interface endpoint checks apply to hand-routed, scripted and imported copper. The SPECCTRA exporter carries class width, clearance and through-via settings. Run native KiCad DRC on any imported result to apply the project’s differential and custom rules. [Rockchip hardware guide, §§3.2–3.3](../luckfox-pico/Hardware/Rockchip-RV1103G-RV1106G-hardware-design-guide-CN.pdf) · [KiCad length and rule behavior](https://docs.kicad.org/10.0/en/pcbnew/pcbnew.html#custom_design_rules) · [KiCad 10.0.7 SPECCTRA exporter](https://github.com/KiCad/kicad-source-mirror/blob/10.0.7/pcbnew/specctra_import_export/specctra_export.cpp#L1694-L1775)
@@ -88,16 +87,16 @@ Run the first command from the project directory to fail on DRC errors, includin
 
 ## Footprint review
 
-The original footprint review used a 144-footprint test board that included TF1 and its protection arrays. The current carrier has 137 electrical positions, 133 fitted. R21, R59, C39 and C54 are DNP. The board also carries three mechanical mounting holes.
+The original footprint review used a 144-footprint test board that included TF1 and its protection arrays. The current carrier has 142 electrical positions, 139 fitted. R21, R59 and C39 are DNP. The board also carries three mechanical mounting holes.
 
 - **U1 RV1103G1.** Use the schematic’s ordering code C5307358. Ground pad 89 has 6.50 × 6.50 mm copper and sixteen 1.30 mm square paste windows on a 1.60 mm pitch. The 0.30 mm webs give 64% nominal paste coverage. Check the stencil proof and thermal via locations together for solder wicking. [U1 footprint](../../lib/rvlib.pretty/QFN-88_L9.0-W9.0-P0.35-TL-EP6.5.kicad_mod) · [QFN stencil design, §4.4](https://www.ti.com/lit/an/slua271c/slua271c.pdf#page=11)
-- **U4 EA3036CQBR.** The copper follows Everanalog’s 3.90 mm outer land span, 0.80 mm length and 1.50 mm square exposed pad. The carrier uses 0.20 mm peripheral land width on 0.40 mm pitch for 0.20 mm copper spacing. Everanalog’s 0.30 mm example would leave 0.10 mm. Center-pad paste uses four 0.60 mm squares with 0.15 mm webs, giving 64% nominal coverage. Confirm paste release at the selected foil thickness. [U4 footprint](../../lib/rvlib.pretty/WQFN-20_L3.0-W3.0-P0.40-BL-EP.kicad_mod) · [Everanalog package drawing, p. 15](https://storage.googleapis.com/graviton-electric-symbols/document_assets/lcsc/2005300208_Everanalog-IC-design-EA3036CQBR_C570857.pdf#page=15)
-- **U8 TPS65000RTER.** TI’s RTE0016C pattern uses 0.24 × 0.60 mm peripheral lands on 0.50 mm pitch and 2.80 mm between opposite row centers. The 1.68 mm square exposed copper pad has a 1.55 mm square paste opening, approximately 85% coverage. TI illustrates a 0.125 mm foil for that aperture. Have the assembler check these three exposed-pad patterns against the actual foil before release. [U8 footprint](../../lib/rvlib.pretty/WQFN-16_L3.0-W3.0-P0.50-BL-EP1.7.kicad_mod) · [TI land and stencil drawings](https://www.ti.com/lit/ds/symlink/tps65000.pdf#page=40)
-- **D2 ESDA7P120-1U1M.** Each land is 0.55 × 0.80 mm, on 1.25 mm centers, with a 0.70 mm gap. Pin 1 is the cathode on J1 VBUS, marked by the silkscreen bar. [D2 footprint](../../lib/rvlib.pretty/SGP1610N2_L1.6-W1.0-P1.1-RD.kicad_mod) · [ST figure 14](https://www.st.com/resource/en/datasheet/esda7p120-1u1m.pdf#page=10)
+- **U3/U4/U6/U8 TPS62903RPJR.** The four bucks share TI’s nine-pin RPJ package. Inspect the narrow signal lands, the wider GND-4 and VIN-6 connections, and stencil alignment on 0.50 mm pitch. [Carrier RPJ footprint](../../lib/rvlib.pretty/VQFN-HR-9_L2.0-W1.5-P0.50-TL.kicad_mod) · [TI package drawing](https://www.ti.com/lit/ds/symlink/tps62903.pdf)
+- **U2 W25N01KVZEIR.** The 4.30 × 3.40 mm ground land uses five Ø0.65 mm paste openings. The four outer centers span 1.80 × 1.30 mm, with the fifth at the center. Together they expose 1.66 mm² (11.4% of the copper). Winbond specifies a 0.10 mm foil, a standard JLCPCB option. That gives a circular aperture area ratio of 1.63 and a theoretical paste volume of 0.166 mm³ before transfer losses. The F.Cu footprint keepout excludes vias across pad 9. [U2 footprint](../../lib/rvlib.pretty/WSON-8_L8.0-W6.0-P1.27-TL-EP-1.kicad_mod) · [Winbond AN0000009, p. 21](https://www.winbond.com/resource-files/AN0000009%20SpiFlash%20PCB%20Layout%20Guideline%20v2.1%2006122020.pdf#page=21) · [JLCPCB foil thicknesses](https://jlcpcb.com/capabilities/pcb-stencil-manufacturing)
+- **D2 SMF6.5A.** The KiCad `Diode_SMD:D_SMF` footprint uses two 1.30 × 1.40 mm lands on 2.90 mm centers. The cathode mark identifies pad 1 on J1 VBUS. [Littelfuse package and polarity](https://www.littelfuse.com/assetdocs/tvs-diodes-smf-datasheet?assetguid=7eb8a5b6-bdd0-4561-8f19-0c3cc6f9b2af) · [USB input sheet](../../schematics/usb-input.kicad_sch)
 - **TF1, previous microSD revision.** The two plastic locating pegs now use 1.00 mm non-plated holes. The test board’s drill export places both holes in the NPTH file and DRC clears both former annular-ring errors. [Socket footprint](../../lib/rvlib.pretty/TF-SMD_TF-01A.kicad_mod)
-- **J1, USB harness header.** JST SM04B-SRSS-TB uses four signal lands and two solder anchors. The project footprint uses the KiCad 10 Connector_JST land pattern with 0.15 mm silkscreen strokes. [Upstream KiCad footprint](https://gitlab.com/kicad/libraries/kicad-footprints/-/blob/10.0.0/Connector_JST.pretty/JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal.kicad_mod) · [KiCad library license](https://www.kicad.org/libraries/license/) Check the keyed plug extraction envelope at the board edge. [JST header](https://www.lcsc.com/product-detail/C160404.html)
+- **J1, USB harness header.** JST SM04B-SRSS-TB uses four signal lands and two isolated MP solder anchors. The project footprint uses the KiCad 10 Connector_JST land pattern with 0.15 mm silkscreen strokes. [Upstream KiCad footprint](https://gitlab.com/kicad/libraries/kicad-footprints/-/blob/10.0.0/Connector_JST.pretty/JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal.kicad_mod) · [KiCad library license](https://www.kicad.org/libraries/license/) Check the keyed plug extraction envelope at the board edge. [JST header](https://www.lcsc.com/product-detail/C160404.html)
 
-Check stencil thickness against the finest apertures as well as the exposed pads. For the rectangular U1 (0.15 × 0.74 mm) and H1 (0.18 × 0.33 mm) peripheral openings, the nominal opening-area to wall-area ratios at 0.08 mm foil are 0.78 and 0.73. At 0.125 mm they fall to 0.50 and 0.47. Use the assembly stencil proof to confirm paste release and the resulting volume on U8 if the foil or apertures change. [TI QFN stencil area ratio, §§4.1–4.4](https://www.ti.com/lit/an/slua271c/slua271c.pdf#page=11)
+Specify 0.10 mm at U2 on the stencil drawing. At that foil thickness the U1 (0.15 × 0.74 mm) and H1 (0.18 × 0.33 mm) peripheral apertures have area ratios of 0.62 and 0.58. A local 0.08 mm foil gives 0.78 and 0.73 respectively. Review those fine-pitch releases with the assembler. If the whole foil is changed to 0.08 mm, U2’s theoretical deposit falls to 0.133 mm³. Check the actual thickness and five U2 apertures on the production stencil proof. [JLCPCB stencil capabilities](https://jlcpcb.com/capabilities/pcb-stencil-manufacturing) · [TI QFN stencil area ratio, §§4.1–4.4](https://www.ti.com/lit/an/slua271c/slua271c.pdf#page=11)
 
 ### Previous U7 X2SON footprint
 

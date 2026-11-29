@@ -12,7 +12,7 @@ For a fitted-only KiCad purchasing export, exclude DNP parts and group by MPN an
 
 ## Mini power supply
 
-U4 on rvcam uses the Mini’s EA3036C and enable networks. The table gives the Mini’s feedback values. On rvcam, R34 is 49.9 kΩ and R35 is 100 kΩ, setting LX2 to 0.8994 V nominal. [Mini schematic, lower right](Hardware/Schematic/Luckfox-Pico-Mini.pdf) · [rvcam PMIC sheet](../../schematics/pmic.kicad_sch)
+The Pico Mini uses an EA3036C triple buck with the dividers below. The rvcam carrier uses individual TPS62903RPJR converters and power-good sequencing. [Mini schematic, lower right](Hardware/Schematic/Luckfox-Pico-Mini.pdf) · [Carrier PMIC sheet](../../schematics/pmic.kicad_sch)
 
 | Channel | Mini output | Upper / lower feedback resistors | Calculated nominal |
 |---|---|---|---:|
@@ -24,7 +24,7 @@ The EA3036C uses a 0.6 V feedback reference on all three channels. The Mini draw
 
 ## Unused integrated Ethernet PHY
 
-U1 pins 67–70 are open. Keep the GMAC disabled in the rvcam device tree. Pin 66 shares its filtered 1.8 V supply with OTP and the temperature ADC. Pin 71 retains its 3.3 V supply and R3 provides the 6.04 kΩ reference from pin 72 to ground specified by Rockchip. [Hardware design guide, §2.3.4](Hardware/Rockchip-RV1103G-RV1106G-hardware-design-guide-CN.pdf)
+U1 pins 67–70 are open. Keep the GMAC disabled in the rvcam device tree. FB2 (120 Ω at 100 MHz) feeds the shared OTP, temperature ADC and FEPHY supply at pin 66. Place C28 (100 nF) on the pin side of the bead. The codec at pin 23 has its own 0 Ω link FB1 and 10 µF C12. Pin 71 takes the 3.15 V rail and R3 provides the 6.04 kΩ reference from pin 72 to ground. [Rockchip hardware guide, Fig. 2-23](Hardware/Rockchip-RV1103G-RV1106G-hardware-design-guide-CN.pdf#page=29) · [Processor supplies](../../schematics/bypass.kicad_sch)
 
 ## Physical check on the Pico Plus
 
@@ -34,35 +34,37 @@ U1 pins 67–70 are open. Keep the GMAC disabled in the rvcam device tree. Pin 6
 
 ### Captured prototype
 
-rvcam boots from the W25N01KV SPI NAND at U2, as on the Mini B. R21, R59, C39 and C54 are DNP. R20 selects 3.3 V for VCCIO6. FB3 is fitted at 0 Ω on rvcam. The Mini drawing's net index shows no alternate onboard feed to VCC_1V8.
+rvcam boots from the W25N01KV SPI NAND at U2, as on the Mini B. R21, R59 and C39 are DNP. R20 selects the nominal 3.15 V rail for VCCIO6. FB3 is fitted at 0 Ω on rvcam. The Mini drawing's net index shows no alternate onboard feed to VCC_1V8.
 
 | Fitted processor supply path | U1 pins |
 |---|---|
-| LX1 → L1, 3.251 V nominal | 7, 20, 27, 43, 51, 71 |
-| LX1 → L1 → R20 | 59 |
-| LX2 → L2, 0.8994 V nominal | 6, 36, 39, 44, 58, 73, 74, 75 |
-| LX3 → L3, 1.800 V nominal | 34, 35, 40 |
-| LX3 → L3 → FB3 | 38, 47 |
-| LX3 → L3 → FB3 → R2 | 17 |
-| LX3 → L3 → FB3 → FB1 | 23 |
-| LX3 → L3 → FB3 → FB2 | 66 |
-| LX3 → L3 → FB3 → R25 | 88 |
+| U6 SW → L1, 3.150 V nominal | 7, 20, 27, 43, 51, 71 |
+| U6 → L1 → R20 | 59 |
+| U3 SW → L2, 0.8994 V nominal | 6, 36, 39, 44, 58, 73, 74, 75 |
+| U4 SW → L3, 1.776 V nominal | 34, 35, 40 |
+| U4 → L3 → FB3 | 38, 47 |
+| U4 → L3 → FB3 → R2 | 17 |
+| U4 → L3 → FB3 → FB1 | 23 |
+| U4 → L3 → FB3 → FB2 | 66 |
+| U4 → L3 → FB3 → R25 | 88 |
 
-VSYS_5V feeds all three U4 enables as on the Mini. R32 (10 kΩ) starts EN2 with C54 DNP. R33/C55 (100 kΩ/100 nF) delay EN3. R41/C60 (200 kΩ/100 nF) delay EN1. Measure core, DDR and 3.3 V spacing at the processor on cold plug and rapid restart. At 5 V input and 25 °C, the 0.588–0.612 V reference range and ±1% divider tolerances give 0.8756–0.9236 V at the sensed core output. The low end leaves 25.6 mV above U1’s 0.85 V operating minimum for distribution loss, ripple and load transients. [EA3036C electrical characteristics, p. 5](https://storage.googleapis.com/graviton-electric-symbols/document_assets/lcsc/2005300208_Everanalog-IC-design-EA3036CQBR_C570857.pdf#page=5) · [Rockchip Table 3-2](Docs/datasheets/Rockchip_RV1103_Datasheet_V1.5-20251212.pdf)
+U3 starts the core rail when R32/R39 bring EN high. Its PG output releases the R33/C55 delay for U4. U4 PG then releases R41/C60 for U6. The estimated inter-stage delays are about 2.2 ms each. Measure the three rails at the processor during cold plug and rapid restart. U4 retains its 2.5 MHz setting and C65. At 1.776 V, the local C61/C65/C44 bank provides about 11.51 µF typical. [PMIC sheet](../../schematics/pmic.kicad_sch) · [Capacitor audit](../../bom/capacitor-audit.md)
+
+R40 (13.7 kΩ) selects 1 MHz forced PWM with output discharge enabled on U3. R34/R35 (49.9 kΩ / 100 kΩ, both ±0.1%) set 0.8994 V nominal. TI’s ±0.9% external-feedback regulation range and the initial divider tolerances alone give 0.8907–0.9081 V. Allow for feedback leakage, resistor drift, ripple, load steps and distribution drop when assessing the 0.850–0.950 V window at U1. [TI electrical characteristics and SmartConfig table](https://www.ti.com/lit/ds/symlink/tps62903.pdf#page=6) · [Rockchip Table 3-2](Docs/datasheets/Rockchip_RV1103_Datasheet_V1.5-20251212.pdf)
 
 U1 pins 41 and 89 connect to ground. Before the USB input switch was added, the KiCad export matched the Mini drawing across 118 electrical components and 419 contact assignments after connector and package mappings. ERC went from 59 errors and 18 warnings to zero errors and zero warnings.
 
-J1 is a right-angle 1 mm JST SH header. Build a dedicated USB-A data cable using the SHR-04V-S-B housing and SSH-003T-P0.2 contacts. Wire by molded pin number at each end. Pin 1 is +5 V, 2 D−, 3 D+, 4 GND. Maintain a twisted 90 Ω differential pair to the termination, minimize the unshielded pigtail and anchor the jacket to the enclosure. The board connector has no shield contact. A USB-C source requires a cable or adapter with the correct sink termination at its Type-C interface. Mark the device end USB 5 V to distinguish it from Qwiic/STEMMA QT cables. [JST board connector](https://www.lcsc.com/product-detail/C160404.html) · [Housing C394367](https://www.lcsc.com/product-detail/C394367.html) · [Contacts C160231](https://www.lcsc.com/product-detail/C160231.html) · [JST SH drawing](https://datasheet.lcsc.com/datasheet/pdf/40c649e22fa9bda892cfec952005fd51.pdf?productCode=C160404)
+J1 is a right-angle 1 mm JST SH header. Build a dedicated USB-A data cable using the SHR-04V-S-B housing and SSH-003T-P0.2 contacts. Wire by molded pin number at each end. Pin 1 is +5 V, 2 D−, 3 D+, 4 GND. Maintain a twisted 90 Ω differential pair to the termination, minimize the unshielded pigtail and anchor the jacket to the enclosure. Both J1 solder anchors are numbered MP and are electrically isolated. Pin 4 carries the cable ground return. A USB-C source requires a cable or adapter with the correct sink termination at its Type-C interface. Mark the device end USB 5 V to distinguish it from Qwiic/STEMMA QT cables. [JST board connector](https://www.lcsc.com/product-detail/C160404.html) · [Housing C394367](https://www.lcsc.com/product-detail/C394367.html) · [Contacts C160231](https://www.lcsc.com/product-detail/C160231.html) · [JST SH drawing](https://datasheet.lcsc.com/datasheet/pdf/40c649e22fa9bda892cfec952005fd51.pdf?productCode=C160404)
 
-H1 is the 30-contact Hirose BM28 camera receptacle (C3643247) for the CAM-5943-081CLR module. U8 supplies H1 pad 29 at 1.146 V, pad 1 at 2.800 V and pad 3 at 1.805 V. U1-54 enables U8 after boot. The processor CSI receiver retains its own R25 feed. R46 holds camera reset low until the host drives it high after supplies and EXTCLK stabilize. The ST module schematic and VD5943 datasheet give the connector mapping, reset timing and host capacitor requirements. [CAM-5943-081CLR review and source drawings](../cam-5943-081clr/README.md)
+H1 is the 30-contact Hirose BM28 camera receptacle (C3643247) for the CAM-5943-081CLR module. U8 supplies H1-29 at 1.146 V. U7 (TPS7A2028PDBVR) supplies H1-1 at 2.800 V from the 3.150 V rail. U9 (TPS22919DCKR) switches the 1.776 V rail to H1-3. U1-54 enables all three after boot. The processor CSI receiver retains its own R25 feed. R46 holds camera reset low until the host drives it high after supplies and EXTCLK stabilize. The ST module schematic and VD5943 datasheet give the connector mapping, reset timing and host capacitor requirements. [CAM-5943-081CLR review and source drawings](../cam-5943-081clr/README.md)
 
 ### Programming and debug
 
-J1 powers the board and carries Rockusb programming traffic. Its D+ contact (pin 3) reaches U1 pin 19, and D− (pin 2) reaches U1 pin 18. The programming target is the W25N01KV SPI NAND at U2. On Windows, install the Rockchip USB driver, open SocToolKit, select its RV1106 family entry, and use the RV1103G1 Mini B SPI NAND image or its rvcam derivative. Hold Key1 while plugging in the USB-A harness and release it when the tool detects a Loader or MaskRom device. Select the matching image and start the upgrade. [Luckfox Mini flashing guide](https://wiki.luckfox.com/Luckfox-Pico-Plus-Mini/Flash-image/)
+J1 powers the board and carries Rockusb programming traffic. Its D+ contact (pin 3) reaches U1 pin 19 through R62 and D− (pin 2) reaches U1 pin 18 through R63. Both are fitted at 2.2 Ω, with D1 on the connector side. The programming target is the W25N01KV SPI NAND at U2. On Windows, install the Rockchip USB driver, open SocToolKit, select its RV1106 family entry, and use the RV1103G1 Mini B SPI NAND image or its rvcam derivative. Hold Key1 while plugging in the USB-A harness and release it when the tool detects a Loader or MaskRom device. Select the matching image and start the upgrade. [Luckfox Mini flashing guide](https://wiki.luckfox.com/Luckfox-Pico-Plus-Mini/Flash-image/)
 
 Key1 is a normally open recovery button. R17 (10 kΩ) pulls SARADC_IN0, U1 pin 16, up to 1.8 V. Pressing Key1 grounds the input through R18 (100 Ω). Compatible boot firmware samples that input at startup to enter USB recovery. [Rockchip hardware guide, §2.3.8](Hardware/Rockchip-RV1103G-RV1106G-hardware-design-guide-CN.pdf)
 
-Leave both ends of the 22 Ω NAND clock resistor R13 accessible for bench rework. Blank NAND should fall back to USB MaskROM. A readable first-stage loader can hang before checking Key1. If recovery through a closed enclosure must cover that case, provide a reversible way to inhibit NAND during ROM entry and restore flash access for programming. An open R13 also interrupts NAND writes. Demonstrate entry, programming and readback on the same unit before qualifying a service procedure. [Storage sheet](../../schematics/storage.kicad_sch) · [Winbond pin functions](Parts/W25N01KVxxxR.pdf)
+Leave both ends of the 22 Ω NAND clock resistor R13 accessible for bench rework. Blank NAND should fall back to USB MaskROM. A readable first-stage loader can hang before checking Key1. If recovery through a closed enclosure must cover that case, provide a reversible way to inhibit NAND during ROM entry and restore flash access for programming. An open R13 also interrupts NAND writes. Demonstrate entry, programming and readback on the same unit before qualifying a service procedure. [Boot flash on the root sheet](../../rvcam.kicad_sch) · [Winbond pin functions](Parts/W25N01KVxxxR.pdf)
 
 Fit the XKB TS-1187A-B-A-B (LCSC C318884) at Key1. Place its top actuator under a recessed access hole marked **REC** near J1 so the switch can be held while plugging in USB. Align the insulating plunger and its travel stop to the switch during enclosure design. [Switch drawing](https://datasheet.lcsc.com/datasheet/pdf/56c8799ae5193945a16a1ffbe378246a.pdf?productCode=C318884)
 
@@ -74,10 +76,10 @@ J2 is a Samtec FTSH-103-01-L-D unshrouded 2 × 3 header on 1.27 mm centers. The 
 | 2 | Board TX | U1 pin 49, UART2_TX_M1 through R6 (100 Ω), to adapter RX |
 | 3 | Board RX | U1 pin 50, UART2_RX_M1 through R7 (100 Ω), from adapter TX |
 | 4 | VTREF | VCC_3V3, voltage sense for a probe |
-| 5 | CPU SWCLK | U1 pin 14, JTAG_CPU_TCK_M0 (CPU_SWCLK) |
-| 6 | CPU SWDIO | U1 pin 13, JTAG_CPU_TMS_M0 (CPU_SWDIO) |
+| 5 | CPU SWCLK | U1 pin 14, JTAG_CPU_TCK_M0 (CPU_SWCLK), through R60 (100 Ω) |
+| 6 | CPU SWDIO | U1 pin 13, JTAG_CPU_TMS_M0 (CPU_SWDIO), through R61 (100 Ω) |
 
-Use a 3.3 V logic-level USB-to-UART adapter at **115200 baud, 8N1, no flow control** for boot logs and the Linux console. Power through J1 and leave the adapter supply disconnected. For CPU halt and single-step, Rockchip documents an Arm DSTREAM probe in two-wire SWD mode. U1 pin 8 (SDMMC_DET/GPIO3_A1_u) uses its internal pull-up to select debug at startup. J2 pins 5 and 6 connect directly to the CPU debug pins. Verify serial output and probe attachment on first hardware. [Rockchip hardware guide, §§2.1.4–2.1.5 and 2.3.9](Hardware/Rockchip-RV1103G-RV1106G-hardware-design-guide-CN.pdf) · [RV1103G1 pin table](RV1103G1-pins.csv) · [Console configuration](SDK/rv1106.dtsi)
+Use a 3.3 V logic-level USB-to-UART adapter at **115200 baud, 8N1, no flow control** for boot logs and the Linux console. Power through J1 and leave the adapter supply disconnected. Reference the probe I/O to J2-4 (3.15 V nominal) and disable its drivers when VTREF is absent. For CPU halt and single-step, Rockchip documents an Arm DSTREAM probe in two-wire SWD mode. U1 pin 8 (SDMMC_DET/GPIO3_A1_u) uses its internal pull-up to select debug at startup. Verify serial output and probe attachment on first hardware. [Rockchip hardware guide, §§2.1.4–2.1.5 and 2.3.9](Hardware/Rockchip-RV1103G-RV1106G-hardware-design-guide-CN.pdf) · [RV1103G1 pin table](RV1103G1-pins.csv) · [Console configuration](SDK/rv1106.dtsi)
 
 LED2 is the status indicator. U1 pin 48 (GPIO1_A2) drives it active high through R15 (1 kΩ). When adapting the Mini device tree, assign `work_led` to `<&gpio1 RK_PA2 GPIO_ACTIVE_HIGH>` and keep the optional SPI LCD disabled because its D/C signal uses the same pin. [Status LED circuit](../../schematics/expansion.kicad_sch) · [Mini reference device tree](SDK/rv1103-luckfox-pico-ipc.dtsi)
 
@@ -98,21 +100,21 @@ Rail limits and timing come from the processor and sensor specifications. The ca
 
 Rev A supports USB programming with the PC awake. PC suspend is outside the Rev A requirements.
 
-J1 VBUS feeds U5, the TPS259470ARPWR eFuse, through pin 5. C66 provides 4.7 µF at the input. U5 pin 6 supplies U4 and U8 on VSYS_5V. R42 (10 kΩ), R50 (5.1 kΩ) and C68 (100 nF) delay enable. R49 (5.1 kΩ) sets a nominal 0.654 A fault limit. Host current allocation must still be respected during normal operation. [TI datasheet](https://www.ti.com/lit/ds/symlink/tps25947.pdf) · [LCSC eFuse](https://www.lcsc.com/product-detail/C3662799.html)
+J1 VBUS feeds U5, the TPS259470ARPWR eFuse, through pin 5. C66 provides 4.7 µF at the input. U5 pin 6 supplies the four TPS62903RPJR inputs on VSYS_5V (U3, U4, U6 and U8). R42 (10 kΩ), R50 (5.1 kΩ) and C68 (100 nF) delay enable. R49 (5.1 kΩ) sets a nominal 0.654 A fault limit. Host current allocation must still be respected during normal operation. [TI datasheet](https://www.ti.com/lit/ds/symlink/tps25947.pdf) · [LCSC eFuse](https://www.lcsc.com/product-detail/C3662799.html)
 
 With R59 (47 kΩ) DNP, R47 (3.74 kΩ) and R48 (1 kΩ) set U5’s nominal trip at 5.688 V rising and reconnect at 5.167 V falling. The calculated static ranges at J1 are approximately 5.584–5.821 V rising and 5.079–5.312 V falling. These include TI’s comparator limits, ±0.1 µA pin leakage, ±0.1% resistor tolerances and worst-direction 25 ppm/°C drift from 25 °C over −40 to +85 °C. After a trip, returning VBUS to 5.00 V brings it below the entire reconnect range. [TI electrical characteristics](https://www.ti.com/lit/ds/symlink/tps25947.pdf#page=9)
 
-The higher cutoff admits a rising USB-A source up to 5.50 V. The prototype accepts that a faulty source holding VBUS above U4’s 5.5 V operating limit and below U5’s actual trip point can keep U4 outside its operating range indefinitely. A fast spike can also overshoot the trip point during U5’s typical 1.2 µs cutoff delay. [USB-IF VBUS limits, Table 1](https://www.usb.org/sites/default/files/USB20_32_BC12_Drop_Droop_1_4_1.pdf#page=6) · [EA3036C operating limits](https://storage.googleapis.com/graviton-electric-symbols/document_assets/lcsc/2005300208_Everanalog-IC-design-EA3036CQBR_C570857.pdf#page=4) · [TI overvoltage lockout](https://www.ti.com/lit/ds/symlink/tps25947.pdf#page=26)
+The 5.69 V nominal cutoff admits a rising USB-A source up to 5.50 V. The 5.82 V maximum static trip is within the downstream bucks’ 3–17 V operating range. Fast spikes can overshoot the threshold during U5’s typical 1.2 µs response. D2 (SMF6.5A) clamps VBUS upstream of U5 and its EN divider. [USB-IF VBUS limits, Table 1](https://www.usb.org/sites/default/files/USB20_32_BC12_Drop_Droop_1_4_1.pdf#page=6) · [TPS62903 operating range](https://www.ti.com/lit/ds/symlink/tps62903.pdf#page=4) · [Input protection](../esd/README.md)
 
-C67 (4.7 nF from DVDT to GND) sets a typical cold-start slope of 0.426 V/ms. With C39 unpopulated, the downstream bank is 106.9 µF nominal and 51.35 µF typical at 5 V. Charging the nominal bank at that slope draws about 46 mA near the start of the ramp. Measure J1 current and VSYS_5V during cold plug, rapid reconnect and recovery from overvoltage with the camera attached. Check USB high-speed enumeration and sustained camera streaming with the intended harness. The 470 variant recovers from OVLO in current limit and bypasses the DVDT ramp. [TI datasheet, §§7.3.3 and 7.3.5](https://www.ti.com/lit/ds/symlink/tps25947.pdf) · [Capacitor audit](../../bom/capacitor-audit.md)
+C67 (4.7 nF from DVDT to GND) sets a typical cold-start slope of 0.426 V/ms. With C39 unpopulated, the downstream bank is 97.5 µF nominal and 46.09 µF typical at 5 V. Charging the nominal bank at that slope draws about 42 mA near the start of the ramp. Measure J1 current and VSYS_5V during cold plug, rapid reconnect and recovery from overvoltage with the camera attached. Check USB high-speed enumeration and sustained camera streaming with the intended harness. The 470 variant recovers from OVLO in current limit and bypasses the DVDT ramp. [TI datasheet, §§7.3.3 and 7.3.5](https://www.ti.com/lit/ds/symlink/tps25947.pdf) · [Capacitor audit](../../bom/capacitor-audit.md)
 
 ### One-camera USB power budget
 
-ST Table 25 gives 39.5 mA analog, 176 mA core and 0.52 mA I/O for full-frame global shutter at 60 fps, four lanes and 25 MHz. At 5 V input, the LDOs draw about 0.203 W including their feedback dividers. At an assumed 85–90% buck efficiency, VCORE adds 0.224–0.237 W. The resulting camera estimate is **0.43–0.44 W at USB**. Measure the two-lane, 24 MHz subsampled mode. [ST Tables 23 and 25](../cam-5943-081clr/VD5943-datasheet.pdf)
+ST Table 25 gives 39.5 mA analog, 176 mA core and 0.52 mA I/O for full-frame global shutter at 60 fps, four lanes and 25 MHz. At those currents, VANA draws about 124 mW from U6’s 3.15 V rail through U7, VCORE uses 202 mW from U8, and I/O uses about 0.9 mW through U9. Assuming 85–90% efficiency for the feeding bucks gives **0.36–0.38 W at USB** for the sensor loads. Measure the actual two-lane, 24 MHz subsampled mode and board quiescent power. [ST Tables 23 and 25](../cam-5943-081clr/VD5943-datasheet.pdf) · [Camera power](../../schematics/core-camera-power.kicad_sch)
 
-A Pico Mini B measured 0.320 W running a CPU/USB RNDIS workload. Using it as a baseline gives **about 0.76 W plus the change in processor, DDR, ISP, encoder, USB and board losses under the intended stream**. The 2 W target allows roughly 1.56 W total for those non-camera loads. Record J1 voltage × current during sustained capture with the intended firmware and ambient temperature. Capture boot and camera-enable peaks separately. [Mini B workload and meter reading](https://github.com/themrleon/luckfox-pico-mini-b#but-can-it-run-doom-)
+A Pico Mini B measured 0.320 W running a CPU/USB RNDIS workload. Using it as a baseline gives **about 0.68–0.70 W plus the change in processor, DDR, ISP, encoder, USB and board losses under the intended stream**. The 2 W target allows roughly 1.62–1.64 W total for those non-camera loads. Record J1 voltage × current during sustained capture with the intended firmware and ambient temperature. Capture boot and camera-enable peaks separately. [Mini B workload and meter reading](https://github.com/themrleon/luckfox-pico-mini-b#but-can-it-run-doom-)
 
-U8 enables are ganged on default-low GPIO1_D3. VANA has about 47.7 µF nominal including C69, C77 and the module. Charging 80% of 2.8 V in TI’s typical 200 µs ramp would demand about 0.53 A on that LDO alone. Its rated output is 0.30 A. Bias, current limiting and load will change the ramp. Enable after boot and adequate USB allocation. Scope rail settling at H1 before releasing reset. Check VANA across temperature and load. ST allows only ±100 mV, while 3.5% of nominal consumes 98 mV before divider error. TI characterizes LDO accuracy at 1.2 V. Confirm the 2.8 V setting with TI for production limits. [TI §§8.5–8.6](https://www.ti.com/lit/ds/symlink/tps65000.pdf) · [ST §§4.2 and 7.2](../cam-5943-081clr/VD5943-datasheet.pdf)
+GPIO1_D3 enables U7, U8 and U9 together after boot and USB allocation. C69, C77 and the module give about 47.7 µF nominal on VANA. Check U7 headroom at the lowest loaded input, camera-enable inrush at J1, and the three rail ramps at H1. Hold RESETN low until the 2.70–2.90 V analog rail, core, I/O and 24 MHz clock have settled. [TI TPS7A20](https://www.ti.com/lit/ds/symlink/tps7a20.pdf) · [ST §§4.2 and 7.2](../cam-5943-081clr/VD5943-datasheet.pdf)
 
 ### USB cable presence
 

@@ -220,7 +220,7 @@
     (condition "A.hasNetclass('CSI_100ohm')")
     (constraint skew (max 24mil) (within_diff_pairs)))
 
-# J1 pins 2 and 3 carry the single USB data pair through D1 to U1.
+# R62/R63 split the J1-to-U1 pair. Check total P/N skew across both sections after routing.
 (rule "USB pair skew"
     (condition "A.hasNetclass('USB_90ohm')")
     (constraint skew (max 30mil) (within_diff_pairs)))
