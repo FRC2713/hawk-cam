@@ -87,7 +87,7 @@ Run the first command from the project directory to fail on DRC errors, includin
 
 ## Footprint review
 
-The original footprint review used a 144-footprint test board that included TF1 and its protection arrays. The current carrier has 144 electrical positions, 141 fitted. R21, R59 and C39 are DNP. The board also carries three mechanical mounting holes.
+The original footprint review used a 144-footprint test board that included TF1 and its protection arrays. The current schematic has 146 electrical positions, 141 fitted. R21, R59, C39, C82 and U10 are DNP. U10 uses the same KiCad SOT-23-5 footprint as U7 for the TI DBV package. The board also carries three mechanical mounting holes.
 
 - **U1 RV1103G1.** Use the schematic’s ordering code C5307358. Ground pad 89 has 6.50 × 6.50 mm copper and sixteen 1.30 mm square paste windows on a 1.60 mm pitch. The 0.30 mm webs give 64% nominal paste coverage. Check the stencil proof and thermal via locations together for solder wicking. [U1 footprint](../../lib/rvlib.pretty/QFN-88_L9.0-W9.0-P0.35-TL-EP6.5.kicad_mod) · [QFN stencil design, §4.4](https://www.ti.com/lit/an/slua271c/slua271c.pdf#page=11)
 - **U3/U4/U6/U8 TPS62903RPJR.** The four bucks share TI’s nine-pin RPJ package. Inspect the narrow signal lands, the wider GND-4 and VIN-6 connections, and stencil alignment on 0.50 mm pitch. [Carrier RPJ footprint](../../lib/rvlib.pretty/VQFN-HR-9_L2.0-W1.5-P0.50-TL.kicad_mod) · [TI package drawing](https://www.ti.com/lit/ds/symlink/tps62903.pdf)

@@ -1688,6 +1688,19 @@
 		(uuid "20b90664-dcfe-527e-9c4e-dcc2110772a7")
 	)
 	(rectangle
+		(start 15.24 86.36)
+		(end 264.16 170.18)
+		(stroke
+			(width 0.25)
+			(type dot)
+			(color 100 120 140 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "e87b4639-a979-44d3-bee5-1b76faa4ed75")
+	)
+	(rectangle
 		(start 176.53 19.05)
 		(end 264.16 82.55)
 		(stroke
@@ -1898,31 +1911,31 @@
 		(uuid "275249e0-6052-5f3e-bf2b-92e38283f0bf")
 	)
 	(junction
-		(at 64.77 118.11)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "35b3d46b-3376-5a04-a9aa-ce2130d2b484")
-	)
-	(junction
 		(at 36.83 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3e026cd0-4eac-4f5e-b292-c5d9a0e477fa")
 	)
 	(junction
-		(at 83.82 135.89)
+		(at 83.82 132.08)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4a5c0bf9-bf61-5368-a976-fa90ae3f062e")
 	)
 	(junction
-		(at 83.82 152.4)
+		(at 49.53 118.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "508d3c7e-90e8-4902-8650-ab18b9023679")
+	)
+	(junction
+		(at 83.82 148.59)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5c988fdd-2fb0-429d-a6f8-8ebd0d835c8b")
 	)
 	(junction
-		(at 100.33 152.4)
+		(at 100.33 148.59)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9093d2b2-527f-5d6f-9b3f-845a1e05213d")
@@ -1940,10 +1953,10 @@
 		(uuid "c2e9a360-0152-5b5e-b9ca-18bd45e376e4")
 	)
 	(junction
-		(at 49.53 118.11)
+		(at 64.77 118.11)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "c674bc53-1a97-4ec0-b7d8-f7fb12afbc4b")
+		(uuid "c8291c13-3777-492a-a260-674af790dba7")
 	)
 	(no_connect
 		(at 148.59 133.35)
@@ -2031,16 +2044,6 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 130.81) (xy 64.77 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "260fd288-9ce0-5fa0-b274-6a45f86d7ad4")
-	)
-	(wire
-		(pts
 			(xy 185.42 113.03) (xy 204.47 113.03)
 		)
 		(stroke
@@ -2091,7 +2094,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 165.1) (xy 83.82 167.64)
+			(xy 83.82 161.29) (xy 83.82 163.83)
 		)
 		(stroke
 			(width 0)
@@ -2171,7 +2174,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 152.4) (xy 115.57 123.19)
+			(xy 115.57 148.59) (xy 115.57 123.19)
 		)
 		(stroke
 			(width 0)
@@ -2181,7 +2184,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 152.4) (xy 83.82 157.48)
+			(xy 83.82 148.59) (xy 83.82 153.67)
 		)
 		(stroke
 			(width 0)
@@ -2238,16 +2241,6 @@
 			(type default)
 		)
 		(uuid "68d27032-8216-511c-9a82-a0a0cdfc3d72")
-	)
-	(wire
-		(pts
-			(xy 49.53 130.81) (xy 49.53 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "69e27f9e-f1a0-5c75-a322-babbb3050be7")
 	)
 	(wire
 		(pts
@@ -2311,16 +2304,6 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 118.11) (xy 64.77 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7f36a603-0b50-5cd4-a7c0-95581080a2ac")
-	)
-	(wire
-		(pts
 			(xy 49.53 114.3) (xy 49.53 118.11)
 		)
 		(stroke
@@ -2338,6 +2321,16 @@
 			(type default)
 		)
 		(uuid "8ce50f9c-c878-5dad-b5b9-564ae0bfff7f")
+	)
+	(wire
+		(pts
+			(xy 49.53 130.81) (xy 49.53 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ebf5a24-d922-4771-a07b-3a6bec97e9a7")
 	)
 	(wire
 		(pts
@@ -2391,7 +2384,17 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 152.4) (xy 115.57 152.4)
+			(xy 64.77 118.11) (xy 123.19 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2c04eda-09a8-41d2-9fe6-6aaa829c7f67")
+	)
+	(wire
+		(pts
+			(xy 100.33 148.59) (xy 115.57 148.59)
 		)
 		(stroke
 			(width 0)
@@ -2411,7 +2414,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 152.4) (xy 100.33 152.4)
+			(xy 83.82 148.59) (xy 100.33 148.59)
 		)
 		(stroke
 			(width 0)
@@ -2421,7 +2424,17 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 147.32) (xy 83.82 152.4)
+			(xy 64.77 130.81) (xy 64.77 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a575f4d3-2b5e-412c-bb8c-d3d01c209723")
+	)
+	(wire
+		(pts
+			(xy 83.82 143.51) (xy 83.82 148.59)
 		)
 		(stroke
 			(width 0)
@@ -2481,17 +2494,7 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 118.11) (xy 123.19 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bd6bc575-5944-5152-858d-0e23ed0a4dc3")
-	)
-	(wire
-		(pts
-			(xy 100.33 135.89) (xy 100.33 139.7)
+			(xy 100.33 132.08) (xy 100.33 135.89)
 		)
 		(stroke
 			(width 0)
@@ -2531,7 +2534,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 135.89) (xy 100.33 135.89)
+			(xy 83.82 132.08) (xy 100.33 132.08)
 		)
 		(stroke
 			(width 0)
@@ -2551,23 +2554,13 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 135.89) (xy 83.82 139.7)
+			(xy 83.82 132.08) (xy 83.82 135.89)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "d58d4657-b9a0-59f3-a967-823774c12f88")
-	)
-	(wire
-		(pts
-			(xy 49.53 118.11) (xy 49.53 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d8233d18-f699-54d2-ae47-36279c2a2989")
 	)
 	(wire
 		(pts
@@ -2581,6 +2574,16 @@
 	)
 	(wire
 		(pts
+			(xy 49.53 118.11) (xy 49.53 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de2fb537-2b74-4503-82c7-402aad649a93")
+	)
+	(wire
+		(pts
 			(xy 195.58 41.91) (xy 195.58 45.72)
 		)
 		(stroke
@@ -2591,7 +2594,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 133.35) (xy 83.82 135.89)
+			(xy 83.82 129.54) (xy 83.82 132.08)
 		)
 		(stroke
 			(width 0)
@@ -2621,7 +2624,17 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 147.32) (xy 100.33 152.4)
+			(xy 64.77 118.11) (xy 64.77 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0fe43b7-514a-4fc4-8f3f-5cfe09cd42f3")
+	)
+	(wire
+		(pts
+			(xy 100.33 143.51) (xy 100.33 148.59)
 		)
 		(stroke
 			(width 0)
@@ -2670,7 +2683,7 @@
 		(uuid "282ffbcc-b952-5186-bdd1-eaeaf05405e4")
 	)
 	(label "EFUSE_OV"
-		(at 102.87 152.4 0)
+		(at 102.87 148.59 0)
 		(effects
 			(font
 				(size 1.02 1.02)
@@ -3325,7 +3338,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 64.77 127 0)
+		(at 49.53 127 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3335,7 +3348,7 @@
 		(dnp no)
 		(uuid "36791b95-189b-4e05-85f6-a6b77ba7fdef")
 		(property "Reference" "R50"
-			(at 68.58 125.73 0)
+			(at 53.34 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3346,7 +3359,7 @@
 			)
 		)
 		(property "Value" "5.1K"
-			(at 68.58 128.27 0)
+			(at 53.34 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3357,7 +3370,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
-			(at 64.77 127 0)
+			(at 49.53 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3368,7 +3381,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C270344"
-			(at 64.77 127 0)
+			(at 49.53 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3379,7 +3392,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 64.77 127 0)
+			(at 49.53 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3390,7 +3403,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at 64.77 127 0)
+			(at 49.53 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3401,7 +3414,7 @@
 			)
 		)
 		(property "MPN" "0201WMF5101TEE"
-			(at 64.77 127 0)
+			(at 49.53 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3412,7 +3425,7 @@
 			)
 		)
 		(property "LCSC Part" "C270344"
-			(at 64.77 127 0)
+			(at 49.53 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3423,7 +3436,7 @@
 			)
 		)
 		(property "LCSC URL" "https://www.lcsc.com/product-detail/C270344.html"
-			(at 64.77 127 0)
+			(at 49.53 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3434,7 +3447,7 @@
 			)
 		)
 		(property "Power" "50mW"
-			(at 64.77 127 0)
+			(at 49.53 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3445,7 +3458,7 @@
 			)
 		)
 		(property "Voltage" "25V"
-			(at 64.77 127 0)
+			(at 49.53 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3456,7 +3469,7 @@
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 64.77 127 0)
+			(at 49.53 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3954,7 +3967,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 83.82 167.64 0)
+		(at 83.82 163.83 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3964,7 +3977,7 @@
 		(dnp no)
 		(uuid "5905298f-00b8-5c42-b6de-b59752a57efd")
 		(property "Reference" "#PWR0708"
-			(at 83.82 167.64 0)
+			(at 83.82 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3975,7 +3988,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 83.82 171.958 0)
+			(at 83.82 168.148 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3986,7 +3999,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 83.82 167.64 0)
+			(at 83.82 163.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3996,7 +4009,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 83.82 167.64 0)
+			(at 83.82 163.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4006,7 +4019,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 83.82 167.64 0)
+			(at 83.82 163.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4509,7 +4522,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 83.82 143.51 0)
+		(at 83.82 139.7 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4519,7 +4532,7 @@
 		(dnp no)
 		(uuid "74da07dc-8131-4499-9844-08a273d5dc1d")
 		(property "Reference" "R47"
-			(at 87.63 142.24 0)
+			(at 87.63 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4530,7 +4543,7 @@
 			)
 		)
 		(property "Value" "4.42k"
-			(at 87.63 144.78 0)
+			(at 87.63 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4541,7 +4554,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 83.82 143.51 0)
+			(at 83.82 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4552,7 +4565,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/46d7760c582640714d605308a25a220a.pdf?productCode=C513571"
-			(at 83.82 143.51 0)
+			(at 83.82 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4563,7 +4576,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 83.82 143.51 0)
+			(at 83.82 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4574,7 +4587,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 83.82 143.51 0)
+			(at 83.82 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4585,7 +4598,7 @@
 			)
 		)
 		(property "MPN" "RT0402BRD074K42L"
-			(at 83.82 143.51 0)
+			(at 83.82 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4596,7 +4609,7 @@
 			)
 		)
 		(property "LCSC Part" "C513571"
-			(at 83.82 143.51 0)
+			(at 83.82 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4607,7 +4620,7 @@
 			)
 		)
 		(property "LCSC URL" "https://www.lcsc.com/product-detail/C513571.html"
-			(at 83.82 143.51 0)
+			(at 83.82 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4618,7 +4631,7 @@
 			)
 		)
 		(property "Power" "62.5mW"
-			(at 83.82 143.51 0)
+			(at 83.82 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4629,7 +4642,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 83.82 143.51 0)
+			(at 83.82 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4640,7 +4653,7 @@
 			)
 		)
 		(property "Tolerance" "0.1%"
-			(at 83.82 143.51 0)
+			(at 83.82 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4667,7 +4680,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 83.82 161.29 0)
+		(at 83.82 157.48 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4677,7 +4690,7 @@
 		(dnp no)
 		(uuid "7cd7ed7a-1560-4a04-8841-014e92ef9ee2")
 		(property "Reference" "R48"
-			(at 87.63 160.02 0)
+			(at 87.63 156.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4688,7 +4701,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 87.63 162.56 0)
+			(at 87.63 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4699,7 +4712,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 83.82 161.29 0)
+			(at 83.82 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4710,7 +4723,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/46d7760c582640714d605308a25a220a.pdf?productCode=C852624"
-			(at 83.82 161.29 0)
+			(at 83.82 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4721,7 +4734,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 83.82 161.29 0)
+			(at 83.82 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4732,7 +4745,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 83.82 161.29 0)
+			(at 83.82 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4743,7 +4756,7 @@
 			)
 		)
 		(property "MPN" "RT0402BRD071KL"
-			(at 83.82 161.29 0)
+			(at 83.82 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4754,7 +4767,7 @@
 			)
 		)
 		(property "LCSC Part" "C852624"
-			(at 83.82 161.29 0)
+			(at 83.82 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4765,7 +4778,7 @@
 			)
 		)
 		(property "LCSC URL" "https://www.lcsc.com/product-detail/C852624.html"
-			(at 83.82 161.29 0)
+			(at 83.82 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4776,7 +4789,7 @@
 			)
 		)
 		(property "Power" "62.5mW"
-			(at 83.82 161.29 0)
+			(at 83.82 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4787,7 +4800,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 83.82 161.29 0)
+			(at 83.82 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4798,7 +4811,7 @@
 			)
 		)
 		(property "Tolerance" "0.1%"
-			(at 83.82 161.29 0)
+			(at 83.82 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5904,7 +5917,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 83.82 133.35 0)
+		(at 83.82 129.54 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5914,7 +5927,7 @@
 		(dnp no)
 		(uuid "b84ff7a2-e62e-596d-aa71-a43e0f22e339")
 		(property "Reference" "#PWR0707"
-			(at 83.82 133.35 0)
+			(at 83.82 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5925,7 +5938,7 @@
 			)
 		)
 		(property "Value" "VBUS"
-			(at 83.82 128.397 0)
+			(at 83.82 124.587 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5935,7 +5948,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 83.82 133.35 0)
+			(at 83.82 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5945,7 +5958,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 83.82 133.35 0)
+			(at 83.82 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5955,7 +5968,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 83.82 133.35 0)
+			(at 83.82 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7058,7 +7071,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 100.33 143.51 0)
+		(at 100.33 139.7 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7068,7 +7081,7 @@
 		(dnp yes)
 		(uuid "fb95c9e2-9f3d-4923-bb06-2080da6584c8")
 		(property "Reference" "R59"
-			(at 104.14 142.24 0)
+			(at 104.14 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7079,7 +7092,7 @@
 			)
 		)
 		(property "Value" "47K-1%"
-			(at 104.14 144.78 0)
+			(at 104.14 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7090,7 +7103,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
-			(at 100.33 143.51 0)
+			(at 100.33 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7101,7 +7114,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C270345.pdf"
-			(at 100.33 143.51 0)
+			(at 100.33 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7112,7 +7125,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 100.33 143.51 0)
+			(at 100.33 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7123,7 +7136,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at 100.33 143.51 0)
+			(at 100.33 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7134,7 +7147,7 @@
 			)
 		)
 		(property "MPN" "0201WMF4702TEE"
-			(at 100.33 143.51 0)
+			(at 100.33 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7145,7 +7158,7 @@
 			)
 		)
 		(property "LCSC Part" "C270345"
-			(at 100.33 143.51 0)
+			(at 100.33 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7156,7 +7169,7 @@
 			)
 		)
 		(property "LCSC URL" "https://www.lcsc.com/product-detail/C270345.html"
-			(at 100.33 143.51 0)
+			(at 100.33 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7167,7 +7180,7 @@
 			)
 		)
 		(property "Power" "50mW"
-			(at 100.33 143.51 0)
+			(at 100.33 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7178,7 +7191,7 @@
 			)
 		)
 		(property "Voltage" "25V"
-			(at 100.33 143.51 0)
+			(at 100.33 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7189,7 +7202,7 @@
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 100.33 143.51 0)
+			(at 100.33 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7290,7 +7303,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 49.53 127 0)
+		(at 64.77 127 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7300,7 +7313,7 @@
 		(dnp no)
 		(uuid "fe7cfb27-0c71-49d4-b0e3-4ed053d07fd5")
 		(property "Reference" "C68"
-			(at 53.34 125.73 0)
+			(at 68.58 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7311,7 +7324,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 53.34 128.27 0)
+			(at 68.58 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7322,7 +7335,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 49.53 127 0)
+			(at 64.77 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7333,7 +7346,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307380"
-			(at 49.53 127 0)
+			(at 64.77 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7344,7 +7357,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 49.53 127 0)
+			(at 64.77 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7355,7 +7368,7 @@
 			)
 		)
 		(property "Voltage" "16V"
-			(at 49.53 127 0)
+			(at 64.77 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7366,7 +7379,7 @@
 			)
 		)
 		(property "Tolerance" "10%"
-			(at 49.53 127 0)
+			(at 64.77 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7377,7 +7390,7 @@
 			)
 		)
 		(property "Dielectric" "X5R"
-			(at 49.53 127 0)
+			(at 64.77 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7388,7 +7401,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 49.53 127 0)
+			(at 64.77 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7399,7 +7412,7 @@
 			)
 		)
 		(property "MPN" "CL03A104KO3NNNC"
-			(at 49.53 127 0)
+			(at 64.77 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7410,7 +7423,7 @@
 			)
 		)
 		(property "LCSC Part" "C307380"
-			(at 49.53 127 0)
+			(at 64.77 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7421,7 +7434,7 @@
 			)
 		)
 		(property "LCSC URL" "https://www.lcsc.com/product-detail/C307380.html"
-			(at 49.53 127 0)
+			(at 64.77 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

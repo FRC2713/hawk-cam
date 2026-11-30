@@ -34,7 +34,7 @@ U1 pins 67–70 are open. Keep the GMAC disabled in the rvcam device tree. FB2 (
 
 ### Captured prototype
 
-rvcam boots from the W25N01KV SPI NAND at U2, as on the Mini B. R21, R59 and C39 are DNP. R20 selects the nominal 3.15 V rail for VCCIO6. FB3 is fitted at 0 Ω on rvcam. The Mini drawing's net index shows no alternate onboard feed to VCC_1V8.
+rvcam boots from the W25N01KV SPI NAND at U2, as on the Mini B. R21, R59, C39 and the optional U10/C82 supervisor circuit are DNP. R20 selects the nominal 3.15 V rail for VCCIO6. FB3 is fitted at 0 Ω on rvcam. The Mini drawing's net index shows no alternate onboard feed to VCC_1V8.
 
 | Fitted processor supply path | U1 pins |
 |---|---|
@@ -48,7 +48,7 @@ rvcam boots from the W25N01KV SPI NAND at U2, as on the Mini B. R21, R59 and C39
 | U4 → L3 → FB3 → FB2 | 66 |
 | U4 → L3 → FB3 → R25 | 88 |
 
-R32/R39 start U3. Its PG output drives U4 EN through R64, and U4 PG drives U6 EN through R65. The 220 kΩ pull-ups and 10 kΩ series resistors charge C55/C60 at EN. At 5 V, each modeled delay is 5.44 ms to enable and 1.72 ms to disable after PG goes low from steady state. Measure all three processor rails on cold plug and rapid restart. U4’s 2.5 MHz local output bank C61/C65/C44 supplies about 20.1 µF typical at 1.776 V. [PMIC sheet](../../schematics/pmic.kicad_sch) · [Capacitor audit](../../bom/capacitor-audit.md)
+R32/R39 start U3. Its PG output drives U4 EN through R64, and U4 PG drives U6 EN through R65. The 330 kΩ pull-ups and 10 kΩ series resistors charge C55/C60 (33 nF) at EN. At 5 V, each modeled delay is 2.73 ms to enable from zero and 0.57 ms to disable after PG goes low from steady state. If fitted, U10 pulls `EN_CORE` low at 3.5 V nominal on `VSYS_5V`. C82 (22 nF) sets a 13.7 ms nominal release delay after a full CT discharge. Measure all three processor rails on cold plug and rapid restart. U4’s 2.5 MHz local output bank C61/C65/C44 supplies about 20.1 µF typical at 1.776 V. [PMIC sheet](../../schematics/pmic.kicad_sch) · [Capacitor audit](../../bom/capacitor-audit.md)
 
 R40 (13.7 kΩ) selects 1 MHz forced PWM with output discharge enabled on U3. R34/R35 (49.9 kΩ / 100 kΩ, both ±0.1%) set 0.8994 V nominal. TI’s ±0.9% external-feedback regulation range and the initial divider tolerances alone give 0.8907–0.9081 V. Allow for feedback leakage, resistor drift, ripple, load steps and distribution drop when assessing the 0.850–0.950 V window at U1. [TI electrical characteristics and SmartConfig table](https://www.ti.com/lit/ds/symlink/tps62903.pdf#page=6) · [Rockchip Table 3-2](Docs/datasheets/Rockchip_RV1103_Datasheet_V1.5-20251212.pdf)
 
