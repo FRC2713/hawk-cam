@@ -1007,19 +1007,19 @@
 		(uuid "e76b6cd0-3125-43b5-b12c-7dbb38f8160a")
 	)
 	(junction
-		(at 128.27 46.99)
+		(at 111.76 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "01c4baad-4ca7-4826-b502-df4056615202")
 	)
 	(junction
-		(at 128.27 31.75)
+		(at 111.76 31.75)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "02215bd9-8a57-4e91-bffe-6700a15f496b")
 	)
 	(junction
-		(at 77.47 31.75)
+		(at 74.93 31.75)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "05146520-5e51-495b-aa39-f0c511eadcfe")
@@ -1031,7 +1031,7 @@
 		(uuid "0f29fab7-479f-4121-af24-bba8a68df681")
 	)
 	(junction
-		(at 102.87 31.75)
+		(at 92.71 31.75)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1536c157-aff6-410d-8e43-e2a130558261")
@@ -1079,7 +1079,7 @@
 		(uuid "314a9c8c-2d55-43ce-b302-4d7b881b98da")
 	)
 	(junction
-		(at 90.17 46.99)
+		(at 83.82 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "32aeecb4-6f33-421c-8b99-b7fffbb49687")
@@ -1139,19 +1139,19 @@
 		(uuid "55994bcc-10b6-47ec-8624-3318ac10baaa")
 	)
 	(junction
-		(at 90.17 31.75)
+		(at 83.82 31.75)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5e2c0c0f-98b7-42bb-bfc1-e6f80c7493ec")
 	)
 	(junction
-		(at 140.97 46.99)
+		(at 123.19 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5e73b628-604d-4433-bfb8-acce901fa266")
 	)
 	(junction
-		(at 153.67 31.75)
+		(at 134.62 31.75)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "60c68794-1add-437e-9d40-0539242d31af")
@@ -1163,7 +1163,7 @@
 		(uuid "69ffcebc-0a3f-4cd3-a72d-ea66ff2ed477")
 	)
 	(junction
-		(at 115.57 31.75)
+		(at 101.6 31.75)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6a272009-3c34-414b-883f-00a00ba1351d")
@@ -1193,13 +1193,13 @@
 		(uuid "80506779-1538-4a1b-b853-9eaaa97aceab")
 	)
 	(junction
-		(at 115.57 46.99)
+		(at 101.6 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "84db38bc-f8b8-42ef-a880-7464499a7849")
 	)
 	(junction
-		(at 153.67 46.99)
+		(at 134.62 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "87a1cbb8-db40-4c63-a9ac-8f24d705a1b1")
@@ -1211,7 +1211,7 @@
 		(uuid "897c0b7c-115a-4798-840e-cc5da3901516")
 	)
 	(junction
-		(at 102.87 46.99)
+		(at 92.71 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "89b08818-93be-43d9-9918-b98e27030137")
@@ -1253,7 +1253,7 @@
 		(uuid "a437b0ae-ddd5-4cb0-84fc-a642d3773c80")
 	)
 	(junction
-		(at 140.97 31.75)
+		(at 123.19 31.75)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "aa7891dc-3c16-4902-967d-b158b8c94dda")
@@ -1277,7 +1277,7 @@
 		(uuid "c08277cc-1372-4bb0-8339-168a392df290")
 	)
 	(junction
-		(at 77.47 46.99)
+		(at 74.93 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c092bf34-345b-4cad-bb22-d85835c7fbba")
@@ -1354,6 +1354,30 @@
 		(color 0 0 0 0)
 		(uuid "ff56d04d-3a50-42be-864d-c3e401574e33")
 	)
+	(junction
+		(at 146.05 31.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c026f003-d66a-489f-aa75-34fa5a71fbc1")
+	)
+	(junction
+		(at 146.05 46.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "25050fce-e581-46e9-83f5-d6550ba0b8cc")
+	)
+	(junction
+		(at 157.48 31.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "63682735-f9e3-4f93-8dd4-65546d43b239")
+	)
+	(junction
+		(at 157.48 46.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c6ab6405-8484-42a1-b7bd-358b3ee9ffa8")
+	)
 	(wire
 		(pts
 			(xy 91.44 82.55) (xy 91.44 86.36)
@@ -1386,7 +1410,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 35.56) (xy 140.97 31.75)
+			(xy 123.19 35.56) (xy 123.19 31.75)
 		)
 		(stroke
 			(width 0)
@@ -1456,7 +1480,7 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 35.56) (xy 166.37 31.75)
+			(xy 146.05 35.56) (xy 146.05 31.75)
 		)
 		(stroke
 			(width 0)
@@ -1466,7 +1490,7 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 31.75) (xy 77.47 31.75)
+			(xy 64.77 31.75) (xy 74.93 31.75)
 		)
 		(stroke
 			(width 0)
@@ -1496,7 +1520,7 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 35.56) (xy 102.87 31.75)
+			(xy 92.71 35.56) (xy 92.71 31.75)
 		)
 		(stroke
 			(width 0)
@@ -1516,7 +1540,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 31.75) (xy 166.37 31.75)
+			(xy 134.62 31.75) (xy 146.05 31.75)
 		)
 		(stroke
 			(width 0)
@@ -1526,7 +1550,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 31.75) (xy 140.97 31.75)
+			(xy 111.76 31.75) (xy 123.19 31.75)
 		)
 		(stroke
 			(width 0)
@@ -1606,7 +1630,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 46.99) (xy 140.97 46.99)
+			(xy 111.76 46.99) (xy 123.19 46.99)
 		)
 		(stroke
 			(width 0)
@@ -1626,7 +1650,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 35.56) (xy 128.27 31.75)
+			(xy 111.76 35.56) (xy 111.76 31.75)
 		)
 		(stroke
 			(width 0)
@@ -1686,7 +1710,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 35.56) (xy 153.67 31.75)
+			(xy 134.62 35.56) (xy 134.62 31.75)
 		)
 		(stroke
 			(width 0)
@@ -1696,7 +1720,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 31.75) (xy 153.67 31.75)
+			(xy 123.19 31.75) (xy 134.62 31.75)
 		)
 		(stroke
 			(width 0)
@@ -1716,7 +1740,7 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 46.99) (xy 102.87 46.99)
+			(xy 83.82 46.99) (xy 92.71 46.99)
 		)
 		(stroke
 			(width 0)
@@ -1746,7 +1770,7 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 31.75) (xy 102.87 31.75)
+			(xy 83.82 31.75) (xy 92.71 31.75)
 		)
 		(stroke
 			(width 0)
@@ -1776,7 +1800,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 31.75) (xy 90.17 31.75)
+			(xy 74.93 31.75) (xy 83.82 31.75)
 		)
 		(stroke
 			(width 0)
@@ -1796,7 +1820,7 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 43.18) (xy 166.37 46.99)
+			(xy 146.05 43.18) (xy 146.05 46.99)
 		)
 		(stroke
 			(width 0)
@@ -1836,7 +1860,7 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 43.18) (xy 102.87 46.99)
+			(xy 92.71 43.18) (xy 92.71 46.99)
 		)
 		(stroke
 			(width 0)
@@ -1946,7 +1970,7 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 35.56) (xy 90.17 31.75)
+			(xy 83.82 35.56) (xy 83.82 31.75)
 		)
 		(stroke
 			(width 0)
@@ -2036,7 +2060,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 31.75) (xy 128.27 31.75)
+			(xy 101.6 31.75) (xy 111.76 31.75)
 		)
 		(stroke
 			(width 0)
@@ -2116,7 +2140,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 43.18) (xy 153.67 46.99)
+			(xy 134.62 43.18) (xy 134.62 46.99)
 		)
 		(stroke
 			(width 0)
@@ -2136,7 +2160,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 46.99) (xy 153.67 46.99)
+			(xy 123.19 46.99) (xy 134.62 46.99)
 		)
 		(stroke
 			(width 0)
@@ -2166,7 +2190,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 43.18) (xy 128.27 46.99)
+			(xy 111.76 43.18) (xy 111.76 46.99)
 		)
 		(stroke
 			(width 0)
@@ -2196,7 +2220,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 43.18) (xy 140.97 46.99)
+			(xy 123.19 43.18) (xy 123.19 46.99)
 		)
 		(stroke
 			(width 0)
@@ -2236,7 +2260,7 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 31.75) (xy 115.57 31.75)
+			(xy 92.71 31.75) (xy 101.6 31.75)
 		)
 		(stroke
 			(width 0)
@@ -2266,7 +2290,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 43.18) (xy 77.47 46.99)
+			(xy 74.93 43.18) (xy 74.93 46.99)
 		)
 		(stroke
 			(width 0)
@@ -2326,7 +2350,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 35.56) (xy 77.47 31.75)
+			(xy 74.93 35.56) (xy 74.93 31.75)
 		)
 		(stroke
 			(width 0)
@@ -2376,7 +2400,7 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 46.99) (xy 77.47 46.99)
+			(xy 64.77 46.99) (xy 74.93 46.99)
 		)
 		(stroke
 			(width 0)
@@ -2406,7 +2430,7 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 43.18) (xy 90.17 46.99)
+			(xy 83.82 43.18) (xy 83.82 46.99)
 		)
 		(stroke
 			(width 0)
@@ -2436,7 +2460,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 35.56) (xy 115.57 31.75)
+			(xy 101.6 35.56) (xy 101.6 31.75)
 		)
 		(stroke
 			(width 0)
@@ -2466,7 +2490,7 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 46.99) (xy 115.57 46.99)
+			(xy 92.71 46.99) (xy 101.6 46.99)
 		)
 		(stroke
 			(width 0)
@@ -2476,7 +2500,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 46.99) (xy 166.37 46.99)
+			(xy 134.62 46.99) (xy 146.05 46.99)
 		)
 		(stroke
 			(width 0)
@@ -2516,7 +2540,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 43.18) (xy 115.57 46.99)
+			(xy 101.6 43.18) (xy 101.6 46.99)
 		)
 		(stroke
 			(width 0)
@@ -2586,7 +2610,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 46.99) (xy 128.27 46.99)
+			(xy 101.6 46.99) (xy 111.76 46.99)
 		)
 		(stroke
 			(width 0)
@@ -2596,7 +2620,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 46.99) (xy 90.17 46.99)
+			(xy 74.93 46.99) (xy 83.82 46.99)
 		)
 		(stroke
 			(width 0)
@@ -2753,6 +2777,86 @@
 			(type default)
 		)
 		(uuid "fd990790-c94e-4e47-86e1-335fd92c403f")
+	)
+	(wire
+		(pts
+			(xy 146.05 31.75) (xy 157.48 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "221d522d-4dca-4c04-bf91-ba8cfe4b1ac3")
+	)
+	(wire
+		(pts
+			(xy 157.48 35.56) (xy 157.48 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96e0cd51-caa3-44c2-b582-0d87839e2d58")
+	)
+	(wire
+		(pts
+			(xy 146.05 46.99) (xy 157.48 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b5347b2-6a94-46bb-8b21-efefde5d0f49")
+	)
+	(wire
+		(pts
+			(xy 157.48 43.18) (xy 157.48 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df047b6b-d58e-4d16-bdfe-505536e6dfca")
+	)
+	(wire
+		(pts
+			(xy 157.48 31.75) (xy 168.91 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c00fedc8-9d8f-4c42-be99-6e97914fd8fd")
+	)
+	(wire
+		(pts
+			(xy 168.91 35.56) (xy 168.91 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76d9d2d7-bf14-4058-9827-877db9cb5040")
+	)
+	(wire
+		(pts
+			(xy 157.48 46.99) (xy 168.91 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3e88cae-cb26-47fb-882a-aa29e929d42c")
+	)
+	(wire
+		(pts
+			(xy 168.91 43.18) (xy 168.91 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4f8296f-ed32-4152-b0d2-9dfd57fa959b")
 	)
 	(global_label "FEPHY_REXT"
 		(shape passive)
@@ -3213,7 +3317,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 115.57 39.37 0)
+		(at 101.6 39.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3223,7 +3327,7 @@
 		(dnp no)
 		(uuid "15abff6e-2dfe-436c-b677-df3d27e95285")
 		(property "Reference" "C18"
-			(at 118.11 38.1 0)
+			(at 104.14 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3234,7 +3338,7 @@
 			)
 		)
 		(property "Value" "1uF"
-			(at 118.11 40.64 0)
+			(at 104.14 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3245,7 +3349,7 @@
 			)
 		)
 		(property "Footprint" "rvlib:C_CoreEscape_0201_0603Metric"
-			(at 116.535 35.56 0)
+			(at 102.565 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3256,7 +3360,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/cf49aea30d7b0681420de3b04ad69627.pdf?productCode=C318540"
-			(at 115.57 39.37 0)
+			(at 101.6 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3267,7 +3371,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 115.57 39.37 0)
+			(at 101.6 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3278,7 +3382,7 @@
 			)
 		)
 		(property "Voltage" "16V"
-			(at 115.57 39.37 0)
+			(at 101.6 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3289,7 +3393,7 @@
 			)
 		)
 		(property "Tolerance" "20%"
-			(at 115.57 39.37 0)
+			(at 101.6 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3300,7 +3404,7 @@
 			)
 		)
 		(property "Dielectric" "X5R"
-			(at 115.57 39.37 0)
+			(at 101.6 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3311,7 +3415,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 115.57 39.37 0)
+			(at 101.6 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3322,7 +3426,7 @@
 			)
 		)
 		(property "MPN" "CL03A105MO3NRNC"
-			(at 115.57 39.37 0)
+			(at 101.6 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3333,7 +3437,7 @@
 			)
 		)
 		(property "LCSC Part" "C318540"
-			(at 115.57 39.37 0)
+			(at 101.6 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3344,7 +3448,7 @@
 			)
 		)
 		(property "LCSC URL" "https://www.lcsc.com/product-detail/C318540.html"
-			(at 115.57 39.37 0)
+			(at 101.6 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5170,7 +5274,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 90.17 39.37 0)
+		(at 83.82 39.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5180,7 +5284,7 @@
 		(dnp no)
 		(uuid "57dbd5a0-dfc9-4c21-8a11-e7da581db731")
 		(property "Reference" "C16"
-			(at 92.71 38.1 0)
+			(at 86.36 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5191,7 +5295,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 92.71 40.64 0)
+			(at 86.36 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5202,7 +5306,7 @@
 			)
 		)
 		(property "Footprint" "rvlib:C_CoreEscape_0402_1005Metric"
-			(at 91.135 35.56 0)
+			(at 84.785 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5213,7 +5317,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/09ea745abad3986829bc96366969cc56.pdf?productCode=C3902158"
-			(at 90.17 39.37 0)
+			(at 83.82 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5224,7 +5328,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 90.17 39.37 0)
+			(at 83.82 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5235,7 +5339,7 @@
 			)
 		)
 		(property "Voltage" "10V"
-			(at 90.17 39.37 0)
+			(at 83.82 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5246,7 +5350,7 @@
 			)
 		)
 		(property "Tolerance" "20%"
-			(at 90.17 39.37 0)
+			(at 83.82 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5257,7 +5361,7 @@
 			)
 		)
 		(property "Dielectric" "X5R"
-			(at 90.17 39.37 0)
+			(at 83.82 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5268,7 +5372,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 90.17 39.37 0)
+			(at 83.82 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5279,7 +5383,7 @@
 			)
 		)
 		(property "MPN" "CL05A106MP6NUN8"
-			(at 90.17 39.37 0)
+			(at 83.82 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5290,7 +5394,7 @@
 			)
 		)
 		(property "LCSC Part" "C3902158"
-			(at 90.17 39.37 0)
+			(at 83.82 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5301,7 +5405,7 @@
 			)
 		)
 		(property "LCSC URL" "https://www.lcsc.com/product-detail/C3902158.html"
-			(at 90.17 39.37 0)
+			(at 83.82 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6573,7 +6677,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 140.97 39.37 0)
+		(at 123.19 39.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6583,7 +6687,7 @@
 		(dnp no)
 		(uuid "749eb70a-cd93-4195-8098-81acb2d82514")
 		(property "Reference" "C20"
-			(at 143.51 38.1 0)
+			(at 125.73 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6594,7 +6698,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 143.51 40.64 0)
+			(at 125.73 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6605,7 +6709,7 @@
 			)
 		)
 		(property "Footprint" "rvlib:C_CoreEscape_0201_0603Metric"
-			(at 141.935 35.56 0)
+			(at 124.155 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6616,7 +6720,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307380"
-			(at 140.97 39.37 0)
+			(at 123.19 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6627,7 +6731,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 140.97 39.37 0)
+			(at 123.19 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6638,7 +6742,7 @@
 			)
 		)
 		(property "Voltage" "16V"
-			(at 140.97 39.37 0)
+			(at 123.19 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6649,7 +6753,7 @@
 			)
 		)
 		(property "Tolerance" "10%"
-			(at 140.97 39.37 0)
+			(at 123.19 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6660,7 +6764,7 @@
 			)
 		)
 		(property "Dielectric" "X5R"
-			(at 140.97 39.37 0)
+			(at 123.19 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6671,7 +6775,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 140.97 39.37 0)
+			(at 123.19 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6682,7 +6786,7 @@
 			)
 		)
 		(property "MPN" "CL03A104KO3NNNC"
-			(at 140.97 39.37 0)
+			(at 123.19 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6693,7 +6797,7 @@
 			)
 		)
 		(property "LCSC Part" "C307380"
-			(at 140.97 39.37 0)
+			(at 123.19 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6704,7 +6808,7 @@
 			)
 		)
 		(property "LCSC URL" "https://www.lcsc.com/product-detail/C307380.html"
-			(at 140.97 39.37 0)
+			(at 123.19 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7111,7 +7215,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 77.47 39.37 0)
+		(at 74.93 39.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7121,7 +7225,7 @@
 		(dnp no)
 		(uuid "89ce9845-f6f5-4c7f-9d05-8e961c1cd7b4")
 		(property "Reference" "C15"
-			(at 80.01 38.1 0)
+			(at 77.47 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7132,7 +7236,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 80.01 40.64 0)
+			(at 77.47 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7143,7 +7247,7 @@
 			)
 		)
 		(property "Footprint" "rvlib:C_CoreEscape_0402_1005Metric"
-			(at 78.435 35.56 0)
+			(at 75.895 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7154,7 +7258,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/09ea745abad3986829bc96366969cc56.pdf?productCode=C3902158"
-			(at 77.47 39.37 0)
+			(at 74.93 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7165,7 +7269,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 77.47 39.37 0)
+			(at 74.93 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7176,7 +7280,7 @@
 			)
 		)
 		(property "Voltage" "10V"
-			(at 77.47 39.37 0)
+			(at 74.93 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7187,7 +7291,7 @@
 			)
 		)
 		(property "Tolerance" "20%"
-			(at 77.47 39.37 0)
+			(at 74.93 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7198,7 +7302,7 @@
 			)
 		)
 		(property "Dielectric" "X5R"
-			(at 77.47 39.37 0)
+			(at 74.93 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7209,7 +7313,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 77.47 39.37 0)
+			(at 74.93 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7220,7 +7324,7 @@
 			)
 		)
 		(property "MPN" "CL05A106MP6NUN8"
-			(at 77.47 39.37 0)
+			(at 74.93 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7231,7 +7335,7 @@
 			)
 		)
 		(property "LCSC Part" "C3902158"
-			(at 77.47 39.37 0)
+			(at 74.93 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7242,7 +7346,7 @@
 			)
 		)
 		(property "LCSC URL" "https://www.lcsc.com/product-detail/C3902158.html"
-			(at 77.47 39.37 0)
+			(at 74.93 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7833,7 +7937,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 153.67 39.37 0)
+		(at 134.62 39.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7843,7 +7947,7 @@
 		(dnp no)
 		(uuid "9f9a18e1-4e3a-4120-96f4-837692c558c2")
 		(property "Reference" "C21"
-			(at 156.21 38.1 0)
+			(at 137.16 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7854,7 +7958,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 156.21 40.64 0)
+			(at 137.16 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7865,7 +7969,7 @@
 			)
 		)
 		(property "Footprint" "rvlib:C_CoreEscape_0201_0603Metric"
-			(at 154.635 35.56 0)
+			(at 135.585 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7876,7 +7980,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307380"
-			(at 153.67 39.37 0)
+			(at 134.62 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7887,7 +7991,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 153.67 39.37 0)
+			(at 134.62 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7898,7 +8002,7 @@
 			)
 		)
 		(property "Voltage" "16V"
-			(at 153.67 39.37 0)
+			(at 134.62 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7909,7 +8013,7 @@
 			)
 		)
 		(property "Tolerance" "10%"
-			(at 153.67 39.37 0)
+			(at 134.62 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7920,7 +8024,7 @@
 			)
 		)
 		(property "Dielectric" "X5R"
-			(at 153.67 39.37 0)
+			(at 134.62 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7931,7 +8035,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 153.67 39.37 0)
+			(at 134.62 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7942,7 +8046,7 @@
 			)
 		)
 		(property "MPN" "CL03A104KO3NNNC"
-			(at 153.67 39.37 0)
+			(at 134.62 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7953,7 +8057,7 @@
 			)
 		)
 		(property "LCSC Part" "C307380"
-			(at 153.67 39.37 0)
+			(at 134.62 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7964,7 +8068,7 @@
 			)
 		)
 		(property "LCSC URL" "https://www.lcsc.com/product-detail/C307380.html"
-			(at 153.67 39.37 0)
+			(at 134.62 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9414,7 +9518,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 102.87 39.37 0)
+		(at 92.71 39.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9424,7 +9528,7 @@
 		(dnp no)
 		(uuid "cb66b650-7ffb-4bbe-b605-b781059aeccc")
 		(property "Reference" "C17"
-			(at 105.41 38.1 0)
+			(at 95.25 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9435,7 +9539,7 @@
 			)
 		)
 		(property "Value" "1uF"
-			(at 105.41 40.64 0)
+			(at 95.25 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9446,7 +9550,7 @@
 			)
 		)
 		(property "Footprint" "rvlib:C_CoreEscape_0201_0603Metric"
-			(at 103.835 35.56 0)
+			(at 93.675 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9457,7 +9561,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/cf49aea30d7b0681420de3b04ad69627.pdf?productCode=C318540"
-			(at 102.87 39.37 0)
+			(at 92.71 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9468,7 +9572,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 102.87 39.37 0)
+			(at 92.71 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9479,7 +9583,7 @@
 			)
 		)
 		(property "Voltage" "16V"
-			(at 102.87 39.37 0)
+			(at 92.71 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9490,7 +9594,7 @@
 			)
 		)
 		(property "Tolerance" "20%"
-			(at 102.87 39.37 0)
+			(at 92.71 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9501,7 +9605,7 @@
 			)
 		)
 		(property "Dielectric" "X5R"
-			(at 102.87 39.37 0)
+			(at 92.71 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9512,7 +9616,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 102.87 39.37 0)
+			(at 92.71 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9523,7 +9627,7 @@
 			)
 		)
 		(property "MPN" "CL03A105MO3NRNC"
-			(at 102.87 39.37 0)
+			(at 92.71 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9534,7 +9638,7 @@
 			)
 		)
 		(property "LCSC Part" "C318540"
-			(at 102.87 39.37 0)
+			(at 92.71 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9545,7 +9649,7 @@
 			)
 		)
 		(property "LCSC URL" "https://www.lcsc.com/product-detail/C318540.html"
-			(at 102.87 39.37 0)
+			(at 92.71 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10499,7 +10603,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 128.27 39.37 0)
+		(at 111.76 39.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10509,7 +10613,7 @@
 		(dnp no)
 		(uuid "e1f37523-c7d8-4f3c-972c-1287a49931df")
 		(property "Reference" "C19"
-			(at 130.81 38.1 0)
+			(at 114.3 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10520,7 +10624,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 130.81 40.64 0)
+			(at 114.3 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10531,7 +10635,7 @@
 			)
 		)
 		(property "Footprint" "rvlib:C_CoreEscape_0201_0603Metric"
-			(at 129.235 35.56 0)
+			(at 112.725 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10542,7 +10646,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307380"
-			(at 128.27 39.37 0)
+			(at 111.76 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10553,7 +10657,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 128.27 39.37 0)
+			(at 111.76 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10564,7 +10668,7 @@
 			)
 		)
 		(property "Voltage" "16V"
-			(at 128.27 39.37 0)
+			(at 111.76 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10575,7 +10679,7 @@
 			)
 		)
 		(property "Tolerance" "10%"
-			(at 128.27 39.37 0)
+			(at 111.76 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10586,7 +10690,7 @@
 			)
 		)
 		(property "Dielectric" "X5R"
-			(at 128.27 39.37 0)
+			(at 111.76 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10597,7 +10701,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 128.27 39.37 0)
+			(at 111.76 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10608,7 +10712,7 @@
 			)
 		)
 		(property "MPN" "CL03A104KO3NNNC"
-			(at 128.27 39.37 0)
+			(at 111.76 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10619,7 +10723,7 @@
 			)
 		)
 		(property "LCSC Part" "C307380"
-			(at 128.27 39.37 0)
+			(at 111.76 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10630,7 +10734,7 @@
 			)
 		)
 		(property "LCSC URL" "https://www.lcsc.com/product-detail/C307380.html"
-			(at 128.27 39.37 0)
+			(at 111.76 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11047,7 +11151,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 166.37 39.37 0)
+		(at 146.05 39.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11057,7 +11161,7 @@
 		(dnp no)
 		(uuid "e9726df4-2c12-4979-87fb-49d119b0e267")
 		(property "Reference" "C22"
-			(at 168.91 38.1 0)
+			(at 148.59 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11068,7 +11172,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 168.91 40.64 0)
+			(at 148.59 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11079,7 +11183,7 @@
 			)
 		)
 		(property "Footprint" "rvlib:C_CoreEscape_0201_0603Metric"
-			(at 167.335 35.56 0)
+			(at 147.015 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11090,7 +11194,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307380"
-			(at 166.37 39.37 0)
+			(at 146.05 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11101,7 +11205,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 166.37 39.37 0)
+			(at 146.05 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11112,7 +11216,7 @@
 			)
 		)
 		(property "Voltage" "16V"
-			(at 166.37 39.37 0)
+			(at 146.05 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11123,7 +11227,7 @@
 			)
 		)
 		(property "Tolerance" "10%"
-			(at 166.37 39.37 0)
+			(at 146.05 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11134,7 +11238,7 @@
 			)
 		)
 		(property "Dielectric" "X5R"
-			(at 166.37 39.37 0)
+			(at 146.05 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11145,7 +11249,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 166.37 39.37 0)
+			(at 146.05 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11156,7 +11260,7 @@
 			)
 		)
 		(property "MPN" "CL03A104KO3NNNC"
-			(at 166.37 39.37 0)
+			(at 146.05 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11167,7 +11271,7 @@
 			)
 		)
 		(property "LCSC Part" "C307380"
-			(at 166.37 39.37 0)
+			(at 146.05 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11178,7 +11282,7 @@
 			)
 		)
 		(property "LCSC URL" "https://www.lcsc.com/product-detail/C307380.html"
-			(at 166.37 39.37 0)
+			(at 146.05 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11895,6 +11999,322 @@
 			(project "rvcam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/832f0d4b-a5ce-522f-9450-4e73f56df502"
 					(reference "#PWR0018")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 157.48 39.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d3ec60f2-68d4-4afe-a895-cb57872b8fec")
+		(property "Reference" "C83"
+			(at 160.02 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 160.02 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "rvlib:C_CoreEscape_0201_0603Metric"
+			(at 158.445 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307380"
+			(at 157.48 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 157.48 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "16V"
+			(at 157.48 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 157.48 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Dielectric" "X5R"
+			(at 157.48 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 157.48 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL03A104KO3NNNC"
+			(at 157.48 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C307380"
+			(at 157.48 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C307380.html"
+			(at 157.48 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c8877518-e157-4154-a6a1-e0b2489d182d")
+		)
+		(pin "2"
+			(uuid "bd95bcf3-0948-4fd5-80a1-64bc788fdfea")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/832f0d4b-a5ce-522f-9450-4e73f56df502"
+					(reference "C83")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 168.91 39.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dffe1848-2672-4bb0-aac3-83ad37cd92c4")
+		(property "Reference" "C84"
+			(at 171.45 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 171.45 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "rvlib:C_CoreEscape_0201_0603Metric"
+			(at 169.875 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307380"
+			(at 168.91 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 168.91 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "16V"
+			(at 168.91 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 168.91 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Dielectric" "X5R"
+			(at 168.91 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 168.91 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL03A104KO3NNNC"
+			(at 168.91 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C307380"
+			(at 168.91 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C307380.html"
+			(at 168.91 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3da2e586-4e7a-46bb-ab87-e177ff541668")
+		)
+		(pin "2"
+			(uuid "c2e7005d-8b32-4ecc-a366-2f8e5fec9ef2")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/832f0d4b-a5ce-522f-9450-4e73f56df502"
+					(reference "C84")
 					(unit 1)
 				)
 			)

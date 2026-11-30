@@ -1,6 +1,6 @@
 # JLCPCB rules for rvcam
 
-Use **Standard PCB Assembly** for this revision. The schematic has 75 fitted 0201 parts and a 0.35 mm pitch RV1103G1. JLCPCB lists 01005 and 0.35 mm IC pitch for Standard, and 0402 and 0.40 mm for Economic. [Assembly capabilities](https://jlcpcb.com/capabilities/pcb-assembly-capabilities)
+Use **Standard PCB Assembly** for this revision. The schematic has 81 fitted 0201 parts and a 0.35 mm pitch RV1103G1. JLCPCB lists 01005 and 0.35 mm IC pitch for Standard, and 0402 and 0.40 mm for Economic. [Assembly capabilities](https://jlcpcb.com/capabilities/pcb-assembly-capabilities)
 
 The [offline capability archive](capabilities-2026-11-26.zip) contains the full rigid PCB, assembly and stencil tables, the package-spacing matrix, the manufacturer’s diagrams and the original source pages. Extract it and open `index.html`. The snapshot dates to 26 November 2026. [Rigid PCB capabilities](https://jlcpcb.com/capabilities/pcb-capabilities) · [Stencil capabilities](https://jlcpcb.com/capabilities/pcb-stencil-manufacturing) · [Assembly spacing](https://jlcpcb.com/help/article/minimum-spacing-for-smd-components)
 
@@ -87,7 +87,7 @@ Run the first command from the project directory to fail on DRC errors, includin
 
 ## Footprint review
 
-The original footprint review used a 144-footprint test board that included TF1 and its protection arrays. The current schematic has 146 electrical positions, 141 fitted. R21, R59, C39, C82 and U10 are DNP. U10 uses the same KiCad SOT-23-5 footprint as U7 for the TI DBV package. The board also carries three mechanical mounting holes.
+The original footprint review used a 144-footprint test board that included TF1 and its protection arrays. The current schematic has 148 electrical positions, 143 fitted. R21, R59, C39, C82 and U10 are DNP. U10 uses the same KiCad SOT-23-5 footprint as U7 for the TI DBV package. The board also carries three mechanical mounting holes.
 
 - **U1 RV1103G1.** Use the schematic’s ordering code C5307358. Ground pad 89 has 6.50 × 6.50 mm copper and sixteen 1.30 mm square paste windows on a 1.60 mm pitch. The 0.30 mm webs give 64% nominal paste coverage. Check the stencil proof and thermal via locations together for solder wicking. [U1 footprint](../../lib/rvlib.pretty/QFN-88_L9.0-W9.0-P0.35-TL-EP6.5.kicad_mod) · [QFN stencil design, §4.4](https://www.ti.com/lit/an/slua271c/slua271c.pdf#page=11)
 - **U3/U4/U6/U8 TPS62903RPJR.** The four bucks share TI’s nine-pin RPJ package. Inspect the narrow signal lands, the wider GND-4 and VIN-6 connections, and stencil alignment on 0.50 mm pitch. [Carrier RPJ footprint](../../lib/rvlib.pretty/VQFN-HR-9_L2.0-W1.5-P0.50-TL.kicad_mod) · [TI package drawing](https://www.ti.com/lit/ds/symlink/tps62903.pdf)
