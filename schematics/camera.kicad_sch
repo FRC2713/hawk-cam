@@ -1808,16 +1808,6 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 107.95) (xy 93.98 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a3bde11a-0ef2-4bb9-a0b3-c523d9961222")
-	)
-	(wire
-		(pts
 			(xy 39.37 60.96) (xy 63.5 60.96)
 		)
 		(stroke
@@ -1825,16 +1815,6 @@
 			(type default)
 		)
 		(uuid "a4422b2d-9931-49c0-b67a-7d2fb9509391")
-	)
-	(wire
-		(pts
-			(xy 93.98 107.95) (xy 96.52 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a467d14b-3dcb-4118-97bc-10cbd0c00717")
 	)
 	(wire
 		(pts
@@ -2085,16 +2065,6 @@
 			(type default)
 		)
 		(uuid "f5e95a1c-8714-4073-8d7f-bafc0afca402")
-	)
-	(wire
-		(pts
-			(xy 93.98 118.11) (xy 93.98 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f8d8d6b3-a44b-4dd4-8e09-9380c632463a")
 	)
 	(label "MIPI_LVDS_MCLK0"
 		(at 151.13 82.55 180)
@@ -2376,81 +2346,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 93.98 121.92 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00a2fded-f2bf-4667-a4d3-735486985605")
-		(property "Reference" "#PWR0108"
-			(at 93.98 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 93.98 126.365 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 93.98 121.92 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 93.98 121.92 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 93.98 121.92 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a4bb3b71-bdeb-4b34-9e43-4de891847095")
-		)
-		(instances
-			(project "rvcam"
-				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c"
-					(reference "#PWR0108")
-					(unit 1)
 				)
 			)
 		)
@@ -2760,164 +2655,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 93.98 114.3 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "28b9881f-43e6-4248-8495-7d8a2b869398")
-		(property "Reference" "C70"
-			(at 96.52 113.03 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "22uF"
-			(at 96.52 115.57 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 94.945 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C12891"
-			(at 93.98 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 93.98 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "25V"
-			(at 93.98 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Tolerance" "10%"
-			(at 93.98 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Dielectric" "X5R"
-			(at 93.98 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 93.98 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL31A226KAHNNNE"
-			(at 93.98 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C12891"
-			(at 93.98 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C12891.html"
-			(at 93.98 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cb6da995-f2ed-4bfb-90cc-70c18e54b4ea")
-		)
-		(pin "2"
-			(uuid "b97cab61-c502-442e-9a54-2fd3cdaa185e")
-		)
-		(instances
-			(project "rvcam"
-				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c"
-					(reference "C70")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 39.37 73.66 0)
 		(unit 1)
@@ -3217,80 +2954,6 @@
 			(project "rvcam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c"
 					(reference "#PWR0105")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VCC")
-		(at 96.52 107.95 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "48feaf1a-b484-4a40-8b73-f5c6370445ef")
-		(property "Reference" "#PWR0120"
-			(at 96.52 107.95 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "CAM_VCORE_1V15"
-			(at 109.86 107.95 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 96.52 107.95 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 96.52 107.95 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 96.52 107.95 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3f16e60a-4e3a-4e18-a925-9808b9d9e02e")
-		)
-		(instances
-			(project "rvcam"
-				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c"
-					(reference "#PWR0120")
 					(unit 1)
 				)
 			)
@@ -5785,87 +5448,11 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 93.98 107.95 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "16b3875c-0238-43dc-9ce0-11b880d29d4a")
-		(property "Reference" "#FLG0112"
-			(at 93.98 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 93.98 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 93.98 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 93.98 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 93.98 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5fdf38b8-e53b-46b4-a157-e5408bd2714f")
-		)
-		(instances
-			(project "rvcam"
-				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c"
-					(reference "#FLG0112")
-					(unit 1)
-				)
-			)
-		)
-	)
 	(rectangle (start 15.24 100.33) (end 190.5 127)
 		(stroke (width 0.25) (type dot) (color 100 120 140 1)) (fill (type none)) (uuid "f3a9ab1b-f7c8-5ffd-961a-47366dab084f"))
 	(rectangle (start 15.24 129.54) (end 190.5 167.64)
 		(stroke (width 0.25) (type dot) (color 100 120 140 1)) (fill (type none)) (uuid "27bed2ad-69cd-5149-8226-dd3527bcf639"))
 	(text "CSI receiver analog supply   /   U1 pin 88" (exclude_from_sim no) (at 20.32 134 0) (effects (font (size 1.4 1.4)) (justify left)) (uuid "36c6dc56-c8ee-5109-b8cb-1ff8446a73c8"))
+	(text "C70 (22 µF) at H1 pin 29" (at 81.28 113.03 0) (effects (font (size 1.2 1.2)) (justify left)) (uuid "08732cd3-6354-5433-8c70-e70543379669"))
+	(text "See U8 on the camera regulators sheet." (at 81.28 116.84 0) (effects (font (size 1.15 1.15)) (justify left)) (uuid "41dd5a99-8806-5a45-b7e9-3e56742bf8ef"))
 )

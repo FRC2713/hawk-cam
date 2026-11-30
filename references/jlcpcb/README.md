@@ -29,7 +29,7 @@ Use F.Cu over ground on In1.Cu and B.Cu over ground on In2.Cu for the controlled
 | --- | --- | --- | ---: | --- |
 | `CSI_100ohm` | `MIPI_LVDS_CLK_P/N`, `MIPI_LVDS_D0_P/N`, `MIPI_LVDS_D1_P/N` | 100 Ω differential ±10% | 4.69 mil | 0.119 / 0.2032 mm |
 | `USB_90ohm` | `USB_P/N` on U1 and `USB_CONN_P/N` on J1/D1 | 90 Ω differential ±10% | 6.05 mil | 0.1524 / 0.2032 mm |
-| `FSPI_50ohm` | `FSPI_CLK_SOC`, `/FSPI_CLK`, `FSPI_CS0N`, `FSPI_D0`–`FSPI_D3` | 50 Ω single-ended ±10% | 5.94 mil | 0.1524 mm |
+| `FSPI_50ohm` | `FSPI_CLK_SOC`, `/Storage/FSPI_CLK`, `FSPI_CS0N`, `FSPI_D0`–`FSPI_D3` | 50 Ω single-ended ±10% | 5.94 mil | 0.1524 mm |
 | `Camera_MCLK` | `MIPI_CLK` and `/Camera/MIPI_LVDS_MCLK0` across R24 | 50 Ω single-ended design target | 5.94 mil | 0.1524 mm |
 
 USB, FSPI and camera MCLK share a 6 mil CAD width. Their routing and spacing constraints differ. All four controlled classes select 0.45/0.20 mm through vias, use the two modeled outer layers, and require 0.50 mm to same-layer pours. The coupled pair gap target is 8 mil. Parallel sections outside 7–9 mil raise a review warning. The fabrication order specifies finished impedance and tolerance. [JLCPCB impedance calculator](https://jlcpcb.com/pcb-impedance-calculator/) · [Rigid PCB capabilities](https://jlcpcb.com/capabilities/pcb-capabilities)
@@ -87,7 +87,7 @@ Run the first command from the project directory to fail on DRC errors, includin
 
 ## Footprint review
 
-The original footprint review used a 144-footprint test board that included TF1 and its protection arrays. The current carrier has 142 electrical positions, 139 fitted. R21, R59 and C39 are DNP. The board also carries three mechanical mounting holes.
+The original footprint review used a 144-footprint test board that included TF1 and its protection arrays. The current carrier has 144 electrical positions, 141 fitted. R21, R59 and C39 are DNP. The board also carries three mechanical mounting holes.
 
 - **U1 RV1103G1.** Use the schematic’s ordering code C5307358. Ground pad 89 has 6.50 × 6.50 mm copper and sixteen 1.30 mm square paste windows on a 1.60 mm pitch. The 0.30 mm webs give 64% nominal paste coverage. Check the stencil proof and thermal via locations together for solder wicking. [U1 footprint](../../lib/rvlib.pretty/QFN-88_L9.0-W9.0-P0.35-TL-EP6.5.kicad_mod) · [QFN stencil design, §4.4](https://www.ti.com/lit/an/slua271c/slua271c.pdf#page=11)
 - **U3/U4/U6/U8 TPS62903RPJR.** The four bucks share TI’s nine-pin RPJ package. Inspect the narrow signal lands, the wider GND-4 and VIN-6 connections, and stencil alignment on 0.50 mm pitch. [Carrier RPJ footprint](../../lib/rvlib.pretty/VQFN-HR-9_L2.0-W1.5-P0.50-TL.kicad_mod) · [TI package drawing](https://www.ti.com/lit/ds/symlink/tps62903.pdf)
