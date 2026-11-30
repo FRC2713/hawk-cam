@@ -8,27 +8,6 @@
 		(title "rvcam - USB and input power")
 	)
 	(lib_symbols
-		(symbol "rvlib:TPS259470ARPWR"
-			(pin_names (offset 0.6)) (in_bom yes) (on_board yes)
-			(property "Reference" "U" (at 0 12.7 0) (effects (font (size 1.27 1.27))))
-			(property "Value" "TPS259470ARPWR" (at 0 10.8 0) (effects (font (size 1.27 1.27))))
-			(property "Footprint" "rvlib:TI_RPW0010A" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps25947.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-			(property "Description" "2.7–23 V eFuse with adjustable overvoltage lockout and current limit" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-			(symbol "TPS259470ARPWR_0_1" (rectangle (start -10.16 10.16) (end 10.16 -15.24) (stroke (width 0.254) (type default)) (fill (type background))))
-			(symbol "TPS259470ARPWR_1_1"
-				(pin power_in line (at -12.7 7.62 0) (length 2.54) (name "IN" (effects (font (size 1 1)))) (number "5" (effects (font (size 1 1)))))
-				(pin input line (at -12.7 2.54 0) (length 2.54) (name "EN/UVLO" (effects (font (size 1 1)))) (number "1" (effects (font (size 1 1)))))
-				(pin input line (at -12.7 -2.54 0) (length 2.54) (name "OVLO" (effects (font (size 1 1)))) (number "2" (effects (font (size 1 1)))))
-				(pin power_in line (at -12.7 -7.62 0) (length 2.54) (name "GND" (effects (font (size 1 1)))) (number "8" (effects (font (size 1 1)))))
-				(pin power_out line (at 12.7 7.62 180) (length 2.54) (name "OUT" (effects (font (size 1 1)))) (number "6" (effects (font (size 1 1)))))
-				(pin output line (at 12.7 2.54 180) (length 2.54) (name "DVDT" (effects (font (size 1 1)))) (number "7" (effects (font (size 1 1)))))
-				(pin output line (at 12.7 -2.54 180) (length 2.54) (name "ILM" (effects (font (size 1 1)))) (number "9" (effects (font (size 1 1)))))
-				(pin passive line (at 12.7 -7.62 180) (length 2.54) (name "ITIMER" (effects (font (size 1 1)))) (number "10" (effects (font (size 1 1)))))
-				(pin open_collector line (at 12.7 -12.7 180) (length 2.54) (name "AUXOFF" (effects (font (size 1 1)))) (number "3" (effects (font (size 1 1)))))
-				(pin open_collector line (at -12.7 -12.7 0) (length 2.54) (name "~{FLT}" (effects (font (size 1 1)))) (number "4" (effects (font (size 1 1)))))
-			)
-		)
 		(symbol "Connector_Generic_MountingPin:Conn_01x04_MountingPin"
 			(pin_names
 				(offset 1.016)
@@ -579,6 +558,160 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Diode:SMF6V5A"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SMF6V5A"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Diode_SMD:D_SMF"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.vishay.com/doc?85881"
+				(at -1.27 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "200W unidirectional Transil Transient Voltage Suppressor, 6.5Vrwm, SMF"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode TVS voltage suppressor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "D*SMF*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SMF6V5A_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy -1.27 1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SMF6V5A_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:GND"
 			(power global)
 			(pin_numbers
@@ -948,160 +1081,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Diode:SMF6V5A"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "SMF6V5A"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Diode_SMD:D_SMF"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.vishay.com/doc?85881"
-				(at -1.27 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "200W unidirectional Transil Transient Voltage Suppressor, 6.5Vrwm, SMF"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "diode TVS voltage suppressor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "D*SMF*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SMF6V5A_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy -1.27 1.27) (xy -1.27 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "SMF6V5A_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "A1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "rvlib:TPD4E05U06DQAR_C138714"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -1422,35 +1401,5441 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "rvlib:TPS259470ARPWR"
+			(pin_names
+				(offset 0.6)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TPS259470ARPWR"
+				(at 0 10.8 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "rvlib:TI_RPW0010A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps25947.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "2.7–23 V eFuse with adjustable overvoltage lockout and current limit"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TPS259470ARPWR_0_1"
+				(rectangle
+					(start -10.16 10.16)
+					(end 10.16 -15.24)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TPS259470ARPWR_1_1"
+				(pin input line
+					(at -12.7 2.54 0)
+					(length 2.54)
+					(name "EN/UVLO"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 -2.54 0)
+					(length 2.54)
+					(name "OVLO"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at 12.7 -12.7 180)
+					(length 2.54)
+					(name "AUXOFF"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at -12.7 -12.7 0)
+					(length 2.54)
+					(name "~{FLT}"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -12.7 7.62 0)
+					(length 2.54)
+					(name "IN"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 12.7 7.62 180)
+					(length 2.54)
+					(name "OUT"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 12.7 2.54 180)
+					(length 2.54)
+					(name "DVDT"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -12.7 -7.62 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 12.7 -2.54 180)
+					(length 2.54)
+					(name "ILM"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 12.7 -7.62 180)
+					(length 2.54)
+					(name "ITIMER"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
-
+	(rectangle
+		(start 96.52 19.05)
+		(end 173.99 82.55)
+		(stroke
+			(width 0.25)
+			(type dot)
+			(color 100 120 140 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "190201a5-5123-5252-a374-853f2fdc42ff")
+	)
+	(rectangle
+		(start 15.24 19.05)
+		(end 93.98 82.55)
+		(stroke
+			(width 0.25)
+			(type dot)
+			(color 100 120 140 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "20b90664-dcfe-527e-9c4e-dcc2110772a7")
+	)
+	(rectangle
+		(start 176.53 19.05)
+		(end 264.16 82.55)
+		(stroke
+			(width 0.25)
+			(type dot)
+			(color 100 120 140 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "f99a31da-ada2-53d9-95b7-4afa5a7642ad")
+	)
+	(text "J1.MP solder tabs are electrically isolated. Pin 4 is GND."
+		(exclude_from_sim no)
+		(at 20.32 77.47 0)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify left)
+		)
+		(uuid "26b9758d-a6cb-5afd-a9ce-69a8e512e277")
+	)
+	(text "Dedicated 5 V cable. Provide strain relief at the enclosure."
+		(exclude_from_sim no)
+		(at 20.32 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "27a2906e-556c-4825-8dfe-7a56b055f53f")
+	)
+	(text "USB data protection and damping"
+		(exclude_from_sim no)
+		(at 102.87 25.4 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left)
+		)
+		(uuid "2bd3090f-ded9-4727-a922-729f6e398218")
+	)
+	(text "USB input protection and controlled 5 V supply"
+		(exclude_from_sim no)
+		(at 20.32 91.44 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "2d1738d3-0dd6-5061-8bd0-56d8da12cde6")
+	)
+	(text "R59 DNP"
+		(exclude_from_sim no)
+		(at 30.48 144.78 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "7693ceb7-703c-5844-994a-2df7cc900d52")
+	)
+	(text "USB-A plug to J1, pin for pin. Keep D- and D+ twisted."
+		(exclude_from_sim no)
+		(at 20.32 69.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a810e4f5-d7be-4a5b-9ab1-6543770d16cc")
+	)
+	(text "6.5 V standoff   /   11.2 V pulse clamp"
+		(exclude_from_sim no)
+		(at 184.15 73.66 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "a8992fde-062e-51b5-9761-fc025c49cf0f")
+	)
+	(text "ITIMER open selects minimum blanking."
+		(exclude_from_sim no)
+		(at 162.56 163.83 0)
+		(effects
+			(font
+				(size 1.15 1.15)
+			)
+			(justify left)
+		)
+		(uuid "aeb4e947-5cc9-5003-ae78-b4f33d3c70d5")
+	)
+	(text "Reconnect 5.91 V typ."
+		(exclude_from_sim no)
+		(at 30.48 153.67 0)
+		(effects
+			(font
+				(size 1.15 1.15)
+			)
+			(justify left)
+		)
+		(uuid "b7b8a774-d7bb-5ef2-a502-bcb3178f4e06")
+	)
+	(text "Overvoltage trip 6.50 V typ."
+		(exclude_from_sim no)
+		(at 30.48 149.86 0)
+		(effects
+			(font
+				(size 1.15 1.15)
+			)
+			(justify left)
+		)
+		(uuid "c79d27ad-3f8f-5d01-b1dc-560412684e26")
+	)
+	(text "0.426 V/ms typical cold-start ramp"
+		(exclude_from_sim no)
+		(at 162.56 153.67 0)
+		(effects
+			(font
+				(size 1.15 1.15)
+			)
+			(justify left)
+		)
+		(uuid "d6bb174c-fe35-50f7-b2f0-f7f191b6894a")
+	)
+	(text "VBUS surge clamp"
+		(exclude_from_sim no)
+		(at 181.61 25.4 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left)
+		)
+		(uuid "e1dd6199-0cdb-5bbb-9202-db1aa2fb3e51")
+	)
+	(text "USB 2.0 harness"
+		(exclude_from_sim no)
+		(at 20.32 25.4 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left)
+		)
+		(uuid "edd5d52c-6c18-4530-a31e-c0439e700daf")
+	)
+	(text "0.65 A typical current limit"
+		(exclude_from_sim no)
+		(at 162.56 148.59 0)
+		(effects
+			(font
+				(size 1.15 1.15)
+			)
+			(justify left)
+		)
+		(uuid "f5b60f3a-00b1-5215-8bf4-61524ad2fc40")
+	)
+	(text "OVLO recovery charges the output in current limit."
+		(exclude_from_sim no)
+		(at 162.56 158.75 0)
+		(effects
+			(font
+				(size 1.15 1.15)
+			)
+			(justify left)
+		)
+		(uuid "fe1121f2-6ac8-5d05-ba61-bdd12e8eda14")
+	)
+	(junction
+		(at 223.52 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "00458fd2-48ba-51ad-8823-359d462aafac")
+	)
+	(junction
+		(at 49.53 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "022bae0e-6050-5e2c-8e1b-de3458252bc5")
+	)
+	(junction
+		(at 204.47 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "03ffc544-454e-5b46-ad48-3b31c882e19e")
+	)
+	(junction
+		(at 195.58 59.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0cfe6e56-edb5-5a56-a108-f582105bcbc5")
+	)
+	(junction
+		(at 185.42 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "275249e0-6052-5f3e-bf2b-92e38283f0bf")
+	)
+	(junction
+		(at 64.77 118.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "35b3d46b-3376-5a04-a9aa-ce2130d2b484")
+	)
+	(junction
+		(at 36.83 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3e026cd0-4eac-4f5e-b292-c5d9a0e477fa")
+	)
+	(junction
+		(at 83.82 135.89)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4a5c0bf9-bf61-5368-a976-fa90ae3f062e")
+	)
+	(junction
+		(at 83.82 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5c988fdd-2fb0-429d-a6f8-8ebd0d835c8b")
+	)
+	(junction
+		(at 100.33 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9093d2b2-527f-5d6f-9b3f-845a1e05213d")
+	)
+	(junction
+		(at 195.58 41.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bb9210fc-a5e4-5968-9890-8664d8128015")
+	)
+	(junction
+		(at 242.57 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c2e9a360-0152-5b5e-b9ca-18bd45e376e4")
+	)
+	(junction
+		(at 49.53 118.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c674bc53-1a97-4ec0-b7d8-f7fb12afbc4b")
+	)
+	(no_connect
+		(at 148.59 133.35)
+		(uuid "05dc0a26-e3b2-5885-a5be-9e93521bf4de")
+	)
+	(no_connect
+		(at 125.73 52.07)
+		(uuid "53748ce8-6e3b-423c-a024-8db7beb7ad85")
+	)
+	(no_connect
+		(at 148.59 128.27)
+		(uuid "772c4ee1-956b-581e-9dec-85e39f7e922f")
+	)
+	(no_connect
+		(at 125.73 54.61)
+		(uuid "cf20127d-6f6c-48d4-b168-c1533d31ce46")
+	)
+	(no_connect
+		(at 123.19 133.35)
+		(uuid "d81b78c7-6a2c-5aef-81b3-743e2b4d964f")
+	)
+	(no_connect
+		(at 60.96 58.42)
+		(uuid "efe58168-e6dd-441c-a768-9c40483e601c")
+	)
+	(wire
+		(pts
+			(xy 39.37 45.72) (xy 55.88 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "012a793b-4ad6-5215-bfdc-03c5790051d8")
+	)
+	(wire
+		(pts
+			(xy 195.58 59.69) (xy 195.58 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04c6841a-02b3-5047-83ac-906a69349e57")
+	)
+	(wire
+		(pts
+			(xy 55.88 53.34) (xy 45.72 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05d242a1-d298-487c-a65c-524324d255cb")
+	)
+	(wire
+		(pts
+			(xy 204.47 125.73) (xy 204.47 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18e5cd72-671e-56c0-b257-e6b5aa8c5454")
+	)
+	(wire
+		(pts
+			(xy 195.58 38.1) (xy 195.58 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19c2a460-d8c1-5afc-87ad-57da5e5bb13d")
+	)
+	(wire
+		(pts
+			(xy 154.94 123.19) (xy 154.94 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e9bd4a9-31ad-5a2e-af16-bd36ec8999dc")
+	)
+	(wire
+		(pts
+			(xy 64.77 130.81) (xy 64.77 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "260fd288-9ce0-5fa0-b274-6a45f86d7ad4")
+	)
+	(wire
+		(pts
+			(xy 185.42 113.03) (xy 204.47 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "261b8d95-09d6-527e-aa11-9d69e7f34e16")
+	)
+	(wire
+		(pts
+			(xy 55.88 50.8) (xy 45.72 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "267247f3-573e-4fe2-8cd4-7796022c2a7b")
+	)
+	(wire
+		(pts
+			(xy 185.42 113.03) (xy 185.42 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "333c3e87-0627-5d66-92e5-aca9c5bf4c61")
+	)
+	(wire
+		(pts
+			(xy 242.57 125.73) (xy 242.57 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3372c535-92db-5f86-9a1e-d706c77533d1")
+	)
+	(wire
+		(pts
+			(xy 156.21 49.53) (xy 156.21 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34203060-b9ba-561e-a67f-4b1911e5a939")
+	)
+	(wire
+		(pts
+			(xy 83.82 165.1) (xy 83.82 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3de302c1-de47-5f38-b821-0fdd1f51fd15")
+	)
+	(wire
+		(pts
+			(xy 195.58 41.91) (xy 226.06 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3fe585b1-35e7-5c7b-8d19-08952deebbcd")
+	)
+	(wire
+		(pts
+			(xy 148.59 113.03) (xy 185.42 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4481298a-1fc6-5367-9ffe-89426dcb761e")
+	)
+	(wire
+		(pts
+			(xy 115.57 123.19) (xy 123.19 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e47e813-73e4-5222-84dc-100c892bed83")
+	)
+	(wire
+		(pts
+			(xy 146.05 49.53) (xy 156.21 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52c9c765-1f3c-4c58-b4bd-702c55eaba91")
+	)
+	(wire
+		(pts
+			(xy 49.53 101.6) (xy 49.53 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5334a173-e0b1-5d74-aec5-545b81ce9a53")
+	)
+	(wire
+		(pts
+			(xy 115.57 49.53) (xy 115.57 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "534dadd8-c045-50df-be30-424ad377ca01")
+	)
+	(wire
+		(pts
+			(xy 125.73 49.53) (xy 115.57 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54a22372-fed6-4613-a162-52d9598cba71")
+	)
+	(wire
+		(pts
+			(xy 115.57 152.4) (xy 115.57 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57f1faa4-d2be-53f3-8d4f-208a7f1473b3")
+	)
+	(wire
+		(pts
+			(xy 83.82 152.4) (xy 83.82 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a244fb8-a05e-5a1b-a83a-5c41a86e93ca")
+	)
+	(wire
+		(pts
+			(xy 125.73 44.45) (xy 115.57 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d4684c2-8f4f-48cd-ab9e-48e7f0943e4b")
+	)
+	(wire
+		(pts
+			(xy 242.57 113.03) (xy 255.27 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e467054-f2cc-559b-9b71-b164e67190a4")
+	)
+	(wire
+		(pts
+			(xy 223.52 113.03) (xy 242.57 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "613b463b-0e6a-5d37-8c2b-7072870c2f59")
+	)
+	(wire
+		(pts
+			(xy 223.52 113.03) (xy 223.52 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "663859d1-d3b9-5d1f-821f-48f750cd1e73")
+	)
+	(wire
+		(pts
+			(xy 36.83 101.6) (xy 115.57 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68d27032-8216-511c-9a82-a0a0cdfc3d72")
+	)
+	(wire
+		(pts
+			(xy 49.53 130.81) (xy 49.53 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69e27f9e-f1a0-5c75-a322-babbb3050be7")
+	)
+	(wire
+		(pts
+			(xy 36.83 113.03) (xy 36.83 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ea65339-79c1-54b9-9530-c917e1800b07")
+	)
+	(wire
+		(pts
+			(xy 36.83 101.6) (xy 36.83 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75b6749a-4b0f-5c30-92e6-ef4fd74502dd")
+	)
+	(wire
+		(pts
+			(xy 115.57 101.6) (xy 115.57 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75bc2212-f122-5129-a93e-0e7170ecb381")
+	)
+	(wire
+		(pts
+			(xy 204.47 113.03) (xy 223.52 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7be8473e-cd38-5bb8-9c55-501abde160d6")
+	)
+	(wire
+		(pts
+			(xy 115.57 64.77) (xy 130.81 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c51a7e4-52a6-59dd-9b02-0b61802d7a97")
+	)
+	(wire
+		(pts
+			(xy 148.59 123.19) (xy 154.94 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e95a5db-2f64-5084-b324-c3468469d1e3")
+	)
+	(wire
+		(pts
+			(xy 64.77 118.11) (xy 64.77 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f36a603-0b50-5cd4-a7c0-95581080a2ac")
+	)
+	(wire
+		(pts
+			(xy 49.53 114.3) (xy 49.53 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88decbb6-709e-5c76-968a-62eb4871c61c")
+	)
+	(wire
+		(pts
+			(xy 115.57 74.93) (xy 130.81 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ce50f9c-c878-5dad-b5b9-564ae0bfff7f")
+	)
+	(wire
+		(pts
+			(xy 138.43 74.93) (xy 152.4 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97913b56-a267-580b-9335-0d0d688657a7")
+	)
+	(wire
+		(pts
+			(xy 226.06 59.69) (xy 226.06 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99524547-613c-5e91-b673-4afb2d57d6e5")
+	)
+	(wire
+		(pts
+			(xy 125.73 46.99) (xy 115.57 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c648760-9a10-41c6-8f08-c83fb2aad142")
+	)
+	(wire
+		(pts
+			(xy 226.06 41.91) (xy 226.06 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d339cda-c559-51c2-97e3-daee95a0723a")
+	)
+	(wire
+		(pts
+			(xy 49.53 118.11) (xy 64.77 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f78091a-f35e-456a-97cf-675fb6bed314")
+	)
+	(wire
+		(pts
+			(xy 100.33 152.4) (xy 115.57 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a319f5a9-3664-5e20-96ed-d7773ae3210b")
+	)
+	(wire
+		(pts
+			(xy 185.42 125.73) (xy 185.42 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a48ef581-b3c7-5fd3-b3c5-dfbb1332975f")
+	)
+	(wire
+		(pts
+			(xy 83.82 152.4) (xy 100.33 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5226bda-5e3c-4d1b-b7ab-adade4960a9a")
+	)
+	(wire
+		(pts
+			(xy 83.82 147.32) (xy 83.82 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a889a5db-c2c0-5e6a-b2f3-35deff38418b")
+	)
+	(wire
+		(pts
+			(xy 242.57 113.03) (xy 242.57 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aab5388f-15b4-5844-a6a4-d2a64ec2efec")
+	)
+	(wire
+		(pts
+			(xy 223.52 125.73) (xy 223.52 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b671cfca-6569-55c9-a001-e95942577a7d")
+	)
+	(wire
+		(pts
+			(xy 168.91 118.11) (xy 168.91 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6dee08d-6454-5767-bfe5-e1809d98a716")
+	)
+	(wire
+		(pts
+			(xy 195.58 53.34) (xy 195.58 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba70cdca-65f7-53c7-ad7f-8f47eb702b51")
+	)
+	(wire
+		(pts
+			(xy 168.91 132.08) (xy 168.91 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb0a8e8d-7f81-55b3-9626-3b76bcfa0424")
+	)
+	(wire
+		(pts
+			(xy 64.77 118.11) (xy 123.19 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd6bc575-5944-5152-858d-0e23ed0a4dc3")
+	)
+	(wire
+		(pts
+			(xy 100.33 135.89) (xy 100.33 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "beb65fbc-7280-5803-b8e3-2acfa956d0e3")
+	)
+	(wire
+		(pts
+			(xy 115.57 113.03) (xy 123.19 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c181963c-c581-5343-b930-4f83c66fa700")
+	)
+	(wire
+		(pts
+			(xy 148.59 118.11) (xy 168.91 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1fbdeee-bd55-551f-a73f-52c4589f4487")
+	)
+	(wire
+		(pts
+			(xy 119.38 128.27) (xy 119.38 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c94a96b7-efb4-5f98-be5b-ae0733cb26c6")
+	)
+	(wire
+		(pts
+			(xy 83.82 135.89) (xy 100.33 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4a9ea1c-5e31-512d-9e2e-507dd37a8e7e")
+	)
+	(wire
+		(pts
+			(xy 123.19 128.27) (xy 119.38 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4ff216c-72c8-5679-95a4-72ea29aa0865")
+	)
+	(wire
+		(pts
+			(xy 83.82 135.89) (xy 83.82 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d58d4657-b9a0-59f3-a967-823774c12f88")
+	)
+	(wire
+		(pts
+			(xy 49.53 118.11) (xy 49.53 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8233d18-f699-54d2-ae47-36279c2a2989")
+	)
+	(wire
+		(pts
+			(xy 36.83 100.33) (xy 36.83 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9a4408e-ca0d-4cc6-8642-f55071bd96d3")
+	)
+	(wire
+		(pts
+			(xy 195.58 41.91) (xy 195.58 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9fb72ed-91fb-59a1-8e98-f82899362655")
+	)
+	(wire
+		(pts
+			(xy 83.82 133.35) (xy 83.82 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee5da1fb-3d20-5be2-874f-25ec71375608")
+	)
+	(wire
+		(pts
+			(xy 195.58 59.69) (xy 226.06 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f01a7372-7b84-5cad-b2a9-102f1e83408f")
+	)
+	(wire
+		(pts
+			(xy 55.88 48.26) (xy 45.72 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f052093c-e9ce-4a70-820d-48a50f7cde6c")
+	)
+	(wire
+		(pts
+			(xy 100.33 147.32) (xy 100.33 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6204dd5-8375-5d9c-93cd-42fc2c1b2bea")
+	)
+	(wire
+		(pts
+			(xy 204.47 113.03) (xy 204.47 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9732207-ad4d-5b19-b822-f13d2b0bc33a")
+	)
+	(wire
+		(pts
+			(xy 154.94 135.89) (xy 154.94 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fed8730e-f789-503b-a73b-cdb13f6c0f65")
+	)
+	(wire
+		(pts
+			(xy 138.43 64.77) (xy 152.4 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff677a4b-cb05-5e25-b8b2-d2187dbdf617")
+	)
+	(label "EFUSE_EN"
+		(at 90.17 118.11 0)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify left bottom)
+		)
+		(uuid "282ffbcc-b952-5186-bdd1-eaeaf05405e4")
+	)
+	(label "EFUSE_OV"
+		(at 102.87 152.4 0)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify left bottom)
+		)
+		(uuid "ce19979e-66bb-573a-9518-3ffb8a77cb22")
+	)
+	(global_label "USB_CONN_P"
+		(shape bidirectional)
+		(at 115.57 44.45 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "25617129-8894-4bd4-ba13-bab6e53eecd8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 115.57 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "USB_CONN_P"
+		(shape bidirectional)
+		(at 115.57 64.77 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "659d335d-eadd-5388-a181-44def3587239")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 115.57 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "USB_CONN_N"
+		(shape bidirectional)
+		(at 45.72 48.26 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "6dd816be-134b-46c9-8340-8c9d4d2540c1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 45.72 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "USB_CONN_N"
+		(shape bidirectional)
+		(at 115.57 74.93 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "898402b6-7173-598d-9d55-2786e06a8833")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 115.57 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "USB_CONN_P"
+		(shape bidirectional)
+		(at 45.72 50.8 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "9ddd483c-473a-40f9-8fb7-5a7f39142bfe")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 45.72 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "USB_N"
+		(shape bidirectional)
+		(at 152.4 74.93 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "da5f863c-26c4-5d38-89df-266f061983aa")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 152.4 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "USB_P"
+		(shape bidirectional)
+		(at 152.4 64.77 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "dd48990f-5137-5116-b3ef-6d5912eb2259")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 152.4 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "USB_CONN_N"
+		(shape bidirectional)
+		(at 115.57 46.99 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "de647a1a-21b2-4c98-a0ae-eb2b704415a3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 115.57 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(symbol
-		(lib_id "Connector_Generic_MountingPin:Conn_01x04_MountingPin") (at 60.96 48.26 0) (unit 1) (body_style 1) (in_bom yes) (on_board yes) (dnp no) (uuid "5ffd998c-7604-43eb-b183-60a96cf07dc4")
-		(property "Reference" "J1" (at 60.96 38.1 0) (effects (font (size 1.27 1.27))))
-		(property "Value" "SM04B-SRSS-TB(LF)(SN)" (at 60.96 40.64 0) (effects (font (size 1.27 1.27))))
-		(property "Footprint" "rvlib:JST_SH_SM04B-SRSS-TB" (at 60.96 48.26 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MPN" "SM04B-SRSS-TB(LF)(SN)" (at 60.96 48.26 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "JST" (at 60.96 48.26 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/40c649e22fa9bda892cfec952005fd51.pdf?productCode=C160404" (at 60.96 48.26 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "LCSC Part" "C160404" (at 60.96 48.26 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C160404.html" (at 60.96 48.26 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(pin "1" (uuid "d3ba44d3-1950-4e67-8ee1-f28e6aa5039e"))
-		(pin "2" (uuid "7778c837-a5ea-4596-91d3-b0c0b924a4a5"))
-		(pin "3" (uuid "b860d57a-1d4c-47a5-90a9-b8b79ed85bb4"))
-		(pin "4" (uuid "c8efe733-fe97-4915-96ed-606bc8136843"))
-		(pin "MP" (uuid "057f07b5-9043-4a30-855f-cdcda81f825f"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2" (reference "J1") (unit 1))))
+		(lib_id "power:GND")
+		(at 115.57 50.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "16db81c7-6c77-51f7-9617-52ee1f673be8")
+		(property "Reference" "#PWR0718"
+			(at 115.57 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 115.57 55.118 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 115.57 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 115.57 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 115.57 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e4dbb9ab-ce40-58c9-9f17-f304f5d1a6cf")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
+					(reference "#PWR0718")
+					(unit 1)
+				)
+			)
+		)
 	)
-	(wire (pts (xy 55.88 45.72) (xy 45.72 45.72)) (stroke (width 0) (type default)) (uuid "b506f192-72e9-4d0c-9a78-1459494c366e"))
-	(wire (pts (xy 55.88 48.26) (xy 45.72 48.26)) (stroke (width 0) (type default)) (uuid "f052093c-e9ce-4a70-820d-48a50f7cde6c"))
-	(global_label "USB_CONN_N" (shape bidirectional) (at 45.72 48.26 180) (effects (font (size 1 1)) (justify right)) (uuid "6dd816be-134b-46c9-8340-8c9d4d2540c1"))
-	(wire (pts (xy 55.88 50.8) (xy 45.72 50.8)) (stroke (width 0) (type default)) (uuid "267247f3-573e-4fe2-8cd4-7796022c2a7b"))
-	(global_label "USB_CONN_P" (shape bidirectional) (at 45.72 50.8 180) (effects (font (size 1 1)) (justify right)) (uuid "9ddd483c-473a-40f9-8fb7-5a7f39142bfe"))
-	(wire (pts (xy 55.88 53.34) (xy 45.72 53.34)) (stroke (width 0) (type default)) (uuid "05d242a1-d298-487c-a65c-524324d255cb"))
-	(no_connect (at 60.96 58.42) (uuid "efe58168-e6dd-441c-a768-9c40483e601c"))
-	(text "USB 2.0 harness" (exclude_from_sim no) (at 20.32 25.4 0) (effects (font (size 1.8 1.8)) (justify left)) (uuid "edd5d52c-6c18-4530-a31e-c0439e700daf"))
-	(text "USB-A plug to J1, pin for pin. Keep D- and D+ twisted." (exclude_from_sim no) (at 20.32 69.85 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "a810e4f5-d7be-4a5b-9ab1-6543770d16cc"))
-	(text "Dedicated 5 V cable. Provide strain relief at the enclosure." (exclude_from_sim no) (at 20.32 73.66 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "27a2906e-556c-4825-8dfe-7a56b055f53f"))
+	(symbol
+		(lib_id "Device:C")
+		(at 223.52 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "17d8c147-dbed-46ea-943e-729601f20c9b")
+		(property "Reference" "C40"
+			(at 227.33 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.17 1.17)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 227.33 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.17 1.17)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+			(at 223.52 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b6cf07d1c4a94e3bb60d5c818c0bcff8.pdf?productCode=C76939"
+			(at 223.52 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 223.52 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "muRata"
+			(at 223.52 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "GRM033R61E104KE14D"
+			(at 223.52 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC Part" "C76939"
+			(at 223.52 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C76939.html"
+			(at 223.52 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 223.52 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 223.52 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Dielectric" "X5R"
+			(at 223.52 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "17a0aec4-a543-5367-b9d2-71e7c065049a")
+		)
+		(pin "2"
+			(uuid "b0d7d1f9-ca75-5df2-b3cb-5fc134251c3b")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
+					(reference "C40")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 119.38 133.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "27e9a9e4-fbf4-506d-83a1-4e55de5b5398")
+		(property "Reference" "#PWR0709"
+			(at 119.38 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 119.38 137.668 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 119.38 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 119.38 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "646440b1-c0d4-576e-bbdd-2e9892c1ee9b")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
+					(reference "#PWR0709")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 226.06 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "28422d01-c9e4-4705-bbf6-3ee428f37a2b")
+		(property "Reference" "#FLG0101"
+			(at 226.06 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 226.06 31.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.17 1.17)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 226.06 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 226.06 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "44e02afd-4a76-4732-8ff2-9141ed53e744")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
+					(reference "#FLG0101")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 195.58 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2d8a0e8c-06cd-52ad-b19e-d684f8766e17")
+		(property "Reference" "#PWR0702"
+			(at 195.58 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 195.58 67.818 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 195.58 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 195.58 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 195.58 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2b42422e-9efe-5863-8619-d0eaa98a080b")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
+					(reference "#PWR0702")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 64.77 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "36791b95-189b-4e05-85f6-a6b77ba7fdef")
+		(property "Reference" "R50"
+			(at 68.58 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.17 1.17)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "5.1K"
+			(at 68.58 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.17 1.17)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 64.77 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C270344"
+			(at 64.77 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 64.77 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 64.77 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0201WMF5101TEE"
+			(at 64.77 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C270344"
+			(at 64.77 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C270344.html"
+			(at 64.77 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "50mW"
+			(at 64.77 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 64.77 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 64.77 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2fe21415-b55f-435a-84c6-52edea4385ef")
+		)
+		(pin "2"
+			(uuid "f9a4bea2-6956-4e75-84b5-5f5491c4ee3c")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
+					(reference "R50")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 242.57 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "3baeb85c-1b83-4aa8-81c6-0215656d8448")
+		(property "Reference" "C39"
+			(at 246.38 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.17 1.17)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF"
+			(at 246.38 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.17 1.17)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 242.57 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/09ea745abad3986829bc96366969cc56.pdf?productCode=C3902158"
+			(at 242.57 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 242.57 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 242.57 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "CL05A106MP6NUN8"
+			(at 242.57 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC Part" "C3902158"
+			(at 242.57 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C3902158.html"
+			(at 242.57 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Voltage" "10V"
+			(at 242.57 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Tolerance" "20%"
+			(at 242.57 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Dielectric" "X5R"
+			(at 242.57 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "d2fb6620-118c-59bb-b7ba-77de27ace321")
+		)
+		(pin "2"
+			(uuid "237cc0a8-4689-582d-86ea-bd5c664ce2d2")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
+					(reference "C39")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 223.52 128.27 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3bc4fc2e-94ae-5ca9-a215-b2b4128d2598")
+		(property "Reference" "#PWR0713"
+			(at 223.52 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 223.52 132.588 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 223.52 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 223.52 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 223.52 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1852d5ba-e676-543e-8cca-77854761eada")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
+					(reference "#PWR0713")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 185.42 128.27 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "58470fe6-4c3a-5c17-b164-9417e16a0009")
+		(property "Reference" "#PWR0711"
+			(at 185.42 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 185.42 132.588 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 185.42 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 185.42 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 185.42 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "eb3824ef-2af2-59fb-80e1-f6bb9a4f693a")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
+					(reference "#PWR0711")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 134.62 74.93 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "585ad4c1-aa22-5299-b968-f0133a989cfa")
+		(property "Reference" "R63"
+			(at 134.62 71.93 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "2.2R"
+			(at 134.62 77.93 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 134.62 74.93 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C473517"
+			(at 134.62 74.93 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 134.62 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 134.62 74.93 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "0201WMF220KTEE"
+			(at 134.62 74.93 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC Part" "C473517"
+			(at 134.62 74.93 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C473517.html"
+			(at 134.62 74.93 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Power" "50mW"
+			(at 134.62 74.93 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 134.62 74.93 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 134.62 74.93 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a3262fe7-530d-564b-83c3-fb9820724fa8")
+		)
+		(pin "2"
+			(uuid "407065a6-098c-5f4d-a894-84d8a3bfee57")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
+					(reference "R63")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 83.82 167.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5905298f-00b8-5c42-b6de-b59752a57efd")
+		(property "Reference" "#PWR0708"
+			(at 83.82 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 83.82 171.958 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 83.82 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 83.82 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 83.82 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a5eb7c9d-b8c2-5e7a-8403-0101f392ff83")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
+					(reference "#PWR0708")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:SMF6V5A")
+		(at 195.58 49.53 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5a5fca75-c0fe-4a1b-ba01-335024734bcb")
+		(property "Reference" "D2"
+			(at 204.47 48.26 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Value" "SMF6.5A"
+			(at 204.47 50.8 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMF"
+			(at 195.58 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C720056.pdf"
+			(at 195.58 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" "200W unidirectional TVS diode, 6.5Vrwm, 11.2Vc max, SOD-123FL (SMF)"
+			(at 195.58 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Littelfuse"
+			(at 195.58 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "MPN" "SMF6.5A"
+			(at 195.58 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C720056"
+			(at 195.58 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C720056.html"
+			(at 195.58 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ec461c87-455d-462d-9499-f6beb086a671")
+		)
+		(pin "2"
+			(uuid "95cf145c-0af7-4a1b-9cab-9e298be0a772")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
+					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 226.06 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5c4257ba-3b74-49fe-9013-c72de9077460")
+		(property "Reference" "#FLG0102"
+			(at 226.06 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 226.06 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.17 1.17)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 226.06 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 226.06 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "77fba5b2-2566-4686-8bf1-94723eb77a3f")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
+					(reference "#FLG0102")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic_MountingPin:Conn_01x04_MountingPin")
+		(at 60.96 48.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5ffd998c-7604-43eb-b183-60a96cf07dc4")
+		(property "Reference" "J1"
+			(at 60.96 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SM04B-SRSS-TB(LF)(SN)"
+			(at 60.96 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "rvlib:JST_SH_SM04B-SRSS-TB"
+			(at 60.96 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/40c649e22fa9bda892cfec952005fd51.pdf?productCode=C160404"
+			(at 60.96 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 60.96 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SM04B-SRSS-TB(LF)(SN)"
+			(at 60.96 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "JST"
+			(at 60.96 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C160404"
+			(at 60.96 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C160404.html"
+			(at 60.96 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d3ba44d3-1950-4e67-8ee1-f28e6aa5039e")
+		)
+		(pin "2"
+			(uuid "7778c837-a5ea-4596-91d3-b0c0b924a4a5")
+		)
+		(pin "3"
+			(uuid "b860d57a-1d4c-47a5-90a9-b8b79ed85bb4")
+		)
+		(pin "4"
+			(uuid "c8efe733-fe97-4915-96ed-606bc8136843")
+		)
+		(pin "MP"
+			(uuid "057f07b5-9043-4a30-855f-cdcda81f825f")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 242.57 128.27 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6571598f-381d-5524-bf55-19f238fda176")
+		(property "Reference" "#PWR0714"
+			(at 242.57 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 242.57 132.588 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 242.57 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 242.57 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 242.57 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "279574e3-2bf4-58ee-b11c-161d1437f7be")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
+					(reference "#PWR0714")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 195.58 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6f6c8bdf-7e7b-5024-86e9-54448b5824f6")
+		(property "Reference" "#PWR0701"
+			(at 195.58 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 195.58 33.147 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 195.58 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 195.58 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 195.58 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "54799df3-c05d-598a-997c-a3c3340678e8")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
+					(reference "#PWR0701")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 83.82 143.51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "74da07dc-8131-4499-9844-08a273d5dc1d")
+		(property "Reference" "R47"
+			(at 87.63 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.17 1.17)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.42k"
+			(at 87.63 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.17 1.17)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 83.82 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/46d7760c582640714d605308a25a220a.pdf?productCode=C513571"
+			(at 83.82 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 83.82 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 83.82 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RT0402BRD074K42L"
+			(at 83.82 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C513571"
+			(at 83.82 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C513571.html"
+			(at 83.82 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "62.5mW"
+			(at 83.82 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 83.82 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "0.1%"
+			(at 83.82 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "992d817c-27e7-4b57-ab46-41ed4814d30a")
+		)
+		(pin "2"
+			(uuid "cefe7f04-c80c-420a-a65d-f56712081be5")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
+					(reference "R47")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 83.82 161.29 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7cd7ed7a-1560-4a04-8841-014e92ef9ee2")
+		(property "Reference" "R48"
+			(at 87.63 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.17 1.17)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1k"
+			(at 87.63 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.17 1.17)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 83.82 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/46d7760c582640714d605308a25a220a.pdf?productCode=C852624"
+			(at 83.82 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 83.82 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 83.82 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RT0402BRD071KL"
+			(at 83.82 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C852624"
+			(at 83.82 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C852624.html"
+			(at 83.82 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "62.5mW"
+			(at 83.82 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 83.82 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "0.1%"
+			(at 83.82 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "da127741-2809-44e7-a70c-976cadf89955")
+		)
+		(pin "2"
+			(uuid "8f39e8a0-0799-4fdf-b9d0-58223766aa5e")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
+					(reference "R48")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 49.53 133.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7e89de74-d1f4-5bb5-8324-de065aeba9b0")
+		(property "Reference" "#PWR0706"
+			(at 49.53 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 49.53 137.668 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 49.53 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 49.53 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 49.53 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0c7c4c57-aa91-5e27-bc21-327cde7964c3")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
+					(reference "#PWR0706")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 185.42 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "823dc380-4d27-4eac-a0ff-8dc8ad6ca601")
+		(property "Reference" "C38"
+			(at 189.23 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.17 1.17)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7uF"
+			(at 189.23 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.17 1.17)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 185.42 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307467"
+			(at 185.42 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 185.42 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 185.42 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "CL10A475KL8NRNC"
+			(at 185.42 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC Part" "C307467"
+			(at 185.42 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C307467.html"
+			(at 185.42 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Voltage" "35V"
+			(at 185.42 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 185.42 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Dielectric" "X5R"
+			(at 185.42 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "827425af-fc20-5aca-aa23-b18f90b12719")
+		)
+		(pin "2"
+			(uuid "8c19cd46-c0d1-540c-acee-f7fb50858745")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
+					(reference "C38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 45.72 53.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8a45aa43-91a5-5021-b135-3265ee06eb90")
+		(property "Reference" "#PWR0719"
+			(at 45.72 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 45.72 57.658 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 45.72 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 45.72 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 45.72 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "50fe2269-3c0c-53fe-b1f8-c47e4ea26559")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
+					(reference "#PWR0719")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 36.83 115.57 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8b6cbfef-2e84-57e0-bf3f-2d62d359abc9")
+		(property "Reference" "#PWR0704"
+			(at 36.83 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 36.83 119.888 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 36.83 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 36.83 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 36.83 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e078eacd-e344-5929-9329-6fb8c385178c")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
+					(reference "#PWR0704")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 64.77 133.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "93adc07b-273b-5b1e-bf2c-f88c4e29682a")
+		(property "Reference" "#PWR0705"
+			(at 64.77 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 64.77 137.668 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 64.77 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 64.77 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 64.77 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e4f5805a-9c43-5326-82b8-87bf1be80493")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
+					(reference "#PWR0705")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 134.62 64.77 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9b843d28-0d53-5ecc-85d1-9e599b240c86")
+		(property "Reference" "R62"
+			(at 134.62 61.77 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "2.2R"
+			(at 134.62 67.77 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 134.62 64.77 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C473517"
+			(at 134.62 64.77 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 134.62 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 134.62 64.77 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "0201WMF220KTEE"
+			(at 134.62 64.77 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC Part" "C473517"
+			(at 134.62 64.77 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C473517.html"
+			(at 134.62 64.77 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Power" "50mW"
+			(at 134.62 64.77 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 134.62 64.77 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 134.62 64.77 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e713e38e-d059-5c5f-90c0-35dcc68e23b3")
+		)
+		(pin "2"
+			(uuid "bb7068e6-6201-53c1-8fab-08d6f3577ea6")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
+					(reference "R62")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 156.21 50.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a04fe009-3abd-5f51-8f95-a52034f182b1")
+		(property "Reference" "#PWR0717"
+			(at 156.21 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 156.21 55.118 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 156.21 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 156.21 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 156.21 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7ffe9c58-0e1c-5405-94c9-fc28cc664c9a")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
+					(reference "#PWR0717")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 154.94 138.43 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a147296c-321a-5667-8921-4c6c24eb9246")
+		(property "Reference" "#PWR0716"
+			(at 154.94 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 154.94 142.748 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 154.94 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 154.94 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 154.94 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f75d77e8-93eb-5f1e-80ba-7223e67722af")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
+					(reference "#PWR0716")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 154.94 132.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a97d13d5-8842-4853-88a6-3f6e91767847")
+		(property "Reference" "R49"
+			(at 158.75 130.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.17 1.17)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "5.1K"
+			(at 158.75 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.17 1.17)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 154.94 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C270344"
+			(at 154.94 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 154.94 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 154.94 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0201WMF5101TEE"
+			(at 154.94 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C270344"
+			(at 154.94 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C270344.html"
+			(at 154.94 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "50mW"
+			(at 154.94 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 154.94 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 154.94 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0cbbc5a1-9a3c-4919-8f96-97ecd43a7c2d")
+		)
+		(pin "2"
+			(uuid "dfa6b6b4-df6e-48fd-8e06-2866e4b2122e")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
+					(reference "R49")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 168.91 134.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "aac36605-a31c-5800-b156-23e317327db8")
+		(property "Reference" "#PWR0715"
+			(at 168.91 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 168.91 138.938 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 168.91 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 168.91 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 168.91 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7560abbb-4043-5456-a3b4-f938ac9e3a6c")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
+					(reference "#PWR0715")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 204.47 128.27 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b21d49c2-647f-5966-90d7-92aa5961b951")
+		(property "Reference" "#PWR0712"
+			(at 204.47 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 204.47 132.588 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 204.47 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 204.47 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 204.47 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d6e5f1c7-246f-52bb-9cf0-4114a276dda6")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
+					(reference "#PWR0712")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 83.82 133.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b84ff7a2-e62e-596d-aa71-a43e0f22e339")
+		(property "Reference" "#PWR0707"
+			(at 83.82 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 83.82 128.397 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 83.82 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 83.82 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 83.82 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "76073147-f1dc-5430-965b-8a609eb26f30")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
+					(reference "#PWR0707")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 168.91 128.27 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c186280f-b09f-4ed3-8511-85cbadd25c7e")
+		(property "Reference" "C67"
+			(at 172.72 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.17 1.17)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7nF"
+			(at 172.72 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.17 1.17)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 168.91 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/a4d1e2744bd5d44ba57842651a3fd598.pdf?productCode=C85980"
+			(at 168.91 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 168.91 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 168.91 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Tolerance" "5%"
+			(at 168.91 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Dielectric" "C0G"
+			(at 168.91 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Manufacturer" "muRata"
+			(at 168.91 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM1885C1H472JA01D"
+			(at 168.91 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C85980"
+			(at 168.91 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C85980.html"
+			(at 168.91 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9a718174-961d-4e7d-833c-89884b1bc5e8")
+		)
+		(pin "2"
+			(uuid "59c86841-bf0f-4559-9aee-5fe8b6515f0d")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
+					(reference "C67")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 36.83 100.33 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c558ff77-08a5-5b0d-ae74-73b9d0abea67")
+		(property "Reference" "#PWR0703"
+			(at 36.83 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 36.83 95.377 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 36.83 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 36.83 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 36.83 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ace7997a-64ff-5fc3-a7e4-d27bfa35cf06")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
+					(reference "#PWR0703")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "rvlib:TPS259470ARPWR")
+		(at 135.89 120.65 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cbcc6dd5-9ef0-457a-81f8-bdad2e59fd27")
+		(property "Reference" "U5"
+			(at 135.89 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.17 1.17)
+				)
+			)
+		)
+		(property "Value" "TPS259470ARPWR"
+			(at 135.89 107.061 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.17 1.17)
+				)
+			)
+		)
+		(property "Footprint" "rvlib:TI_RPW0010A"
+			(at 135.89 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps25947.pdf"
+			(at 135.89 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 135.89 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPS259470ARPWR"
+			(at 135.89 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TI"
+			(at 135.89 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C3662799"
+			(at 135.89 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C3662799.html"
+			(at 135.89 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "996d6dd1-982e-4b56-84db-75ea92306997")
+		)
+		(pin "1"
+			(uuid "bf859723-ed66-4dc1-bc89-ab3de34aaa86")
+		)
+		(pin "2"
+			(uuid "aec72d49-59ef-4722-9e37-818ba99a288f")
+		)
+		(pin "8"
+			(uuid "80c1e697-07ce-4df2-854c-00199b4af3b7")
+		)
+		(pin "6"
+			(uuid "33fc9b43-9ac6-4aa9-a414-f536298da6ae")
+		)
+		(pin "7"
+			(uuid "485ca270-37e7-401b-82a9-3435fc1b3023")
+		)
+		(pin "9"
+			(uuid "9aa71427-2578-4845-95f0-a12978be8b95")
+		)
+		(pin "10"
+			(uuid "53b0083c-7567-4ef5-9771-c1fcf2719f44")
+		)
+		(pin "3"
+			(uuid "5d4a9232-1e83-48d6-80c9-ff4f626718bd")
+		)
+		(pin "4"
+			(uuid "0af8bab6-971f-41a8-a790-71a5cc0f9774")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
+					(reference "U5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 49.53 110.49 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cbf9c07c-b911-4aa4-9eae-c068a3fe5be1")
+		(property "Reference" "R42"
+			(at 53.34 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.17 1.17)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10K"
+			(at 53.34 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.17 1.17)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 49.53 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C473048"
+			(at 49.53 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 49.53 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 49.53 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 49.53 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0201WMF1002TEE"
+			(at 49.53 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C473048"
+			(at 49.53 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C473048.html"
+			(at 49.53 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "50mW"
+			(at 49.53 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 49.53 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "13860782-fca2-4130-8a7d-177100b10191")
+		)
+		(pin "2"
+			(uuid "0624c464-2900-43fc-9b22-511ef410a089")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
+					(reference "R42")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 204.47 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "daea47ee-6c13-4872-96e9-984bcf8864f2")
+		(property "Reference" "C57"
+			(at 208.28 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.17 1.17)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7uF"
+			(at 208.28 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.17 1.17)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 204.47 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307467"
+			(at 204.47 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 204.47 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 204.47 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "CL10A475KL8NRNC"
+			(at 204.47 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC Part" "C307467"
+			(at 204.47 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C307467.html"
+			(at 204.47 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Voltage" "35V"
+			(at 204.47 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 204.47 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Dielectric" "X5R"
+			(at 204.47 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "0552780d-21a9-5642-aa60-1ffc3e3f606d")
+		)
+		(pin "2"
+			(uuid "17ce9ed1-db93-5223-8b57-201caf7d179e")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
+					(reference "C57")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 36.83 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f306c31f-efa5-4837-b976-3ba7f0e2846d")
+		(property "Reference" "C66"
+			(at 40.64 107.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.17 1.17)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7uF"
+			(at 40.64 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.17 1.17)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 36.83 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307467"
+			(at 36.83 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 36.83 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "35V"
+			(at 36.83 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 36.83 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Dielectric" "X5R"
+			(at 36.83 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 36.83 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10A475KL8NRNC"
+			(at 36.83 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C307467"
+			(at 36.83 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C307467.html"
+			(at 36.83 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8bd3ee5b-6fd8-4d7e-886f-a3e6abfdc556")
+		)
+		(pin "2"
+			(uuid "d97f2c92-73c3-4f88-93d1-f8d6b5444f24")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
+					(reference "C66")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "rvlib:TPD4E05U06DQAR_C138714")
 		(at 135.89 49.53 0)
@@ -1597,17 +6982,9 @@
 			)
 		)
 	)
-	(wire (pts (xy 125.73 44.45) (xy 115.57 44.45)) (stroke (width 0) (type default)) (uuid "5d4684c2-8f4f-48cd-ab9e-48e7f0943e4b"))
-	(global_label "USB_CONN_P" (shape bidirectional) (at 115.57 44.45 180) (effects (font (size 1 1)) (justify right)) (uuid "25617129-8894-4bd4-ba13-bab6e53eecd8"))
-	(wire (pts (xy 125.73 46.99) (xy 115.57 46.99)) (stroke (width 0) (type default)) (uuid "9c648760-9a10-41c6-8f08-c83fb2aad142"))
-	(global_label "USB_CONN_N" (shape bidirectional) (at 115.57 46.99 180) (effects (font (size 1 1)) (justify right)) (uuid "de647a1a-21b2-4c98-a0ae-eb2b704415a3"))
-	(wire (pts (xy 125.73 49.53) (xy 115.57 49.53)) (stroke (width 0) (type default)) (uuid "54a22372-fed6-4613-a162-52d9598cba71"))
-	(no_connect (at 125.73 52.07) (uuid "53748ce8-6e3b-423c-a024-8db7beb7ad85"))
-	(no_connect (at 125.73 54.61) (uuid "cf20127d-6f6c-48d4-b168-c1533d31ce46"))
-	(wire (pts (xy 146.05 49.53) (xy 156.21 49.53)) (stroke (width 0) (type default)) (uuid "52c9c765-1f3c-4c58-b4bd-702c55eaba91"))
 	(symbol
-		(lib_id "Diode:SMF6V5A")
-		(at 195.58 49.53 270)
+		(lib_id "power:VCC")
+		(at 255.27 113.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1615,195 +6992,30 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "5a5fca75-c0fe-4a1b-ba01-335024734bcb")
-		(property "Reference" "D2"
-			(at 204.47 48.26 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Value" "SMF6.5A"
-			(at 204.47 50.8 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SMF"
-			(at 195.58 49.53 0)
+		(uuid "f9d93643-8ecf-50ef-9a44-740630407e8e")
+		(property "Reference" "#PWR0710"
+			(at 255.27 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.15 1.15)
+					(size 1 1)
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C720056.pdf"
-			(at 195.58 49.53 0)
-			(hide yes)
+		(property "Value" "VSYS_5V"
+			(at 255.27 108.077 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.15 1.15)
+					(size 1.12 1.12)
 				)
 			)
 		)
-		(property "Description" "200W unidirectional TVS diode, 6.5Vrwm, 11.2Vc max, SOD-123FL (SMF)"
-			(at 195.58 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Littelfuse"
-			(at 195.58 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "MPN" "SMF6.5A"
-			(at 195.58 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "LCSC Part" "C720056"
-			(at 195.58 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C720056.html"
-			(at 195.58 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.15 1.15)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ec461c87-455d-462d-9499-f6beb086a671")
-		)
-		(pin "2"
-			(uuid "95cf145c-0af7-4a1b-9cab-9e298be0a772")
-		)
-		(instances
-			(project "rvcam"
-				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
-					(reference "D2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(text "USB data protection and damping" (exclude_from_sim no) (at 102.87 25.4 0) (effects (font (size 1.8 1.8)) (justify left)) (uuid "2bd3090f-ded9-4727-a922-729f6e398218"))
-	(rectangle (start 15.24 19.05) (end 93.98 82.55)
-		(stroke (width 0.25) (type dot) (color 100 120 140 1)) (fill (type none)) (uuid "20b90664-dcfe-527e-9c4e-dcc2110772a7"))
-	(rectangle (start 96.52 19.05) (end 173.99 82.55)
-		(stroke (width 0.25) (type dot) (color 100 120 140 1)) (fill (type none)) (uuid "190201a5-5123-5252-a374-853f2fdc42ff"))
-	(rectangle (start 176.53 19.05) (end 264.16 82.55)
-		(stroke (width 0.25) (type dot) (color 100 120 140 1)) (fill (type none)) (uuid "f99a31da-ada2-53d9-95b7-4afa5a7642ad"))
-	(text "VBUS surge clamp" (exclude_from_sim no) (at 181.61 25.4 0) (effects (font (size 1.8 1.8)) (justify left)) (uuid "e1dd6199-0cdb-5bbb-9202-db1aa2fb3e51"))
-	(text "J1.MP solder tabs are electrically isolated. Pin 4 is GND." (exclude_from_sim no) (at 20.32 77.47 0) (effects (font (size 1.12 1.12)) (justify left)) (uuid "26b9758d-a6cb-5afd-a9ce-69a8e512e277"))
-	(symbol (lib_id "Device:R") (at 134.62 64.77 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "9b843d28-0d53-5ecc-85d1-9e599b240c86")
-		(property "Reference" "R62" (at 134.62 61.77 90) (effects (font (size 1 1))))
-		(property "Value" "2.2R" (at 134.62 67.77 90) (effects (font (size 1 1))))
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric" (at 134.62 64.77 90) (hide yes) (effects (font (size 1 1))))
-		(property "Manufacturer" "UNI-ROYAL" (at 134.62 64.77 90) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "0201WMF220KTEE" (at 134.62 64.77 90) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC Part" "C473517" (at 134.62 64.77 90) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C473517.html" (at 134.62 64.77 90) (hide yes) (effects (font (size 1 1))))
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C473517" (at 134.62 64.77 90) (hide yes) (effects (font (size 1 1))))
-		(property "Power" "50mW" (at 134.62 64.77 90) (hide yes) (effects (font (size 1 1))))
-		(property "Voltage" "25V" (at 134.62 64.77 90) (hide yes) (effects (font (size 1 1))))
-		(property "Tolerance" "1%" (at 134.62 64.77 90) (hide yes) (effects (font (size 1 1))))
-		(pin "1" (uuid "e713e38e-d059-5c5f-90c0-35dcc68e23b3"))
-		(pin "2" (uuid "bb7068e6-6201-53c1-8fab-08d6f3577ea6"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2" (reference "R62") (unit 1))))
-	)
-	(global_label "USB_CONN_P" (shape bidirectional) (at 115.57 64.77 180) (effects (font (size 1 1)) (justify right)) (uuid "659d335d-eadd-5388-a181-44def3587239"))
-	(wire (pts (xy 115.57 64.77) (xy 130.81 64.77)) (stroke (width 0) (type default)) (uuid "7c51a7e4-52a6-59dd-9b02-0b61802d7a97"))
-	(wire (pts (xy 138.43 64.77) (xy 152.4 64.77)) (stroke (width 0) (type default)) (uuid "ff677a4b-cb05-5e25-b8b2-d2187dbdf617"))
-	(global_label "USB_P" (shape bidirectional) (at 152.4 64.77 0) (effects (font (size 1 1)) (justify left)) (uuid "dd48990f-5137-5116-b3ef-6d5912eb2259"))
-	(symbol (lib_id "Device:R") (at 134.62 74.93 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "585ad4c1-aa22-5299-b968-f0133a989cfa")
-		(property "Reference" "R63" (at 134.62 71.93 90) (effects (font (size 1 1))))
-		(property "Value" "2.2R" (at 134.62 77.93 90) (effects (font (size 1 1))))
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric" (at 134.62 74.93 90) (hide yes) (effects (font (size 1 1))))
-		(property "Manufacturer" "UNI-ROYAL" (at 134.62 74.93 90) (hide yes) (effects (font (size 1 1))))
-		(property "MPN" "0201WMF220KTEE" (at 134.62 74.93 90) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC Part" "C473517" (at 134.62 74.93 90) (hide yes) (effects (font (size 1 1))))
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C473517.html" (at 134.62 74.93 90) (hide yes) (effects (font (size 1 1))))
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C473517" (at 134.62 74.93 90) (hide yes) (effects (font (size 1 1))))
-		(property "Power" "50mW" (at 134.62 74.93 90) (hide yes) (effects (font (size 1 1))))
-		(property "Voltage" "25V" (at 134.62 74.93 90) (hide yes) (effects (font (size 1 1))))
-		(property "Tolerance" "1%" (at 134.62 74.93 90) (hide yes) (effects (font (size 1 1))))
-		(pin "1" (uuid "a3262fe7-530d-564b-83c3-fb9820724fa8"))
-		(pin "2" (uuid "407065a6-098c-5f4d-a894-84d8a3bfee57"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2" (reference "R63") (unit 1))))
-	)
-	(global_label "USB_CONN_N" (shape bidirectional) (at 115.57 74.93 180) (effects (font (size 1 1)) (justify right)) (uuid "898402b6-7173-598d-9d55-2786e06a8833"))
-	(wire (pts (xy 115.57 74.93) (xy 130.81 74.93)) (stroke (width 0) (type default)) (uuid "8ce50f9c-c878-5dad-b5b9-564ae0bfff7f"))
-	(wire (pts (xy 138.43 74.93) (xy 152.4 74.93)) (stroke (width 0) (type default)) (uuid "97913b56-a267-580b-9335-0d0d688657a7"))
-	(global_label "USB_N" (shape bidirectional) (at 152.4 74.93 0) (effects (font (size 1 1)) (justify left)) (uuid "da5f863c-26c4-5d38-89df-266f061983aa"))
-	(symbol (lib_id "power:VCC") (at 195.58 38.1 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "6f6c8bdf-7e7b-5024-86e9-54448b5824f6")
-		(property "Reference" "#PWR0701" (at 195.58 38.1 0) (hide yes) (effects (font (size 1 1))))
-		(property "Value" "VBUS" (at 195.58 33.147 0) (effects (font (size 1.12 1.12))))
-		(pin "1" (uuid "54799df3-c05d-598a-997c-a3c3340678e8"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2" (reference "#PWR0701") (unit 1))))
-	)
-	(wire (pts (xy 195.58 38.1) (xy 195.58 41.91)) (stroke (width 0) (type default)) (uuid "19c2a460-d8c1-5afc-87ad-57da5e5bb13d"))
-	(wire (pts (xy 195.58 41.91) (xy 195.58 45.72)) (stroke (width 0) (type default)) (uuid "e9fb72ed-91fb-59a1-8e98-f82899362655"))
-	(wire (pts (xy 195.58 41.91) (xy 226.06 41.91)) (stroke (width 0) (type default)) (uuid "3fe585b1-35e7-5c7b-8d19-08952deebbcd"))
-	(wire (pts (xy 226.06 41.91) (xy 226.06 38.1)) (stroke (width 0) (type default)) (uuid "9d339cda-c559-51c2-97e3-daee95a0723a"))
-	(junction (at 195.58 41.91) (diameter 0) (color 0 0 0 0) (uuid "bb9210fc-a5e4-5968-9890-8664d8128015"))
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 226.06 38.1 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "28422d01-c9e4-4705-bbf6-3ee428f37a2b")
-		(property "Reference" "#FLG0101" (at 226.06 38.1 0) (hide yes) (effects (font (size 1 1))))
-		(property "Value" "PWR_FLAG" (at 226.06 31.75 0) (effects (font (size 1.17 1.17))))
 		(property "Footprint" ""
-			(at 226.06 38.1 0)
-			(hide yes)
+			(at 255.27 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1813,8 +7025,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 226.06 38.1 0)
-			(hide yes)
+			(at 255.27 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1823,78 +7034,8 @@
 				)
 			)
 		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 226.06 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "44e02afd-4a76-4732-8ff2-9141ed53e744")
-		)
-		(instances
-			(project "rvcam"
-				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
-					(reference "#FLG0101")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire (pts (xy 195.58 53.34) (xy 195.58 59.69)) (stroke (width 0) (type default)) (uuid "ba70cdca-65f7-53c7-ad7f-8f47eb702b51"))
-	(wire (pts (xy 195.58 59.69) (xy 195.58 63.5)) (stroke (width 0) (type default)) (uuid "04c6841a-02b3-5047-83ac-906a69349e57"))
-	(wire (pts (xy 195.58 59.69) (xy 226.06 59.69)) (stroke (width 0) (type default)) (uuid "f01a7372-7b84-5cad-b2a9-102f1e83408f"))
-	(wire (pts (xy 226.06 59.69) (xy 226.06 55.88)) (stroke (width 0) (type default)) (uuid "99524547-613c-5e91-b673-4afb2d57d6e5"))
-	(junction (at 195.58 59.69) (diameter 0) (color 0 0 0 0) (uuid "0cfe6e56-edb5-5a56-a108-f582105bcbc5"))
-	(symbol (lib_id "power:GND") (at 195.58 63.5 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "2d8a0e8c-06cd-52ad-b19e-d684f8766e17")
-		(property "Reference" "#PWR0702" (at 195.58 63.5 0) (hide yes) (effects (font (size 1 1))))
-		(property "Value" "GND" (at 195.58 67.818 0) (hide yes) (effects (font (size 1.12 1.12))))
-		(pin "1" (uuid "2b42422e-9efe-5863-8619-d0eaa98a080b"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2" (reference "#PWR0702") (unit 1))))
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 226.06 55.88 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5c4257ba-3b74-49fe-9013-c72de9077460")
-		(property "Reference" "#FLG0102" (at 226.06 55.88 0) (hide yes) (effects (font (size 1 1))))
-		(property "Value" "PWR_FLAG" (at 226.06 49.53 0) (effects (font (size 1.17 1.17))))
-		(property "Footprint" ""
-			(at 226.06 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 226.06 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 226.06 55.88 0)
-			(hide yes)
+		(property "Description" ""
+			(at 255.27 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1904,785 +7045,17 @@
 			)
 		)
 		(pin "1"
-			(uuid "77fba5b2-2566-4686-8bf1-94723eb77a3f")
+			(uuid "0d1f1e58-5d63-52d5-a5cb-690d80480238")
 		)
 		(instances
 			(project "rvcam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
-					(reference "#FLG0102")
+					(reference "#PWR0710")
 					(unit 1)
 				)
 			)
 		)
 	)
-	(text "6.5 V standoff   /   11.2 V pulse clamp" (at 184.15 73.66 0) (effects (font (size 1.1 1.1)) (justify left)) (uuid "a8992fde-062e-51b5-9761-fc025c49cf0f"))
-	(text "USB input protection and controlled 5 V supply" (at 20.32 91.44 0) (effects (font (size 1.7 1.7) (bold yes)) (justify left)) (uuid "2d1738d3-0dd6-5061-8bd0-56d8da12cde6"))
-	(symbol
-		(lib_id "rvlib:TPS259470ARPWR") (at 135.89 120.65 0) (unit 1) (body_style 1) (in_bom yes) (on_board yes) (dnp no) (uuid "cbcc6dd5-9ef0-457a-81f8-bdad2e59fd27")
-		(property "Reference" "U5" (at 135.89 104.14 0) (effects (font (size 1.17 1.17))))
-		(property "Value" "TPS259470ARPWR" (at 135.89 107.061 0) (effects (font (size 1.17 1.17))))
-		(property "Footprint" "rvlib:TI_RPW0010A" (at 135.89 120.65 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MPN" "TPS259470ARPWR" (at 135.89 120.65 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "TI" (at 135.89 120.65 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps25947.pdf" (at 135.89 120.65 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "LCSC Part" "C3662799" (at 135.89 120.65 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C3662799.html" (at 135.89 120.65 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(pin "5" (uuid "996d6dd1-982e-4b56-84db-75ea92306997"))
-		(pin "1" (uuid "bf859723-ed66-4dc1-bc89-ab3de34aaa86"))
-		(pin "2" (uuid "aec72d49-59ef-4722-9e37-818ba99a288f"))
-		(pin "8" (uuid "80c1e697-07ce-4df2-854c-00199b4af3b7"))
-		(pin "6" (uuid "33fc9b43-9ac6-4aa9-a414-f536298da6ae"))
-		(pin "7" (uuid "485ca270-37e7-401b-82a9-3435fc1b3023"))
-		(pin "9" (uuid "9aa71427-2578-4845-95f0-a12978be8b95"))
-		(pin "10" (uuid "53b0083c-7567-4ef5-9771-c1fcf2719f44"))
-		(pin "3" (uuid "5d4a9232-1e83-48d6-80c9-ff4f626718bd"))
-		(pin "4" (uuid "0af8bab6-971f-41a8-a790-71a5cc0f9774"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2" (reference "U5") (unit 1))))
-	)
-	(symbol (lib_id "power:VCC") (at 30.48 101.6 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "c558ff77-08a5-5b0d-ae74-73b9d0abea67")
-		(property "Reference" "#PWR0703" (at 30.48 101.6 0) (hide yes) (effects (font (size 1 1))))
-		(property "Value" "VBUS" (at 30.48 96.647 0) (effects (font (size 1.12 1.12))))
-		(pin "1" (uuid "ace7997a-64ff-5fc3-a7e4-d27bfa35cf06"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2" (reference "#PWR0703") (unit 1))))
-	)
-	(wire (pts (xy 30.48 101.6) (xy 36.83 101.6)) (stroke (width 0) (type default)) (uuid "04e655de-061a-586a-9f23-9aa4cb6592a7"))
-	(wire (pts (xy 36.83 101.6) (xy 64.77 101.6)) (stroke (width 0) (type default)) (uuid "68d27032-8216-511c-9a82-a0a0cdfc3d72"))
-	(wire (pts (xy 64.77 101.6) (xy 115.57 101.6)) (stroke (width 0) (type default)) (uuid "f2c58df5-0b2e-517d-8aa8-2e0f6ef09375"))
-	(wire (pts (xy 115.57 101.6) (xy 115.57 113.03)) (stroke (width 0) (type default)) (uuid "75bc2212-f122-5129-a93e-0e7170ecb381"))
-	(wire (pts (xy 115.57 113.03) (xy 123.19 113.03)) (stroke (width 0) (type default)) (uuid "c181963c-c581-5343-b930-4f83c66fa700"))
-	(symbol
-		(lib_id "Device:C")
-		(at 36.83 109.22 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f306c31f-efa5-4837-b976-3ba7f0e2846d")
-		(property "Reference" "C66" (at 40.64 107.95 0) (effects (font (size 1.17 1.17)) (justify left)))
-		(property "Value" "4.7uF" (at 40.64 110.49 0) (effects (font (size 1.17 1.17)) (justify left)))
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 36.83 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307467"
-			(at 36.83 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 36.83 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "35V"
-			(at 36.83 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Tolerance" "10%"
-			(at 36.83 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Dielectric" "X5R"
-			(at 36.83 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 36.83 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL10A475KL8NRNC"
-			(at 36.83 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C307467"
-			(at 36.83 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C307467.html"
-			(at 36.83 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8bd3ee5b-6fd8-4d7e-886f-a3e6abfdc556")
-		)
-		(pin "2"
-			(uuid "d97f2c92-73c3-4f88-93d1-f8d6b5444f24")
-		)
-		(instances
-			(project "rvcam"
-				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
-					(reference "C66")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire (pts (xy 36.83 101.6) (xy 36.83 105.41)) (stroke (width 0) (type default)) (uuid "75b6749a-4b0f-5c30-92e6-ef4fd74502dd"))
-	(wire (pts (xy 36.83 113.03) (xy 36.83 115.57)) (stroke (width 0) (type default)) (uuid "6ea65339-79c1-54b9-9530-c917e1800b07"))
-	(symbol (lib_id "power:GND") (at 36.83 115.57 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "8b6cbfef-2e84-57e0-bf3f-2d62d359abc9")
-		(property "Reference" "#PWR0704" (at 36.83 115.57 0) (hide yes) (effects (font (size 1 1))))
-		(property "Value" "GND" (at 36.83 119.888 0) (hide yes) (effects (font (size 1.12 1.12))))
-		(pin "1" (uuid "e078eacd-e344-5929-9329-6fb8c385178c"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2" (reference "#PWR0704") (unit 1))))
-	)
-	(junction (at 36.83 101.6) (diameter 0) (color 0 0 0 0) (uuid "bfa542d8-f9e5-52e0-a744-61e8eb68386f"))
-	(symbol
-		(lib_id "Device:R")
-		(at 64.77 109.22 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "cbf9c07c-b911-4aa4-9eae-c068a3fe5be1")
-		(property "Reference" "R42" (at 68.58 107.95 0) (effects (font (size 1.17 1.17)) (justify left)))
-		(property "Value" "10K" (at 68.58 110.49 0) (effects (font (size 1.17 1.17)) (justify left)))
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
-			(at 64.77 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C473048"
-			(at 64.77 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 64.77 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "1%"
-			(at 64.77 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at 64.77 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0201WMF1002TEE"
-			(at 64.77 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C473048"
-			(at 64.77 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C473048.html"
-			(at 64.77 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Power" "50mW"
-			(at 64.77 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "25V"
-			(at 64.77 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "13860782-fca2-4130-8a7d-177100b10191")
-		)
-		(pin "2"
-			(uuid "0624c464-2900-43fc-9b22-511ef410a089")
-		)
-		(instances
-			(project "rvcam"
-				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
-					(reference "R42")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire (pts (xy 64.77 101.6) (xy 64.77 105.41)) (stroke (width 0) (type default)) (uuid "5334a173-e0b1-5d74-aec5-545b81ce9a53"))
-	(junction (at 64.77 101.6) (diameter 0) (color 0 0 0 0) (uuid "022bae0e-6050-5e2c-8e1b-de3458252bc5"))
-	(wire (pts (xy 64.77 113.03) (xy 64.77 118.11)) (stroke (width 0) (type default)) (uuid "88decbb6-709e-5c76-968a-62eb4871c61c"))
-	(wire (pts (xy 49.53 118.11) (xy 64.77 118.11)) (stroke (width 0) (type default)) (uuid "81666440-b8fb-54f5-9a57-bb2dae79e7ed"))
-	(wire (pts (xy 64.77 118.11) (xy 123.19 118.11)) (stroke (width 0) (type default)) (uuid "bd6bc575-5944-5152-858d-0e23ed0a4dc3"))
-	(junction (at 64.77 118.11) (diameter 0) (color 0 0 0 0) (uuid "35b3d46b-3376-5a04-a9aa-ce2130d2b484"))
-	(label "EFUSE_EN" (at 90.17 118.11 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "282ffbcc-b952-5186-bdd1-eaeaf05405e4"))
-	(symbol
-		(lib_id "Device:R")
-		(at 64.77 127 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "36791b95-189b-4e05-85f6-a6b77ba7fdef")
-		(property "Reference" "R50" (at 68.58 125.73 0) (effects (font (size 1.17 1.17)) (justify left)))
-		(property "Value" "5.1K" (at 68.58 128.27 0) (effects (font (size 1.17 1.17)) (justify left)))
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
-			(at 64.77 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C270344"
-			(at 64.77 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 64.77 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at 64.77 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0201WMF5101TEE"
-			(at 64.77 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C270344"
-			(at 64.77 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C270344.html"
-			(at 64.77 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Power" "50mW"
-			(at 64.77 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "25V"
-			(at 64.77 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "1%"
-			(at 64.77 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2fe21415-b55f-435a-84c6-52edea4385ef")
-		)
-		(pin "2"
-			(uuid "f9a4bea2-6956-4e75-84b5-5f5491c4ee3c")
-		)
-		(instances
-			(project "rvcam"
-				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
-					(reference "R50")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire (pts (xy 64.77 118.11) (xy 64.77 123.19)) (stroke (width 0) (type default)) (uuid "7f36a603-0b50-5cd4-a7c0-95581080a2ac"))
-	(wire (pts (xy 64.77 130.81) (xy 64.77 133.35)) (stroke (width 0) (type default)) (uuid "260fd288-9ce0-5fa0-b274-6a45f86d7ad4"))
-	(symbol (lib_id "power:GND") (at 64.77 133.35 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "93adc07b-273b-5b1e-bf2c-f88c4e29682a")
-		(property "Reference" "#PWR0705" (at 64.77 133.35 0) (hide yes) (effects (font (size 1 1))))
-		(property "Value" "GND" (at 64.77 137.668 0) (hide yes) (effects (font (size 1.12 1.12))))
-		(pin "1" (uuid "e4f5805a-9c43-5326-82b8-87bf1be80493"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2" (reference "#PWR0705") (unit 1))))
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 49.53 127 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "fe7cfb27-0c71-49d4-b0e3-4ed053d07fd5")
-		(property "Reference" "C68" (at 53.34 125.73 0) (effects (font (size 1.17 1.17)) (justify left)))
-		(property "Value" "100nF" (at 53.34 128.27 0) (effects (font (size 1.17 1.17)) (justify left)))
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 49.53 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307380"
-			(at 49.53 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 49.53 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "16V"
-			(at 49.53 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Tolerance" "10%"
-			(at 49.53 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Dielectric" "X5R"
-			(at 49.53 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 49.53 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL03A104KO3NNNC"
-			(at 49.53 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C307380"
-			(at 49.53 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C307380.html"
-			(at 49.53 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9b6e98ea-c0e7-4b8b-a2c4-54ed89715ed0")
-		)
-		(pin "2"
-			(uuid "60b06333-2816-412d-ac8e-4678f035c6ce")
-		)
-		(instances
-			(project "rvcam"
-				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
-					(reference "C68")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire (pts (xy 49.53 118.11) (xy 49.53 123.19)) (stroke (width 0) (type default)) (uuid "d8233d18-f699-54d2-ae47-36279c2a2989"))
-	(wire (pts (xy 49.53 130.81) (xy 49.53 133.35)) (stroke (width 0) (type default)) (uuid "69e27f9e-f1a0-5c75-a322-babbb3050be7"))
-	(symbol (lib_id "power:GND") (at 49.53 133.35 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "7e89de74-d1f4-5bb5-8324-de065aeba9b0")
-		(property "Reference" "#PWR0706" (at 49.53 133.35 0) (hide yes) (effects (font (size 1 1))))
-		(property "Value" "GND" (at 49.53 137.668 0) (hide yes) (effects (font (size 1.12 1.12))))
-		(pin "1" (uuid "0c7c4c57-aa91-5e27-bc21-327cde7964c3"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2" (reference "#PWR0706") (unit 1))))
-	)
-	(symbol (lib_id "power:VCC") (at 83.82 133.35 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "b84ff7a2-e62e-596d-aa71-a43e0f22e339")
-		(property "Reference" "#PWR0707" (at 83.82 133.35 0) (hide yes) (effects (font (size 1 1))))
-		(property "Value" "VBUS" (at 83.82 128.397 0) (effects (font (size 1.12 1.12))))
-		(pin "1" (uuid "76073147-f1dc-5430-965b-8a609eb26f30"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2" (reference "#PWR0707") (unit 1))))
-	)
-	(wire (pts (xy 83.82 133.35) (xy 83.82 135.89)) (stroke (width 0) (type default)) (uuid "ee5da1fb-3d20-5be2-874f-25ec71375608"))
-	(wire (pts (xy 83.82 135.89) (xy 100.33 135.89)) (stroke (width 0) (type default)) (uuid "d4a9ea1c-5e31-512d-9e2e-507dd37a8e7e"))
-	(junction (at 83.82 135.89) (diameter 0) (color 0 0 0 0) (uuid "4a5c0bf9-bf61-5368-a976-fa90ae3f062e"))
-	(symbol
-		(lib_id "Device:R")
-		(at 83.82 143.51 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "74da07dc-8131-4499-9844-08a273d5dc1d")
-		(property "Reference" "R47" (at 87.63 142.24 0) (effects (font (size 1.17 1.17)) (justify left)))
-		(property "Value" "4.42k" (at 87.63 144.78 0) (effects (font (size 1.17 1.17)) (justify left)))
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 83.82 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/46d7760c582640714d605308a25a220a.pdf?productCode=C513571"
-			(at 83.82 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 83.82 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 83.82 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RT0402BRD074K42L"
-			(at 83.82 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C513571"
-			(at 83.82 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C513571.html"
-			(at 83.82 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Power" "62.5mW"
-			(at 83.82 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "50V"
-			(at 83.82 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "0.1%"
-			(at 83.82 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "992d817c-27e7-4b57-ab46-41ed4814d30a")
-		)
-		(pin "2"
-			(uuid "cefe7f04-c80c-420a-a65d-f56712081be5")
-		)
-		(instances
-			(project "rvcam"
-				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
-					(reference "R47")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire (pts (xy 83.82 135.89) (xy 83.82 139.7)) (stroke (width 0) (type default)) (uuid "d58d4657-b9a0-59f3-a967-823774c12f88"))
-	(wire (pts (xy 83.82 147.32) (xy 83.82 152.4)) (stroke (width 0) (type default)) (uuid "a889a5db-c2c0-5e6a-b2f3-35deff38418b"))
 	(symbol
 		(lib_id "Device:R")
 		(at 100.33 143.51 0)
@@ -2694,8 +7067,28 @@
 		(in_pos_files yes)
 		(dnp yes)
 		(uuid "fb95c9e2-9f3d-4923-bb06-2080da6584c8")
-		(property "Reference" "R59" (at 104.14 142.24 0) (effects (font (size 1.17 1.17)) (justify left)))
-		(property "Value" "47K-1%" (at 104.14 144.78 0) (effects (font (size 1.17 1.17)) (justify left)))
+		(property "Reference" "R59"
+			(at 104.14 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.17 1.17)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47K-1%"
+			(at 104.14 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.17 1.17)
+				)
+				(justify left)
+			)
+		)
 		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
 			(at 100.33 143.51 0)
 			(hide yes)
@@ -2821,16 +7214,9 @@
 			)
 		)
 	)
-	(wire (pts (xy 100.33 135.89) (xy 100.33 139.7)) (stroke (width 0) (type default)) (uuid "beb65fbc-7280-5803-b8e3-2acfa956d0e3"))
-	(wire (pts (xy 100.33 147.32) (xy 100.33 152.4)) (stroke (width 0) (type default)) (uuid "f6204dd5-8375-5d9c-93cd-42fc2c1b2bea"))
-	(junction (at 100.33 152.4) (diameter 0) (color 0 0 0 0) (uuid "9093d2b2-527f-5d6f-9b3f-845a1e05213d"))
-	(wire (pts (xy 83.82 152.4) (xy 100.33 152.4)) (stroke (width 0) (type default)) (uuid "60d81cd0-b32c-5ab6-93f9-28bca0ccc72b"))
-	(wire (pts (xy 100.33 152.4) (xy 115.57 152.4)) (stroke (width 0) (type default)) (uuid "a319f5a9-3664-5e20-96ed-d7773ae3210b"))
-	(wire (pts (xy 115.57 152.4) (xy 115.57 123.19)) (stroke (width 0) (type default)) (uuid "57f1faa4-d2be-53f3-8d4f-208a7f1473b3"))
-	(wire (pts (xy 115.57 123.19) (xy 123.19 123.19)) (stroke (width 0) (type default)) (uuid "4e47e813-73e4-5222-84dc-100c892bed83"))
 	(symbol
-		(lib_id "Device:R")
-		(at 100.33 161.29 0)
+		(lib_id "power:VCC")
+		(at 39.37 45.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2838,12 +7224,30 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "7cd7ed7a-1560-4a04-8841-014e92ef9ee2")
-		(property "Reference" "R48" (at 104.14 160.02 0) (effects (font (size 1.17 1.17)) (justify left)))
-		(property "Value" "1k" (at 104.14 162.56 0) (effects (font (size 1.17 1.17)) (justify left)))
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 100.33 161.29 0)
+		(uuid "fc3a90f9-5eff-54a2-af20-8ca298a34552")
+		(property "Reference" "#PWR0720"
+			(at 39.37 45.72 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 39.37 40.767 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 39.37 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2852,9 +7256,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/46d7760c582640714d605308a25a220a.pdf?productCode=C852624"
-			(at 100.33 161.29 0)
-			(hide yes)
+		(property "Datasheet" ""
+			(at 39.37 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2863,86 +7266,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
-			(at 100.33 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 100.33 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RT0402BRD071KL"
-			(at 100.33 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C852624"
-			(at 100.33 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C852624.html"
-			(at 100.33 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Power" "62.5mW"
-			(at 100.33 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "50V"
-			(at 100.33 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "0.1%"
-			(at 100.33 161.29 0)
-			(hide yes)
+		(property "Description" ""
+			(at 39.37 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2952,155 +7277,20 @@
 			)
 		)
 		(pin "1"
-			(uuid "da127741-2809-44e7-a70c-976cadf89955")
-		)
-		(pin "2"
-			(uuid "8f39e8a0-0799-4fdf-b9d0-58223766aa5e")
+			(uuid "38b04cf5-bb18-5fe5-b04d-56902fb23f38")
 		)
 		(instances
 			(project "rvcam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
-					(reference "R48")
+					(reference "#PWR0720")
 					(unit 1)
 				)
 			)
 		)
 	)
-	(wire (pts (xy 100.33 152.4) (xy 100.33 157.48)) (stroke (width 0) (type default)) (uuid "5a244fb8-a05e-5a1b-a83a-5c41a86e93ca"))
-	(wire (pts (xy 100.33 165.1) (xy 100.33 167.64)) (stroke (width 0) (type default)) (uuid "3de302c1-de47-5f38-b821-0fdd1f51fd15"))
-	(symbol (lib_id "power:GND") (at 100.33 167.64 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "5905298f-00b8-5c42-b6de-b59752a57efd")
-		(property "Reference" "#PWR0708" (at 100.33 167.64 0) (hide yes) (effects (font (size 1 1))))
-		(property "Value" "GND" (at 100.33 171.958 0) (hide yes) (effects (font (size 1.12 1.12))))
-		(pin "1" (uuid "a5eb7c9d-b8c2-5e7a-8403-0101f392ff83"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2" (reference "#PWR0708") (unit 1))))
-	)
-	(label "EFUSE_OV" (at 102.87 152.4 0) (effects (font (size 1.02 1.02)) (justify left bottom)) (uuid "ce19979e-66bb-573a-9518-3ffb8a77cb22"))
-	(wire (pts (xy 123.19 128.27) (xy 119.38 128.27)) (stroke (width 0) (type default)) (uuid "d4ff216c-72c8-5679-95a4-72ea29aa0865"))
-	(wire (pts (xy 119.38 128.27) (xy 119.38 133.35)) (stroke (width 0) (type default)) (uuid "c94a96b7-efb4-5f98-be5b-ae0733cb26c6"))
-	(symbol (lib_id "power:GND") (at 119.38 133.35 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "27e9a9e4-fbf4-506d-83a1-4e55de5b5398")
-		(property "Reference" "#PWR0709" (at 119.38 133.35 0) (hide yes) (effects (font (size 1 1))))
-		(property "Value" "GND" (at 119.38 137.668 0) (hide yes) (effects (font (size 1.12 1.12))))
-		(pin "1" (uuid "646440b1-c0d4-576e-bbdd-2e9892c1ee9b"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2" (reference "#PWR0709") (unit 1))))
-	)
-	(no_connect (at 148.59 128.27) (uuid "772c4ee1-956b-581e-9dec-85e39f7e922f"))
-	(no_connect (at 148.59 133.35) (uuid "05dc0a26-e3b2-5885-a5be-9e93521bf4de"))
-	(no_connect (at 123.19 133.35) (uuid "d81b78c7-6a2c-5aef-81b3-743e2b4d964f"))
-	(wire (pts (xy 148.59 113.03) (xy 185.42 113.03)) (stroke (width 0) (type default)) (uuid "4481298a-1fc6-5367-9ffe-89426dcb761e"))
-	(wire (pts (xy 185.42 113.03) (xy 204.47 113.03)) (stroke (width 0) (type default)) (uuid "261b8d95-09d6-527e-aa11-9d69e7f34e16"))
-	(wire (pts (xy 204.47 113.03) (xy 223.52 113.03)) (stroke (width 0) (type default)) (uuid "7be8473e-cd38-5bb8-9c55-501abde160d6"))
-	(wire (pts (xy 223.52 113.03) (xy 242.57 113.03)) (stroke (width 0) (type default)) (uuid "613b463b-0e6a-5d37-8c2b-7072870c2f59"))
-	(wire (pts (xy 242.57 113.03) (xy 255.27 113.03)) (stroke (width 0) (type default)) (uuid "5e467054-f2cc-559b-9b71-b164e67190a4"))
-	(symbol (lib_id "power:VCC") (at 255.27 113.03 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "f9d93643-8ecf-50ef-9a44-740630407e8e")
-		(property "Reference" "#PWR0710" (at 255.27 113.03 0) (hide yes) (effects (font (size 1 1))))
-		(property "Value" "VSYS_5V" (at 255.27 108.077 0) (effects (font (size 1.12 1.12))))
-		(pin "1" (uuid "0d1f1e58-5d63-52d5-a5cb-690d80480238"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2" (reference "#PWR0710") (unit 1))))
-	)
-	(symbol (lib_id "Device:C") (at 185.42 121.92 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "823dc380-4d27-4eac-a0ff-8dc8ad6ca601")
-		(property "Reference" "C38" (at 189.23 120.65 0) (effects (font (size 1.17 1.17)) (justify left)))
-		(property "Value" "4.7uF" (at 189.23 123.19 0) (effects (font (size 1.17 1.17)) (justify left)))
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 185.42 121.92 0) (hide yes) (effects (font (size 1 1)) (justify left)))
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307467" (at 185.42 121.92 0) (hide yes) (effects (font (size 1 1)) (justify left)))
-		(property "Manufacturer" "Samsung Electro-Mechanics" (at 185.42 121.92 0) (hide yes) (effects (font (size 1 1)) (justify left)))
-		(property "MPN" "CL10A475KL8NRNC" (at 185.42 121.92 0) (hide yes) (effects (font (size 1 1)) (justify left)))
-		(property "LCSC Part" "C307467" (at 185.42 121.92 0) (hide yes) (effects (font (size 1 1)) (justify left)))
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C307467.html" (at 185.42 121.92 0) (hide yes) (effects (font (size 1 1)) (justify left)))
-		(property "Voltage" "35V" (at 185.42 121.92 0) (hide yes) (effects (font (size 1 1)) (justify left)))
-		(property "Tolerance" "10%" (at 185.42 121.92 0) (hide yes) (effects (font (size 1 1)) (justify left)))
-		(property "Dielectric" "X5R" (at 185.42 121.92 0) (hide yes) (effects (font (size 1 1)) (justify left)))
-		(pin "1" (uuid "827425af-fc20-5aca-aa23-b18f90b12719"))
-		(pin "2" (uuid "8c19cd46-c0d1-540c-acee-f7fb50858745"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2" (reference "C38") (unit 1))))
-	)
-	(wire (pts (xy 185.42 113.03) (xy 185.42 118.11)) (stroke (width 0) (type default)) (uuid "333c3e87-0627-5d66-92e5-aca9c5bf4c61"))
-	(wire (pts (xy 185.42 125.73) (xy 185.42 128.27)) (stroke (width 0) (type default)) (uuid "a48ef581-b3c7-5fd3-b3c5-dfbb1332975f"))
-	(symbol (lib_id "power:GND") (at 185.42 128.27 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "58470fe6-4c3a-5c17-b164-9417e16a0009")
-		(property "Reference" "#PWR0711" (at 185.42 128.27 0) (hide yes) (effects (font (size 1 1))))
-		(property "Value" "GND" (at 185.42 132.588 0) (hide yes) (effects (font (size 1.12 1.12))))
-		(pin "1" (uuid "eb3824ef-2af2-59fb-80e1-f6bb9a4f693a"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2" (reference "#PWR0711") (unit 1))))
-	)
-	(junction (at 185.42 113.03) (diameter 0) (color 0 0 0 0) (uuid "275249e0-6052-5f3e-bf2b-92e38283f0bf"))
-	(symbol (lib_id "Device:C") (at 204.47 121.92 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "daea47ee-6c13-4872-96e9-984bcf8864f2")
-		(property "Reference" "C57" (at 208.28 120.65 0) (effects (font (size 1.17 1.17)) (justify left)))
-		(property "Value" "4.7uF" (at 208.28 123.19 0) (effects (font (size 1.17 1.17)) (justify left)))
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 204.47 121.92 0) (hide yes) (effects (font (size 1 1)) (justify left)))
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307467" (at 204.47 121.92 0) (hide yes) (effects (font (size 1 1)) (justify left)))
-		(property "Manufacturer" "Samsung Electro-Mechanics" (at 204.47 121.92 0) (hide yes) (effects (font (size 1 1)) (justify left)))
-		(property "MPN" "CL10A475KL8NRNC" (at 204.47 121.92 0) (hide yes) (effects (font (size 1 1)) (justify left)))
-		(property "LCSC Part" "C307467" (at 204.47 121.92 0) (hide yes) (effects (font (size 1 1)) (justify left)))
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C307467.html" (at 204.47 121.92 0) (hide yes) (effects (font (size 1 1)) (justify left)))
-		(property "Voltage" "35V" (at 204.47 121.92 0) (hide yes) (effects (font (size 1 1)) (justify left)))
-		(property "Tolerance" "10%" (at 204.47 121.92 0) (hide yes) (effects (font (size 1 1)) (justify left)))
-		(property "Dielectric" "X5R" (at 204.47 121.92 0) (hide yes) (effects (font (size 1 1)) (justify left)))
-		(pin "1" (uuid "0552780d-21a9-5642-aa60-1ffc3e3f606d"))
-		(pin "2" (uuid "17ce9ed1-db93-5223-8b57-201caf7d179e"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2" (reference "C57") (unit 1))))
-	)
-	(wire (pts (xy 204.47 113.03) (xy 204.47 118.11)) (stroke (width 0) (type default)) (uuid "f9732207-ad4d-5b19-b822-f13d2b0bc33a"))
-	(wire (pts (xy 204.47 125.73) (xy 204.47 128.27)) (stroke (width 0) (type default)) (uuid "18e5cd72-671e-56c0-b257-e6b5aa8c5454"))
-	(symbol (lib_id "power:GND") (at 204.47 128.27 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "b21d49c2-647f-5966-90d7-92aa5961b951")
-		(property "Reference" "#PWR0712" (at 204.47 128.27 0) (hide yes) (effects (font (size 1 1))))
-		(property "Value" "GND" (at 204.47 132.588 0) (hide yes) (effects (font (size 1.12 1.12))))
-		(pin "1" (uuid "d6e5f1c7-246f-52bb-9cf0-4114a276dda6"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2" (reference "#PWR0712") (unit 1))))
-	)
-	(junction (at 204.47 113.03) (diameter 0) (color 0 0 0 0) (uuid "03ffc544-454e-5b46-ad48-3b31c882e19e"))
-	(symbol (lib_id "Device:C") (at 223.52 121.92 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "17d8c147-dbed-46ea-943e-729601f20c9b")
-		(property "Reference" "C40" (at 227.33 120.65 0) (effects (font (size 1.17 1.17)) (justify left)))
-		(property "Value" "100nF" (at 227.33 123.19 0) (effects (font (size 1.17 1.17)) (justify left)))
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric" (at 223.52 121.92 0) (hide yes) (effects (font (size 1 1)) (justify left)))
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b6cf07d1c4a94e3bb60d5c818c0bcff8.pdf?productCode=C76939" (at 223.52 121.92 0) (hide yes) (effects (font (size 1 1)) (justify left)))
-		(property "Manufacturer" "muRata" (at 223.52 121.92 0) (hide yes) (effects (font (size 1 1)) (justify left)))
-		(property "MPN" "GRM033R61E104KE14D" (at 223.52 121.92 0) (hide yes) (effects (font (size 1 1)) (justify left)))
-		(property "LCSC Part" "C76939" (at 223.52 121.92 0) (hide yes) (effects (font (size 1 1)) (justify left)))
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C76939.html" (at 223.52 121.92 0) (hide yes) (effects (font (size 1 1)) (justify left)))
-		(property "Voltage" "25V" (at 223.52 121.92 0) (hide yes) (effects (font (size 1 1)) (justify left)))
-		(property "Tolerance" "10%" (at 223.52 121.92 0) (hide yes) (effects (font (size 1 1)) (justify left)))
-		(property "Dielectric" "X5R" (at 223.52 121.92 0) (hide yes) (effects (font (size 1 1)) (justify left)))
-		(pin "1" (uuid "17a0aec4-a543-5367-b9d2-71e7c065049a"))
-		(pin "2" (uuid "b0d7d1f9-ca75-5df2-b3cb-5fc134251c3b"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2" (reference "C40") (unit 1))))
-	)
-	(wire (pts (xy 223.52 113.03) (xy 223.52 118.11)) (stroke (width 0) (type default)) (uuid "663859d1-d3b9-5d1f-821f-48f750cd1e73"))
-	(wire (pts (xy 223.52 125.73) (xy 223.52 128.27)) (stroke (width 0) (type default)) (uuid "b671cfca-6569-55c9-a001-e95942577a7d"))
-	(symbol (lib_id "power:GND") (at 223.52 128.27 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "3bc4fc2e-94ae-5ca9-a215-b2b4128d2598")
-		(property "Reference" "#PWR0713" (at 223.52 128.27 0) (hide yes) (effects (font (size 1 1))))
-		(property "Value" "GND" (at 223.52 132.588 0) (hide yes) (effects (font (size 1.12 1.12))))
-		(pin "1" (uuid "1852d5ba-e676-543e-8cca-77854761eada"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2" (reference "#PWR0713") (unit 1))))
-	)
-	(junction (at 223.52 113.03) (diameter 0) (color 0 0 0 0) (uuid "00458fd2-48ba-51ad-8823-359d462aafac"))
-	(symbol (lib_id "Device:C") (at 242.57 121.92 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp yes) (uuid "3baeb85c-1b83-4aa8-81c6-0215656d8448")
-		(property "Reference" "C39" (at 246.38 120.65 0) (effects (font (size 1.17 1.17)) (justify left)))
-		(property "Value" "10uF" (at 246.38 123.19 0) (effects (font (size 1.17 1.17)) (justify left)))
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 242.57 121.92 0) (hide yes) (effects (font (size 1 1)) (justify left)))
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/09ea745abad3986829bc96366969cc56.pdf?productCode=C3902158" (at 242.57 121.92 0) (hide yes) (effects (font (size 1 1)) (justify left)))
-		(property "Manufacturer" "Samsung Electro-Mechanics" (at 242.57 121.92 0) (hide yes) (effects (font (size 1 1)) (justify left)))
-		(property "MPN" "CL05A106MP6NUN8" (at 242.57 121.92 0) (hide yes) (effects (font (size 1 1)) (justify left)))
-		(property "LCSC Part" "C3902158" (at 242.57 121.92 0) (hide yes) (effects (font (size 1 1)) (justify left)))
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C3902158.html" (at 242.57 121.92 0) (hide yes) (effects (font (size 1 1)) (justify left)))
-		(property "Voltage" "10V" (at 242.57 121.92 0) (hide yes) (effects (font (size 1 1)) (justify left)))
-		(property "Tolerance" "20%" (at 242.57 121.92 0) (hide yes) (effects (font (size 1 1)) (justify left)))
-		(property "Dielectric" "X5R" (at 242.57 121.92 0) (hide yes) (effects (font (size 1 1)) (justify left)))
-		(pin "1" (uuid "d2fb6620-118c-59bb-b7ba-77de27ace321"))
-		(pin "2" (uuid "237cc0a8-4689-582d-86ea-bd5c664ce2d2"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2" (reference "C39") (unit 1))))
-	)
-	(wire (pts (xy 242.57 113.03) (xy 242.57 118.11)) (stroke (width 0) (type default)) (uuid "aab5388f-15b4-5844-a6a4-d2a64ec2efec"))
-	(wire (pts (xy 242.57 125.73) (xy 242.57 128.27)) (stroke (width 0) (type default)) (uuid "3372c535-92db-5f86-9a1e-d706c77533d1"))
-	(symbol (lib_id "power:GND") (at 242.57 128.27 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "6571598f-381d-5524-bf55-19f238fda176")
-		(property "Reference" "#PWR0714" (at 242.57 128.27 0) (hide yes) (effects (font (size 1 1))))
-		(property "Value" "GND" (at 242.57 132.588 0) (hide yes) (effects (font (size 1.12 1.12))))
-		(pin "1" (uuid "279574e3-2bf4-58ee-b11c-161d1437f7be"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2" (reference "#PWR0714") (unit 1))))
-	)
-	(junction (at 242.57 113.03) (diameter 0) (color 0 0 0 0) (uuid "c2e9a360-0152-5b5e-b9ca-18bd45e376e4"))
-	(wire (pts (xy 148.59 118.11) (xy 168.91 118.11)) (stroke (width 0) (type default)) (uuid "c1fbdeee-bd55-551f-a73f-52c4589f4487"))
 	(symbol
 		(lib_id "Device:C")
-		(at 168.91 128.27 0)
+		(at 49.53 127 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3108,11 +7298,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "c186280f-b09f-4ed3-8511-85cbadd25c7e")
-		(property "Reference" "C67" (at 172.72 127 0) (effects (font (size 1.17 1.17)) (justify left)))
-		(property "Value" "4.7nF" (at 172.72 129.54 0) (effects (font (size 1.17 1.17)) (justify left)))
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 168.91 128.27 0)
+		(uuid "fe7cfb27-0c71-49d4-b0e3-4ed053d07fd5")
+		(property "Reference" "C68"
+			(at 53.34 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.17 1.17)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 53.34 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.17 1.17)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+			(at 49.53 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3122,8 +7332,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/a4d1e2744bd5d44ba57842651a3fd598.pdf?productCode=C85980"
-			(at 168.91 128.27 0)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C307380"
+			(at 49.53 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3134,7 +7344,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 168.91 128.27 0)
+			(at 49.53 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3144,8 +7354,8 @@
 				)
 			)
 		)
-		(property "Voltage" "50V"
-			(at 168.91 128.27 0)
+		(property "Voltage" "16V"
+			(at 49.53 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3155,8 +7365,8 @@
 				)
 			)
 		)
-		(property "Tolerance" "5%"
-			(at 168.91 128.27 0)
+		(property "Tolerance" "10%"
+			(at 49.53 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3166,8 +7376,8 @@
 				)
 			)
 		)
-		(property "Dielectric" "C0G"
-			(at 168.91 128.27 0)
+		(property "Dielectric" "X5R"
+			(at 49.53 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3177,8 +7387,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "muRata"
-			(at 168.91 128.27 0)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 49.53 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3188,8 +7398,8 @@
 				)
 			)
 		)
-		(property "MPN" "GRM1885C1H472JA01D"
-			(at 168.91 128.27 0)
+		(property "MPN" "CL03A104KO3NNNC"
+			(at 49.53 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3199,8 +7409,8 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C85980"
-			(at 168.91 128.27 0)
+		(property "LCSC Part" "C307380"
+			(at 49.53 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3210,8 +7420,8 @@
 				)
 			)
 		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C85980.html"
-			(at 168.91 128.27 0)
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C307380.html"
+			(at 49.53 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3222,207 +7432,18 @@
 			)
 		)
 		(pin "1"
-			(uuid "9a718174-961d-4e7d-833c-89884b1bc5e8")
+			(uuid "9b6e98ea-c0e7-4b8b-a2c4-54ed89715ed0")
 		)
 		(pin "2"
-			(uuid "59c86841-bf0f-4559-9aee-5fe8b6515f0d")
+			(uuid "60b06333-2816-412d-ac8e-4678f035c6ce")
 		)
 		(instances
 			(project "rvcam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
-					(reference "C67")
+					(reference "C68")
 					(unit 1)
 				)
 			)
 		)
-	)
-	(wire (pts (xy 168.91 118.11) (xy 168.91 124.46)) (stroke (width 0) (type default)) (uuid "b6dee08d-6454-5767-bfe5-e1809d98a716"))
-	(wire (pts (xy 168.91 132.08) (xy 168.91 134.62)) (stroke (width 0) (type default)) (uuid "bb0a8e8d-7f81-55b3-9626-3b76bcfa0424"))
-	(symbol (lib_id "power:GND") (at 168.91 134.62 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "aac36605-a31c-5800-b156-23e317327db8")
-		(property "Reference" "#PWR0715" (at 168.91 134.62 0) (hide yes) (effects (font (size 1 1))))
-		(property "Value" "GND" (at 168.91 138.938 0) (hide yes) (effects (font (size 1.12 1.12))))
-		(pin "1" (uuid "7560abbb-4043-5456-a3b4-f938ac9e3a6c"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2" (reference "#PWR0715") (unit 1))))
-	)
-	(wire (pts (xy 148.59 123.19) (xy 154.94 123.19)) (stroke (width 0) (type default)) (uuid "7e95a5db-2f64-5084-b324-c3468469d1e3"))
-	(symbol
-		(lib_id "Device:R")
-		(at 154.94 132.08 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a97d13d5-8842-4853-88a6-3f6e91767847")
-		(property "Reference" "R49" (at 158.75 130.81 0) (effects (font (size 1.17 1.17)) (justify left)))
-		(property "Value" "5.1K" (at 158.75 133.35 0) (effects (font (size 1.17 1.17)) (justify left)))
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
-			(at 154.94 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C270344"
-			(at 154.94 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 154.94 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at 154.94 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0201WMF5101TEE"
-			(at 154.94 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C270344"
-			(at 154.94 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C270344.html"
-			(at 154.94 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Power" "50mW"
-			(at 154.94 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "25V"
-			(at 154.94 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "1%"
-			(at 154.94 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0cbbc5a1-9a3c-4919-8f96-97ecd43a7c2d")
-		)
-		(pin "2"
-			(uuid "dfa6b6b4-df6e-48fd-8e06-2866e4b2122e")
-		)
-		(instances
-			(project "rvcam"
-				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2"
-					(reference "R49")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire (pts (xy 154.94 123.19) (xy 154.94 128.27)) (stroke (width 0) (type default)) (uuid "1e9bd4a9-31ad-5a2e-af16-bd36ec8999dc"))
-	(wire (pts (xy 154.94 135.89) (xy 154.94 138.43)) (stroke (width 0) (type default)) (uuid "fed8730e-f789-503b-a73b-cdb13f6c0f65"))
-	(symbol (lib_id "power:GND") (at 154.94 138.43 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "a147296c-321a-5667-8921-4c6c24eb9246")
-		(property "Reference" "#PWR0716" (at 154.94 138.43 0) (hide yes) (effects (font (size 1 1))))
-		(property "Value" "GND" (at 154.94 142.748 0) (hide yes) (effects (font (size 1.12 1.12))))
-		(pin "1" (uuid "f75d77e8-93eb-5f1e-80ba-7223e67722af"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2" (reference "#PWR0716") (unit 1))))
-	)
-	(text "R59 DNP" (at 30.48 144.78 0) (effects (font (size 1.2 1.2) (bold yes)) (justify left)) (uuid "7693ceb7-703c-5844-994a-2df7cc900d52"))
-	(text "Overvoltage trip 6.50 V typ." (at 30.48 149.86 0) (effects (font (size 1.15 1.15)) (justify left)) (uuid "c79d27ad-3f8f-5d01-b1dc-560412684e26"))
-	(text "Reconnect 5.91 V typ." (at 30.48 153.67 0) (effects (font (size 1.15 1.15)) (justify left)) (uuid "b7b8a774-d7bb-5ef2-a502-bcb3178f4e06"))
-	(text "0.65 A typical current limit" (at 162.56 148.59 0) (effects (font (size 1.15 1.15)) (justify left)) (uuid "f5b60f3a-00b1-5215-8bf4-61524ad2fc40"))
-	(text "0.426 V/ms typical cold-start ramp" (at 162.56 153.67 0) (effects (font (size 1.15 1.15)) (justify left)) (uuid "d6bb174c-fe35-50f7-b2f0-f7f191b6894a"))
-	(text "OVLO recovery charges the output in current limit." (at 162.56 158.75 0) (effects (font (size 1.15 1.15)) (justify left)) (uuid "fe1121f2-6ac8-5d05-ba61-bdd12e8eda14"))
-	(text "ITIMER open selects minimum blanking." (at 162.56 163.83 0) (effects (font (size 1.15 1.15)) (justify left)) (uuid "aeb4e947-5cc9-5003-ae78-b4f33d3c70d5"))
-	(wire (pts (xy 156.21 49.53) (xy 156.21 50.8)) (stroke (width 0) (type default)) (uuid "34203060-b9ba-561e-a67f-4b1911e5a939"))
-	(symbol (lib_id "power:GND") (at 156.21 50.8 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "a04fe009-3abd-5f51-8f95-a52034f182b1")
-		(property "Reference" "#PWR0717" (at 156.21 50.8 0) (hide yes) (effects (font (size 1 1))))
-		(property "Value" "GND" (at 156.21 55.118 0) (hide yes) (effects (font (size 1.12 1.12))))
-		(pin "1" (uuid "7ffe9c58-0e1c-5405-94c9-fc28cc664c9a"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2" (reference "#PWR0717") (unit 1))))
-	)
-	(wire (pts (xy 115.57 49.53) (xy 115.57 50.8)) (stroke (width 0) (type default)) (uuid "534dadd8-c045-50df-be30-424ad377ca01"))
-	(symbol (lib_id "power:GND") (at 115.57 50.8 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "16db81c7-6c77-51f7-9617-52ee1f673be8")
-		(property "Reference" "#PWR0718" (at 115.57 50.8 0) (hide yes) (effects (font (size 1 1))))
-		(property "Value" "GND" (at 115.57 55.118 0) (hide yes) (effects (font (size 1.12 1.12))))
-		(pin "1" (uuid "e4dbb9ab-ce40-58c9-9f17-f304f5d1a6cf"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2" (reference "#PWR0718") (unit 1))))
-	)
-	(symbol (lib_id "power:GND") (at 45.72 53.34 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "8a45aa43-91a5-5021-b135-3265ee06eb90")
-		(property "Reference" "#PWR0719" (at 45.72 53.34 0) (hide yes) (effects (font (size 1 1))))
-		(property "Value" "GND" (at 45.72 57.658 0) (hide yes) (effects (font (size 1.12 1.12))))
-		(pin "1" (uuid "50fe2269-3c0c-53fe-b1f8-c47e4ea26559"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2" (reference "#PWR0719") (unit 1))))
-	)
-	(wire (pts (xy 45.72 45.72) (xy 39.37 45.72)) (stroke (width 0) (type default)) (uuid "012a793b-4ad6-5215-bfdc-03c5790051d8"))
-	(symbol (lib_id "power:VCC") (at 39.37 45.72 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "fc3a90f9-5eff-54a2-af20-8ca298a34552")
-		(property "Reference" "#PWR0720" (at 39.37 45.72 0) (hide yes) (effects (font (size 1 1))))
-		(property "Value" "VBUS" (at 39.37 40.767 0) (effects (font (size 1.12 1.12))))
-		(pin "1" (uuid "38b04cf5-bb18-5fe5-b04d-56902fb23f38"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/9a4e4ffa-d691-5850-8a42-95446eb2f4b2" (reference "#PWR0720") (unit 1))))
 	)
 )

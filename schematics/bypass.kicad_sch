@@ -163,6 +163,171 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:FerriteBead"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "FB"
+				(at -3.81 0.635 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "FerriteBead"
+				(at 3.81 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Ferrite bead"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "L ferrite bead inductor filter"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "FerriteBead_0_1"
+				(polyline
+					(pts
+						(xy -2.7686 0.4064) (xy -1.7018 2.2606) (xy 2.7686 -0.3048) (xy 1.6764 -2.159) (xy -2.7686 0.4064)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 1.2954)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 -1.2192)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "FerriteBead_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -672,172 +837,7 @@
 			)
 			(embedded_fonts no)
 		)
-	(symbol "Device:FerriteBead"
-		(pin_numbers
-			(hide yes)
-		)
-		(pin_names
-			(offset 0)
-		)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "FB"
-			(at -3.81 0.635 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "FerriteBead"
-			(at 3.81 0 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at -1.778 0 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Ferrite bead"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_keywords" "L ferrite bead inductor filter"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(symbol "FerriteBead_0_1"
-			(polyline
-				(pts
-					(xy -2.7686 0.4064) (xy -1.7018 2.2606) (xy 2.7686 -0.3048) (xy 1.6764 -2.159) (xy -2.7686 0.4064)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 1.27) (xy 0 1.2954)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 -1.27) (xy 0 -1.2192)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-		)
-		(symbol "FerriteBead_1_1"
-			(pin passive line
-				(at 0 3.81 270)
-				(length 2.54)
-				(name ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -3.81 90)
-				(length 2.54)
-				(name ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-		)
-		(embedded_fonts no)
 	)
-)
 	(rectangle
 		(start 13.97 140.97)
 		(end 151.13 182.88)
@@ -850,6 +850,19 @@
 			(type none)
 		)
 		(uuid "0ccaca0d-7be2-5256-80e8-055023a49c00")
+	)
+	(rectangle
+		(start 153.67 140.97)
+		(end 265.43 170.18)
+		(stroke
+			(width 0.25)
+			(type dot)
+			(color 100 120 140 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "1034e4e5-c19c-5583-82d4-4c87d7c99d8a")
 	)
 	(rectangle
 		(start 13.97 12.7)
@@ -915,6 +928,17 @@
 			(type none)
 		)
 		(uuid "90ea1cd5-add3-5a8a-91f3-280805f0d05a")
+	)
+	(text "OTP, TSADC and Ethernet PHY   /   U1 pin 66"
+		(exclude_from_sim no)
+		(at 158.75 145.4 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left)
+		)
+		(uuid "187e9294-ac96-5736-99f6-9cec85c5da78")
 	)
 	(text "CPU, logic and NPU   /   0.8994 V"
 		(exclude_from_sim no)
@@ -1199,6 +1223,12 @@
 		(uuid "8e63e704-5a98-4aee-8fe7-75551feb6630")
 	)
 	(junction
+		(at 226.06 153.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "90323d2a-0252-5625-a330-a7376d3fab20")
+	)
+	(junction
 		(at 53.34 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1295,6 +1325,12 @@
 		(uuid "e9df8d85-2881-4e2f-9da0-1836ae395bd9")
 	)
 	(junction
+		(at 208.28 153.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ef745cc6-d934-5e2e-968e-51c581ff9567")
+	)
+	(junction
 		(at 74.93 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1327,6 +1363,16 @@
 			(type default)
 		)
 		(uuid "00fda507-a401-42b0-991f-81359664e6c1")
+	)
+	(wire
+		(pts
+			(xy 166.37 153.67) (xy 177.8 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01afd864-be84-54d6-8e5c-1be4ffef365a")
 	)
 	(wire
 		(pts
@@ -1377,6 +1423,16 @@
 			(type default)
 		)
 		(uuid "09889c03-a3e9-4b1b-984e-7b35fc231091")
+	)
+	(wire
+		(pts
+			(xy 185.42 153.67) (xy 208.28 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a888b24-a5b3-5633-8b0c-2d40b6437294")
 	)
 	(wire
 		(pts
@@ -1480,6 +1536,16 @@
 	)
 	(wire
 		(pts
+			(xy 208.28 153.67) (xy 226.06 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f704d85-79fd-5f59-b442-48b503e99adb")
+	)
+	(wire
+		(pts
 			(xy 124.46 74.93) (xy 124.46 71.12)
 		)
 		(stroke
@@ -1487,6 +1553,16 @@
 			(type default)
 		)
 		(uuid "1f7b6c46-a395-4676-be02-bc6cbb97d347")
+	)
+	(wire
+		(pts
+			(xy 226.06 153.67) (xy 243.84 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2111db54-4002-5157-80d3-5efcba68dab4")
 	)
 	(wire
 		(pts
@@ -2207,6 +2283,16 @@
 			(type default)
 		)
 		(uuid "a42d4578-f6bf-5b30-8b30-881b4d6eb0fc")
+	)
+	(wire
+		(pts
+			(xy 226.06 161.29) (xy 226.06 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5f97dcb-cd0c-58e0-9f86-9d62deec10c6")
 	)
 	(wire
 		(pts
@@ -5824,7 +5910,7 @@
 				)
 			)
 		)
-				(property "Rated Current" "450mA"
+		(property "Rated Current" "450mA"
 			(at 181.61 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -11666,6 +11752,81 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 226.06 166.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f1c05b9b-9266-5782-8eda-c16f23388d0c")
+		(property "Reference" "#PWR0721"
+			(at 226.06 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 226.06 170.688 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.12 1.12)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 226.06 166.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 166.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 226.06 166.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a2acca16-6c93-524a-9f6c-4f4d4ce2bcea")
+		)
+		(instances
+			(project "rvcam"
+				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/832f0d4b-a5ce-522f-9450-4e73f56df502"
+					(reference "#PWR0721")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:VCC")
 		(at 31.75 114.3 0)
 		(unit 1)
@@ -11738,21 +11899,5 @@
 				)
 			)
 		)
-	)
-	(rectangle (start 153.67 140.97) (end 265.43 170.18)
-		(stroke (width 0.25) (type dot) (color 100 120 140 1)) (fill (type none)) (uuid "1034e4e5-c19c-5583-82d4-4c87d7c99d8a"))
-	(text "OTP, TSADC and Ethernet PHY   /   U1 pin 66" (exclude_from_sim no) (at 158.75 145.4 0) (effects (font (size 1.4 1.4)) (justify left)) (uuid "187e9294-ac96-5736-99f6-9cec85c5da78"))
-	(wire (pts (xy 166.37 153.67) (xy 177.8 153.67)) (stroke (width 0) (type default)) (uuid "01afd864-be84-54d6-8e5c-1be4ffef365a"))
-	(wire (pts (xy 185.42 153.67) (xy 208.28 153.67)) (stroke (width 0) (type default)) (uuid "0a888b24-a5b3-5633-8b0c-2d40b6437294"))
-	(wire (pts (xy 208.28 153.67) (xy 226.06 153.67)) (stroke (width 0) (type default)) (uuid "1f704d85-79fd-5f59-b442-48b503e99adb"))
-	(wire (pts (xy 226.06 153.67) (xy 243.84 153.67)) (stroke (width 0) (type default)) (uuid "2111db54-4002-5157-80d3-5efcba68dab4"))
-	(junction (at 208.28 153.67) (diameter 0) (color 0 0 0 0) (uuid "ef745cc6-d934-5e2e-968e-51c581ff9567"))
-	(junction (at 226.06 153.67) (diameter 0) (color 0 0 0 0) (uuid "90323d2a-0252-5625-a330-a7376d3fab20"))
-	(wire (pts (xy 226.06 161.29) (xy 226.06 166.37)) (stroke (width 0) (type default)) (uuid "a5f97dcb-cd0c-58e0-9f86-9d62deec10c6"))
-	(symbol (lib_id "power:GND") (at 226.06 166.37 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "f1c05b9b-9266-5782-8eda-c16f23388d0c")
-		(property "Reference" "#PWR0721" (at 226.06 166.37 0) (hide yes) (effects (font (size 1 1))))
-		(property "Value" "GND" (at 226.06 170.688 0) (hide yes) (effects (font (size 1.12 1.12))))
-		(pin "1" (uuid "a2acca16-6c93-524a-9f6c-4f4d4ce2bcea"))
-		(instances (project "rvcam" (path "/e2276533-a97e-4d5d-8dce-32e81229ee33/832f0d4b-a5ce-522f-9450-4e73f56df502" (reference "#PWR0721") (unit 1))))
 	)
 )

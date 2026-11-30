@@ -2012,6 +2012,10 @@
 		(uuid "0e2019e0-2d61-456d-ad38-88b6994015ea")
 	)
 	(no_connect
+		(at 48.26 67.31)
+		(uuid "18fa4b65-c6c1-507c-93d8-5ca67622e654")
+	)
+	(no_connect
 		(at 231.14 114.3)
 		(uuid "26150d5d-b05e-424e-80fd-0df72af2c209")
 	)
@@ -2019,8 +2023,10 @@
 		(at 231.14 127)
 		(uuid "29e35b0c-2272-4431-8e44-2bd7640f976e")
 	)
-	(wire (pts (xy 231.140 129.540) (xy 236.220 129.540)) (stroke (width 0) (type default)) (uuid "e7fc00a2-d380-4ad8-a65a-887960f504ff"))
-	(global_label "CAM_EN" (shape passive) (at 236.220 129.540 0) (effects (font (size 0.9 0.9)) (justify left)) (uuid "b4a9ce8b-39dd-4cd9-bb48-07c753e82451"))
+	(no_connect
+		(at 48.26 57.15)
+		(uuid "2c0e8471-90f9-573b-8045-522bb2d5935a")
+	)
 	(no_connect
 		(at 231.14 132.08)
 		(uuid "3ce97555-6a63-426d-902a-f76f54ca0031")
@@ -2032,6 +2038,10 @@
 	(no_connect
 		(at 48.26 102.87)
 		(uuid "489587cb-c817-4be3-b9db-e614fb0d1afe")
+	)
+	(no_connect
+		(at 48.26 59.69)
+		(uuid "5106305c-8c50-5bf6-a3c1-8c5e78df0417")
 	)
 	(no_connect
 		(at 231.14 68.58)
@@ -2056,6 +2066,10 @@
 	(no_connect
 		(at 48.26 97.79)
 		(uuid "84472d01-8fc8-4c1d-b5b6-5a3d476a3c10")
+	)
+	(no_connect
+		(at 48.26 62.23)
+		(uuid "892a417f-8790-59da-80b4-9b5c82f7acba")
 	)
 	(no_connect
 		(at 231.14 73.66)
@@ -2088,6 +2102,10 @@
 	(no_connect
 		(at 231.14 88.9)
 		(uuid "b9b39bf1-284e-4f5f-abbc-193c873acece")
+	)
+	(no_connect
+		(at 48.26 64.77)
+		(uuid "c0d608b1-f94b-5bcf-95ec-295034b6321e")
 	)
 	(no_connect
 		(at 231.14 121.92)
@@ -2497,10 +2515,6 @@
 		)
 		(uuid "97335a42-3e20-43e4-92a8-9785c6c51dd7")
 	)
-	(no_connect
-		(at 48.26 57.15)
-		(uuid "2c0e8471-90f9-573b-8045-522bb2d5935a")
-	)
 	(wire
 		(pts
 			(xy 48.26 69.85) (xy 44.45 69.85)
@@ -2681,14 +2695,6 @@
 		)
 		(uuid "d1493f96-871c-40e2-a079-a8137e6a2983")
 	)
-	(no_connect
-		(at 48.26 59.69)
-		(uuid "5106305c-8c50-5bf6-a3c1-8c5e78df0417")
-	)
-	(no_connect
-		(at 48.26 62.23)
-		(uuid "892a417f-8790-59da-80b4-9b5c82f7acba")
-	)
 	(wire
 		(pts
 			(xy 48.26 49.53) (xy 44.45 49.53)
@@ -2709,13 +2715,15 @@
 		)
 		(uuid "da9c7ae7-5acc-48b2-8369-5081f39e2a6c")
 	)
-	(no_connect
-		(at 48.26 64.77)
-		(uuid "c0d608b1-f94b-5bcf-95ec-295034b6321e")
-	)
-	(no_connect
-		(at 48.26 67.31)
-		(uuid "18fa4b65-c6c1-507c-93d8-5ca67622e654")
+	(wire
+		(pts
+			(xy 231.14 129.54) (xy 236.22 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7fc00a2-d380-4ad8-a65a-887960f504ff")
 	)
 	(wire
 		(pts
@@ -3255,6 +3263,28 @@
 		(uuid "ad9660ee-cd4a-4d00-a262-c107d95c50ec")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 234.95 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CAM_EN"
+		(shape passive)
+		(at 236.22 129.54 0)
+		(effects
+			(font
+				(size 0.9 0.9)
+			)
+			(justify left)
+		)
+		(uuid "b4a9ce8b-39dd-4cd9-bb48-07c753e82451")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 236.22 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
