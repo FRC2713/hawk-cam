@@ -54,7 +54,7 @@
 			)
 			(layer "dielectric 1"
 				(type "prepreg")
-				(thickness 0.0994)
+				(thickness 0.0994 locked)
 				(material "NP-155F 3313")
 				(epsilon_r 4.1)
 				(loss_tangent 0.02)
@@ -65,9 +65,9 @@
 			)
 			(layer "dielectric 2"
 				(type "core")
-				(thickness 1.265)
+				(thickness 1.265 locked)
 				(material "NP-155F FR4")
-				(epsilon_r 4.42)
+				(epsilon_r 4.43)
 				(loss_tangent 0.02)
 			)
 			(layer "In2.Cu"
@@ -76,7 +76,7 @@
 			)
 			(layer "dielectric 3"
 				(type "prepreg")
-				(thickness 0.0994)
+				(thickness 0.0994 locked)
 				(material "NP-155F 3313")
 				(epsilon_r 4.1)
 				(loss_tangent 0.02)

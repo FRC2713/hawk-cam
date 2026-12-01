@@ -6,7 +6,7 @@ The [offline capability archive](capabilities-2026-11-26.zip) contains the full 
 
 ## Active KiCad rules
 
-The routing profile uses **JLC04161H-3313**, a rigid four-layer FR-4 stack ordered at 1.6 mm nominal, with 1 oz outer copper, 0.5 oz inner copper, green solder mask, CNC-routed edges and tented through vias. Both outer signal layers are 0.0994 mm from their adjacent reference planes. The inner dielectric is 1.265 mm. Select this stack and controlled impedance when ordering. [JLCPCB stackup table](https://jlcpcb.com/impedance) · [Board stackup](../../rvcam.kicad_pcb)
+Order **JLC04161H-3313** with controlled impedance, rigid four-layer FR-4, 1.6 mm nominal thickness, 1 oz outer copper, 0.5 oz inner copper, green solder mask, CNC-routed edges and tented through vias. Select Nan Ya NP-155F to match JLCPCB’s calculator. The 3313 prepreg between each outer signal layer and its reference plane is 0.0994 mm thick (εr 4.10). The center core dielectric is 1.265 mm thick (εr 4.43 for NP-155F cores over 0.70 mm). [JLCPCB stackup table](https://jlcpcb.com/impedance) · [JLCPCB’s NP-155F material table](https://rs.jlcpcb.com/static/image/blog/pcb/nan-ya-plastics-np-155f.png) · [Board stackup](../../rvcam.kicad_pcb)
 
 | Feature | Project setting in mm |
 | --- | --- |
@@ -23,9 +23,16 @@ Board Setup holds the global constraints and router presets. The board file hold
 
 ## Routing constraints
 
-Route signals and power on F.Cu and B.Cu. In1.Cu and In2.Cu each have a filled GND plane connected to J2-1. DRC reserves both inner layers for GND tracks and pours. Place a GND stitching via beside every controlled-signal layer change, symmetrically for a pair. After refill, inspect the ground beneath the complete route, including fanouts and via fields. [Board and reference planes](../../rvcam.kicad_pcb) · [Rockchip hardware guide, §3.2](../luckfox-pico/Hardware/Rockchip-RV1103G-RV1106G-hardware-design-guide-CN.pdf#page=38)
+| Layer, camera face to reverse | Copper thickness | Assignment |
+| --- | ---: | --- |
+| L1 · F.Cu | 35 µm | Signals and local power. Escape H1 on this face and use broad copper for U3’s processor core supply after inductor L2. |
+| L2 · In1.Cu | 15.2 µm | Continuous GND reference for F.Cu. |
+| L3 · In2.Cu | 15.2 µm | Continuous GND reference for B.Cu. |
+| L4 · B.Cu | 35 µm | Signals and local power. Start CSI at U1 on this face. Prefer it for USB and SPI NAND, and keep the Y1 crystal loop here. |
 
-The widths below use JLCPCB’s **non-coplanar** differential or single-ended model on either outer layer. Select rigid, four layers, 1.6 mm, 1 oz outer and 0.5 oz inner copper, then select **JLC04161H-3313**. [Impedance calculator](https://jlcpcb.com/pcb-impedance-calculator/) · [Calculator model and parameters](https://jlcpcb.com/help/article/user-guide-to-the-jlcpcb-impedance-calculator)
+The two ground planes give the camera link a nearby reference at both ends of its transition between U1 and H1. Both fills connect to J2-1, and DRC reserves both inner layers for GND tracks and pours. Put a GND stitch within 1.00 mm of each controlled-signal via, positioned symmetrically for a pair. After refill, inspect the ground beneath the complete route, including fanouts and via fields. [Board and reference planes](../../rvcam.kicad_pcb) · [Rockchip hardware guide, §3.2](../luckfox-pico/Hardware/Rockchip-RV1103G-RV1106G-hardware-design-guide-CN.pdf#page=38)
+
+The widths below use JLCPCB’s **non-coplanar** differential or single-ended model on either outer layer. Select rigid, four layers, 1.6 mm, 1 oz outer and 0.5 oz inner copper, then select **JLC04161H-3313**. The calculator lists this construction at 1.56 mm finished thickness with ±10% thickness tolerance. On 2026-11-30 its coated outer-layer model used εr 4.3 and returned the widths below. KiCad records the nominal 3313 material value of 4.10. [Impedance calculator](https://jlcpcb.com/pcb-impedance-calculator/) · [Calculator model and parameters](https://jlcpcb.com/help/article/user-guide-to-the-jlcpcb-impedance-calculator)
 
 | KiCad class | Assigned signals | Target | Calculator width | KiCad width / pair gap |
 | --- | --- | --- | ---: | --- |
