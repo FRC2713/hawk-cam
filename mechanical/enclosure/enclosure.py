@@ -9,7 +9,7 @@ edge is Y=0. Z=0 is the nominal reverse mask. Run with --help for options.
 """
 
 import argparse
-from math import cos, radians, tan
+from math import cos, radians
 from pathlib import Path
 import shutil
 import subprocess
@@ -22,7 +22,7 @@ from build123d import (
 )
 import trimesh
 
-from pcb_lands import LANDS
+import pcb_mounts as pcb
 
 
 HERE = Path(__file__).resolve().parent
@@ -33,12 +33,17 @@ MASK_OFFSET = 0.05024  # KiCad dielectric-body zero to outside of reverse Cu + m
 BACK = -7.0            # three-point cassette seating plane
 FACE = -14.6           # front face of the tube
 ROW = 14.0             # Y of the robot bolt row
-RIM = 4.3              # keeper hard stop on cradle
+RIM = 4.3              # cover hard stop on cradle
 DECK = 6.8             # bezel seating plane
 LIP = 27.5
-USB_X, USB_Z = -9.5, -1.765
-KEY = (-10.37, -15.45)
-LED_X, LED_Y = 12.2, (-22.25, -24.45)
+FLOOR = -4.65
+EDGE_GAP = .30
+BOSS_OD, TAP_DRILL, PILOT_DEPTH = 4.80, 1.60, 6.00  # blind M2 x 0.4
+PCB_SCREW_LENGTH = 6
+JST_X, JST_Y = pcb.JST
+JST_FACE = JST_Y - 2.575  # nominal F.Fab face toward the cable
+WIRE_Z = -1.50
+SADDLE_Y = -46.0
 PINS = [(-15.5, -4.6), (15.5, -4.6)]
 SERVICE = [(-27, -14), (27, -14)]
 LID = [(x, y) for x in (-18.5, 18.5) for y in (-28.4, 2.4)]
@@ -72,23 +77,37 @@ def insert_pilot(x, y, top, bottom):
     return pin(x, y, bottom, top, 4) + lead
 
 
-def probe_axis(diameter, length):
-    # The tip is on the Key1 actuator. The handle leans left, away from the guard.
-    return Pos(*KEY, 3.13) * Rot(0, -18, 0) * Cylinder(diameter / 2, length, align=BOTTOM)
+def led_sight(diameter):
+    # Look in from camera-view left, past the shoulder of either lens guard.
+    return Pos(*pcb.LED, 2.13) * Rot(0, -35, 0) * Cylinder(diameter / 2, 60, align=BOTTOM)
+
+
+def harness_notch():
+    # Expose the two grip ears of the plug through the bottom wall and cover.
+    return block(JST_X-6.6, JST_X+6.6, -33, -25.5, BACK-1, DECK+1)
+
+
+def board_pocket(z0, z1):
+    half = pcb.WIDTH/2 + EDGE_GAP
+    return block(-half, half, -pcb.HEIGHT-EDGE_GAP, EDGE_GAP, z0, z1)
+
+
+def service_port(z0, z1, clearance):
+    # Maximum service plug cross section (design allowance, centered over J2).
+    x, y = pcb.HEADER
+    return block(x-4-clearance, x+4+clearance, y-2.6-clearance, y+2.6+clearance, z0, z1)
 
 
 def cradle():
     body = plate(-22.5, 22.5, -32, 6, BACK, RIM, 3.5)
     ears = plate(-32, 32, -24, -4, BACK, -3.8, 4.5)
     body += ears
-    # Square internal corners accept the routed rectangular PCB. A through-notch
-    # admits the shell vertically, and the cable overmold horizontally.
-    body -= block(-15.15, 15.15, -26.15, .15, -4.65, 5)
-    body -= block(-16.55, -2.45, -33, -25.70, -8, 5)
-    for x0, y0, x1, y1 in LANDS.values():
-        body += block(x0, x1, y0, y1, -4.66, 0)
-        if x0 < -15 or x1 > 15:
-            body -= block(x0-.35, x1+.35, y0-.35, y1+.35, 1.2, RIM+.1)
+    body -= board_pocket(FLOOR, RIM+1)
+    body -= harness_notch()
+    body -= service_port(3.75, RIM+1, .40)
+    for x, y in pcb.MOUNTS.values():
+        body += pin(x, y, FLOOR-.02, 0, BOSS_OD)
+        body -= pin(x, y, -PILOT_DEPTH, .1, TAP_DRILL)
     for x, y in LID + GUARD:
         body -= insert_pilot(x, y, RIM, RIM - 6.8)
     body = drill(body, SERVICE, 3.4, BACK - 1, -3)
@@ -98,20 +117,17 @@ def cradle():
     return body
 
 
-def keeper():
+def cover():
     p = plate(-22.5, 22.5, -32, 6, RIM, DECK, 3.5)
+    p -= board_pocket(RIM-.1, RIM+.5)
     p -= plate(-7.95, 7.95, -18.65, .15, RIM - 1, DECK + 1, 1.0)
-    # A common rectangular head passage clears the square holder in both positions.
+    p -= harness_notch()
+    p -= service_port(RIM-1, DECK+1, .4)
     p = drill(p, LID + GUARD, 3.4, RIM - 1, DECK + 1)
-    p -= probe_axis(4.5, 55)
-    for y in LED_Y:
-        p -= pin(LED_X, y, RIM - 1, DECK + 1, 1.8)
-    # Vent and inspection slots below the camera head, away from the LED wells.
-    for x in (-3.0, 2.5):
-        p -= Pos(x, -25.1, RIM - 1) * extrude(SlotOverall(4.3, 1.7), amount=5)
-    # Opposed insulating lands and 0.50 mm foam. Screw heads bottom on the rim.
-    for x0, y0, x1, y1 in LANDS.values():
-        p += block(x0, x1, y0, y1, 1.95, RIM + .02)
+    p -= pin(*pcb.KEY, RIM-1, DECK+1, 4.5)
+    p -= led_sight(2.4)
+    for x in (2.0, 7.5):
+        p -= Pos(x, -24.75, RIM - 1) * extrude(SlotOverall(4.3, 1.7), amount=5)
     return p
 
 
@@ -120,7 +136,7 @@ def bezel(lens_from_top):
     flange = plate(-22.15, 22.15, -21.15, 4.55, DECK, 9.2, 3.6)
     flange -= pin(0, y, DECK - 1, 10, 20.4)
     flange = drill(flange, GUARD, 3.4, DECK - 1, 10)
-    # Cut the same tool reliefs the crew uses to reach the upper keeper screws.
+    # Tool reliefs for the upper cover screws.
     flange = drill(flange, LID, 8.35, DECK - 1, 10)
     # Clockwise meridian: thick root, narrowed barrel, short flared impact lip.
     profile = Plane.XZ * Polygon(
@@ -130,7 +146,10 @@ def bezel(lens_from_top):
         align=None,
     )
     guard = flange + Pos(0, y, 0) * revolve(profile, axis=Axis.Z)
-    guard -= probe_axis(4.5, 55)
+    guard -= pin(*pcb.KEY, DECK-1, LIP+1, 4.5)
+    guard -= led_sight(2.4)
+    # Protect the FTSH posts when closed. Remove the bezel to plug in J2.
+    guard -= service_port(DECK-.1, 8.05, .4)
     # One tactile notch for the brief, two for the registered STEP.
     marks = [11.2] if lens_from_top < 9.25 else [11.2, 13.4]
     for x in marks:
@@ -142,7 +161,7 @@ def bracket():
     # A continuous back is the build face. The crossbar carries both service ears.
     b = plate(-20.6, 20.6, -22.9, 21.5, FACE, -10.0, 4)
     b += plate(-32, 32, -24.5, -3.5, FACE, -10.0, 5)
-    b += plate(USB_X - 8.8, USB_X + 8.8, -70.5, -18.0, FACE, -10.0, 3)
+    b += plate(JST_X - 8.8, JST_X + 8.8, SADDLE_Y-5.5, -18.0, FACE, -10.0, 3)
     for xy in [(-27, -8.5), (-27, -19.5), SERVICE[1]]:
         b += pin(*xy, -10.1, BACK, 7.9)
     # Recess this boss so only the three pads above define the seating plane.
@@ -159,11 +178,10 @@ def bracket():
                     (0, ROW + 2.7), align=None)
     b -= Pos(0, 0, -10.7) * extrude(arrow, amount=.75)
     # Strap threads from the front through both slots, under the saddle and back.
-    b += plate(USB_X - 8.6, USB_X + 8.6, -70.2, -60.3, -10.1, USB_Z - .60, 2)
-    axis = Plane(origin=(USB_X, -71, USB_Z), x_dir=(1, 0, 0), z_dir=(0, 1, 0))
-    b -= Solid.make_cylinder(1.8, 12.0, axis)
-    for x in (USB_X - 5.0, USB_X + 5.0):
-        b -= block(x - 1.1, x + 1.1, -68.5, -62.0, FACE - 1, 0)
+    b += plate(JST_X-8.6, JST_X+8.6, SADDLE_Y-5, SADDLE_Y+5, -10.1, WIRE_Z-.60, 2)
+    b -= along_y(2.05, SADDLE_Y-6, SADDLE_Y+6)
+    for x in (JST_X-5, JST_X+5):
+        b -= block(x-1.1, x+1.1, SADDLE_Y-3.25, SADDLE_Y+3.25, FACE-1, 0)
     return b
 
 
@@ -176,36 +194,43 @@ def host():
     return drill(tube, [(n * 12.7, ROW) for n in range(-3, 4)], 5.0, FACE - 26, FACE + 1)
 
 
-def along_y(radius, y0, y1, x=USB_X, z=USB_Z):
+def along_y(radius, y0, y1, x=JST_X, z=WIRE_Z):
     return Solid.make_cylinder(radius, y1-y0, Plane(origin=(x, y0, z), z_dir=(0, 1, 0)))
 
 
-def plug_body(travel=0):
-    # Amphenol 10165794 rev C tolerance maximum block, including tail boot.
-    # Extend the box along -Y for a continuous insertion/extraction proof.
-    return block(USB_X-5.6, USB_X+5.6, -50-travel, -26, USB_Z-3.35, USB_Z+3.35)
+def plug_grip():
+    # Exposed portion of the JST SHR-04V-S-B. The 6.25 mm mated length leaves
+    # 2 mm outside the nominal 4.25 mm header. The grip ears span 7 mm.
+    return block(JST_X-3.5, JST_X+3.5, JST_FACE-2, JST_FACE, WIRE_Z-1.4, WIRE_Z+1.4)
+
+
+def leads():
+    return Compound(children=[
+        along_y(.40, -35, JST_FACE-2, JST_X+dx) for dx in (-1.5, -.5, .5, 1.5)
+    ])
 
 
 def cable():
-    # Sweep the jacket straight through the saddle before a 90 degree R20 turn.
-    straight = along_y(1.75, -71.0, -49.95)
-    bend_plane = Plane(origin=(USB_X + 20, -71, USB_Z), x_dir=(-1, 0, 0), z_dir=(0, 0, 1))
-    bend = Solid.make_torus(20, 1.75, bend_plane, major_angle=90)
-    tail = Solid.make_cylinder(1.75, 17, Plane(origin=(USB_X + 20, -91, USB_Z), z_dir=(1, 0, 0)))
+    # Design envelope for the sleeved bundle on the robot, Ø4 mm with an R20 bend.
+    start = SADDLE_Y - 6
+    straight = along_y(2, start, -35)
+    bend_plane = Plane(origin=(JST_X+20, start, WIRE_Z), x_dir=(-1, 0, 0), z_dir=(0, 0, 1))
+    bend = Solid.make_torus(20, 2, bend_plane, major_angle=90)
+    tail = Solid.make_cylinder(2, 17, Plane(origin=(JST_X+20, start-20, WIRE_Z), z_dir=(1, 0, 0)))
     return straight + bend + tail
 
 
 def strap():
     # Closed 4.8 x 1.0 mm tie witness, relaxed rectangular route behind the arm.
     # XZ outline includes the open space inside the loop.
-    z = USB_Z
+    z = WIRE_Z
     outer = [(-5.55, FACE-1.1), (5.55, FACE-1.1), (5.55, z+.82),
-             (1.55, z+2.75), (-1.55, z+2.75), (-5.55, z+.82)]
+             (1.55, z+3.00), (-1.55, z+3.00), (-5.55, z+.82)]
     inner = [(-4.55, FACE-.1), (4.55, FACE-.1), (4.55, z+.27),
-             (1.45, z+1.75), (-1.45, z+1.75), (-4.55, z+.27)]
+             (1.45, z+2.00), (-1.45, z+2.00), (-4.55, z+.27)]
     strip = Polygon(*outer, align=None) - Polygon(*inner, align=None)
-    band = Pos(USB_X, -62.85, 0) * extrude(Plane.XZ * strip, amount=4.8)
-    lock = block(USB_X+3.8, USB_X+7.4, -68.0, -62.4, z+.75, z+4.0)
+    band = Pos(JST_X, SADDLE_Y+2.4, 0) * extrude(Plane.XZ * strip, amount=4.8)
+    lock = block(JST_X+3.8, JST_X+7.4, SADDLE_Y-2.8, SADDLE_Y+2.8, z+.75, z+4.0)
     return band + lock
 
 
@@ -221,6 +246,19 @@ def annulus(xy, z0, z1, od, bore):
     return pin(*xy, z0, z1, od) - pin(*xy, z0-.1, z1+.1, bore)
 
 
+def service_header():
+    # The working J2 footprint has no STEP. Samtec FTSH-103-01-L-D, straight
+    # -01 posts and solder tails, at the six plated holes in the exported board.
+    x, y = pcb.HEADER
+    base = pcb.THICKNESS
+    body = block(x-1.905, x+1.905, y-1.715, y+1.715, base, base+2.51)
+    contacts = [
+        block(x+dx-.2, x+dx+.2, y+dy-.2, y+dy+.2, base-2.29, base+2.51+3.05)
+        for dx in (-1.27, 0, 1.27) for dy in (-.635, .635)
+    ]
+    return body.fuse(*contacts)
+
+
 def named(shape, label, color=None):
     shape.label = label
     if color:
@@ -231,7 +269,7 @@ def named(shape, label, color=None):
 def fasteners():
     items = []
     for name, axes, z, length in [
-        ("dock", SERVICE, -3.8, 8), ("keeper", LID, DECK, 8), ("bezel", GUARD, 9.2, 10)
+        ("dock", SERVICE, -3.8, 8), ("cover", LID, DECK, 8), ("bezel", GUARD, 9.2, 10)
     ]:
         for i, xy in enumerate(axes, 1):
             items.append(named(screw(xy, z, length), f"{name} M3x{length} {i}", "#747d86"))
@@ -240,8 +278,12 @@ def fasteners():
             items.append(named(annulus(xy, top-5.7, top-.05, 4, 3), f"{name} insert {i}", "#bf9250"))
     for i, xy in enumerate(PINS, 1):
         items.append(named(pin(*xy, -12, -4, 3), f"index pin {i}", "#aeb9be"))
-    for land, (x0, y0, x1, y1) in LANDS.items():
-        items.append(named(block(x0, x1, y0, y1, 1.60, 1.95), f"{land} foam - compressed", "#65635d"))
+    for ref, xy in pcb.MOUNTS.items():
+        # Use the tap-drill diameter inside the tapped boss so the smooth STEP
+        # solids meet without interference; the shank in the PCB is full Ø2.
+        bolt = screw(xy, pcb.THICKNESS, pcb.THICKNESS, major=2, head=3.8, height=2, socket=1.5)
+        bolt += pin(*xy, pcb.THICKNESS-PCB_SCREW_LENGTH, 0, TAP_DRILL)
+        items.append(named(bolt, f"{ref} M2x{PCB_SCREW_LENGTH}", "#747d86"))
     for i, xy in enumerate(FRAME, 1):
         bearing = -9.0
         items.append(named(screw(xy, bearing, 44.45, 4.826, 7.92, 4.83, 3.969),
@@ -254,7 +296,7 @@ def fasteners():
         nut = Pos(*xy, far-1-6.0) * extrude(RegularPolygon(9.525/(2*cos(radians(30))), 6), amount=6)
         nut -= pin(*xy, far-8, far, 4.826)
         items.append(named(nut, f"10-32 nyloc {i}", "#818b94"))
-    return Compound(label="Hardware and edge pads - smooth thread envelopes", children=items)
+    return Compound(label="Mounting hardware - smooth thread envelopes", children=items)
 
 
 def find_kicad(cli):
@@ -276,7 +318,7 @@ def load_board(args):
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "rvcam.step"
             subprocess.run([find_kicad(args.kicad_cli), "pcb", "export", "step",
-                            "--user-origin", "150x98mm", "--no-dnp", "--subst-models",
+                            "--user-origin", f"{pcb.ORIGIN[0]:g}x{pcb.ORIGIN[1]:g}mm", "--no-dnp", "--subst-models",
                             "-o", str(path), str(PCB)], check=True)
             board = import_step(path)
     board.move(Pos(Z=MASK_OFFSET))
@@ -310,18 +352,18 @@ def main():
     offsets = list(VARIANTS)
     if args.lens_from_top is not None:
         if not min(VARIANTS) <= args.lens_from_top <= max(VARIANTS):
-            parser.error("the common keeper is dimensioned for 7.75 to 10.75 mm")
+            parser.error("the cover is dimensioned for 7.75 to 10.75 mm")
         if args.lens_from_top not in offsets:
             offsets.append(args.lens_from_top)
     stls = args.out / "stl"
     stls.mkdir(parents=True, exist_ok=True)
     base = named(bracket(), "Fixed robot bracket", "#486273")
     tray = named(cradle(), "Indexed cradle", "#354b50")
-    lid = named(keeper(), "PCB edge keeper", "#688079")
+    lid = named(cover(), "Service cover", "#688079")
     guards = {d: named(bezel(d), f"Replaceable bezel {d:g}", "#d68b47") for d in offsets}
     printable(base, "fixed-bracket", stls)
     printable(tray, "cradle", stls)
-    printable(lid, "edge-keeper", stls, flip=True)
+    printable(lid, "cover", stls, flip=True)
     for d, part in guards.items():
         printable(part, f"bezel-{d:g}", stls)
     if args.prints_only:
@@ -331,13 +373,15 @@ def main():
     board = load_board(args)
     tube = named(host(), "REV 21-3540 tube witness", "#aeb9bd")
     hardware = fasteners()
-    check_installation(board, tray, lid, base, guards, tube, hardware)
-    cable_ref = Compound(label="Cable envelope - Amphenol 10165794", children=[
-        named(plug_body(), "Maximum overmold", "#454a51"), named(cable(), "Jacket R20", "#454a51"),
+    header = named(service_header(), "J2 Samtec FTSH-103-01-L-D dimensional model", "#33383c")
+    check_installation(board, header, tray, lid, base, guards, tube, hardware)
+    cable_ref = Compound(label="J1 JST SH harness envelope", children=[
+        named(plug_grip(), "SHR-04V-S-B exposed grip", "#e2e3d9"),
+        named(leads(), "Four insulated leads", "#56676e"), named(cable(), "Sleeved bundle R20", "#454a51"),
         named(strap(), "Releasable tie on fixed bracket", "#959da6"),
     ])
     assembly = Compound(label="rvcam - installed - lens 10.75 mm", children=[
-        base, tray, lid, guards[REGISTERED], board, hardware, tube, cable_ref,
+        base, tray, lid, guards[REGISTERED], board, header, hardware, tube, cable_ref,
     ])
     path = args.out / "rvcam-enclosure.step"
     if not export_step(assembly, path):
