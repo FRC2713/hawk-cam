@@ -6,7 +6,7 @@
 # These routing classes inherit Default's clearance. Limit the internal-land
 # allowance to their exact class sets so later, stricter net classes keep theirs.
 (rule "JLC SMD lands in the same footprint"
-    (condition "A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD' && A.Parent == B.Parent && (A.hasExactNetclass('Default') || A.hasExactNetclass('CSI_100ohm,Default') || A.hasExactNetclass('USB_90ohm,Default') || A.hasExactNetclass('FSPI_50ohm,Default') || A.hasExactNetclass('Camera_MCLK,Default') || A.hasExactNetclass('Crystal,Default') || A.hasExactNetclass('Analog_Sense,Default') || A.hasExactNetclass('Core_Power,Default') || A.hasExactNetclass('Power,Default') || A.hasExactNetclass('Local_Supply,Default') || A.hasExactNetclass('Buck_SW,Default') || A.hasExactNetclass('Core_SW,Default') || A.hasExactNetclass('Ground,Default')) && (B.hasExactNetclass('Default') || B.hasExactNetclass('CSI_100ohm,Default') || B.hasExactNetclass('USB_90ohm,Default') || B.hasExactNetclass('FSPI_50ohm,Default') || B.hasExactNetclass('Camera_MCLK,Default') || B.hasExactNetclass('Crystal,Default') || B.hasExactNetclass('Analog_Sense,Default') || B.hasExactNetclass('Core_Power,Default') || B.hasExactNetclass('Power,Default') || B.hasExactNetclass('Local_Supply,Default') || B.hasExactNetclass('Buck_SW,Default') || B.hasExactNetclass('Core_SW,Default') || B.hasExactNetclass('Ground,Default'))")
+    (condition "A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD' && A.Parent == B.Parent && (A.hasExactNetclass('Default') || A.hasExactNetclass('CSI_100ohm,Default') || A.hasExactNetclass('USB_90ohm,Default') || A.hasExactNetclass('FSPI_50ohm,Default') || A.hasExactNetclass('Camera_MCLK,Default') || A.hasExactNetclass('Crystal,Default') || A.hasExactNetclass('Analog_Sense,Default') || A.hasExactNetclass('Core_Power,Default') || A.hasExactNetclass('Power,Default') || A.hasExactNetclass('Local_Supply,Default') || A.hasExactNetclass('Buck_SW,Default') || A.hasExactNetclass('Core_SW,Default') || A.hasExactNetclass('Ground,Default') || A.hasExactNetclass('No_Connect,Default')) && (B.hasExactNetclass('Default') || B.hasExactNetclass('CSI_100ohm,Default') || B.hasExactNetclass('USB_90ohm,Default') || B.hasExactNetclass('FSPI_50ohm,Default') || B.hasExactNetclass('Camera_MCLK,Default') || B.hasExactNetclass('Crystal,Default') || B.hasExactNetclass('Analog_Sense,Default') || B.hasExactNetclass('Core_Power,Default') || B.hasExactNetclass('Power,Default') || B.hasExactNetclass('Local_Supply,Default') || B.hasExactNetclass('Buck_SW,Default') || B.hasExactNetclass('Core_SW,Default') || B.hasExactNetclass('Ground,Default') || B.hasExactNetclass('No_Connect,Default'))")
     (constraint clearance (min 0.15mm)))
 
 (rule "U1 and H1 track escape at 0.35 mm pitch"
@@ -15,10 +15,23 @@
 
 # JLC04161H-3313 outer microstrip, referenced to the adjacent ground plane.
 # The project net classes supply the routing widths and differential gap.
-(rule "Controlled impedance tracks on outer layers only"
+(rule "In1 and In2 are GND reference planes"
     (layer inner)
+    (condition "A.NetName != 'GND'")
+    (constraint disallow track zone))
+
+(rule "Do not route schematic no-connects"
+    (condition "A.hasNetclass('No_Connect')")
+    (constraint disallow track via zone))
+
+(rule "Controlled signals use tracks and vias"
     (condition "A.hasNetclass('CSI_100ohm') || A.hasNetclass('USB_90ohm') || A.hasNetclass('FSPI_50ohm') || A.hasNetclass('Camera_MCLK')")
-    (constraint disallow track))
+    (constraint disallow zone))
+
+(rule "Controlled impedance through-via geometry"
+    (condition "A.Type == 'Via' && (A.hasNetclass('CSI_100ohm') || A.hasNetclass('USB_90ohm') || A.hasNetclass('FSPI_50ohm') || A.hasNetclass('Camera_MCLK'))")
+    (constraint via_diameter (min 0.45mm) (opt 0.45mm) (max 0.45mm))
+    (constraint hole_size (min 0.20mm) (opt 0.20mm) (max 0.20mm)))
 
 (rule "Outer microstrip clearance to same-layer pours"
     (layer outer)
@@ -196,11 +209,91 @@
 
 (rule "Crystal signals stay on the component layer"
     (condition "A.hasNetclass('Crystal')")
+    (constraint disallow via)
     (constraint via_count (max 0)))
 
-(rule "Buck switching nodes stay on the component layer"
+(rule "Buck switch pin to inductor"
     (condition "A.hasNetclass('Buck_SW') || A.hasNetclass('Core_SW')")
+    (constraint disallow via)
+    (constraint length (max 3mm))
     (constraint via_count (max 0)))
+
+# Keep each bypass branch separate: KiCad totals length per net within a rule.
+(rule "U3 VIN to C48"
+    (condition "A.NetName == 'VSYS_5V' && A.fromTo('U3-6', 'C48-1')")
+    (constraint length (max 3mm))
+    (constraint via_count (max 0)))
+
+(rule "U3 GND to C48"
+    (condition "A.NetName == 'GND' && A.fromTo('U3-4', 'C48-2')")
+    (constraint length (max 3mm))
+    (constraint via_count (max 0)))
+
+(rule "U4 VIN to C51"
+    (condition "A.NetName == 'VSYS_5V' && A.fromTo('U4-6', 'C51-1')")
+    (constraint length (max 3mm))
+    (constraint via_count (max 0)))
+
+(rule "U4 GND to C51"
+    (condition "A.NetName == 'GND' && A.fromTo('U4-4', 'C51-2')")
+    (constraint length (max 3mm))
+    (constraint via_count (max 0)))
+
+(rule "U6 VIN to C45"
+    (condition "A.NetName == 'VSYS_5V' && A.fromTo('U6-6', 'C45-1')")
+    (constraint length (max 3mm))
+    (constraint via_count (max 0)))
+
+(rule "U6 GND to C45"
+    (condition "A.NetName == 'GND' && A.fromTo('U6-4', 'C45-2')")
+    (constraint length (max 3mm))
+    (constraint via_count (max 0)))
+
+(rule "U8 VIN to C72"
+    (condition "A.NetName == 'VSYS_5V' && A.fromTo('U8-6', 'C72-1')")
+    (constraint length (max 3mm))
+    (constraint via_count (max 0)))
+
+(rule "U8 GND to C72"
+    (condition "A.NetName == 'GND' && A.fromTo('U8-4', 'C72-2')")
+    (constraint length (max 3mm))
+    (constraint via_count (max 0)))
+
+# A pad anchors each count even before its first via has been placed.
+(rule "D1 pad 3 local GND via"
+    (condition "A.NetName == 'GND' && ((A.Type == 'Pad' && A.Reference == 'D1' && A.Pad_Number == '3') || (A.Type == 'Via' && A.enclosedByArea('D1 pad 3 GND return')))")
+    (constraint via_count (min 1)))
+
+(rule "D1 pad 8 local GND via"
+    (condition "A.NetName == 'GND' && ((A.Type == 'Pad' && A.Reference == 'D1' && A.Pad_Number == '8') || (A.Type == 'Via' && A.enclosedByArea('D1 pad 8 GND return')))")
+    (constraint via_count (min 1)))
+
+# Evaluate necks in front-side core pours serving the inductor or its bulk bank.
+(rule "Core output bank pour neck"
+    (layer "F.Cu")
+    (condition "A.Type == 'Zone' && A.NetName == 'VDD_0V9' && (A.intersectsCourtyard('L2') || A.intersectsCourtyard('C58') || A.intersectsCourtyard('C59'))")
+    (constraint connection_width (min 1mm)))
+
+(rule "Core inductor solid pour connection"
+    (condition "A.Type == 'Pad' && A.Reference == 'L2' && A.Pad_Number == '2' && A.NetName == 'VDD_0V9'")
+    (constraint zone_connection solid))
+
+(rule "Core bulk capacitor thermal spokes"
+    (condition "A.Type == 'Pad' && (A.Reference == 'C58' || A.Reference == 'C59') && A.Pad_Number == '1' && A.NetName == 'VDD_0V9'")
+    (constraint thermal_spoke_width (min 0.35mm) (opt 0.35mm))
+    (constraint min_resolved_spokes 2))
+
+# The ground-plane setback is 0.20 mm. The separate copper-edge floor stays active.
+(rule "CSI and USB reference margin at board edges"
+    (condition "(A.Type == 'Track' || A.Type == 'Arc') && (A.hasNetclass('CSI_100ohm') || A.hasNetclass('USB_90ohm')) && B.Layer == 'Edge.Cuts'")
+    (constraint physical_clearance (min 1.22mm))
+    (severity warning))
+
+# The SW pins face their inductors. Only the pad-local SW launch needs the
+# ordinary clearance to the adjacent regulator pins.
+(rule "Keep switching copper away from analog and crystal routes"
+    (condition "(A.hasNetclass('Buck_SW') || A.hasNetclass('Core_SW')) && (A.Type == 'Track' || A.Type == 'Arc' || A.Type == 'Zone') && !A.enclosedByArea('Landing 0.20 buck_sw') && (B.hasNetclass('Analog_Sense') || B.hasNetclass('Crystal')) && (B.Type == 'Track' || B.Type == 'Arc' || B.Type == 'Via')")
+    (constraint clearance (min 0.50mm)))
 
 # Track-to-track trunk clearances. Short enclosed pin launches inherit ordinary clearance.
 (rule "FSPI bus trunk spacing"
@@ -215,15 +308,59 @@
     (condition "(A.Type == 'Track' || A.Type == 'Arc') && (B.Type == 'Track' || B.Type == 'Arc') && (A.hasNetclass('USB_90ohm') && !A.enclosedByArea('Signal launch USB_90ohm')) && !AB.isCoupledDiffPair() && !B.enclosedByArea('Signal launch *')")
     (constraint clearance (min 0.51mm)))
 
-# Rockchip RV1103G hardware guide, sections 3.3.3 and 3.3.6.
-(rule "CSI P to N skew within each pair"
+# Rockchip sections 3.3.3, 3.3.5 and 3.3.6. See the routing budgets in
+# references/jlcpcb/README.md for the allocations across series resistors.
+# One group of six constrains both intra-pair skew and data-to-clock matching.
+(rule "CSI clock and data lanes from U1 to H1"
     (condition "A.hasNetclass('CSI_100ohm')")
-    (constraint skew (max 24mil) (within_diff_pairs)))
+    (constraint skew (max 24mil))
+    (constraint length (max 7.2in))
+    (constraint via_count (max 1))
+    (constraint diff_pair_uncoupled (max 2mm)))
 
-# R62/R63 split the J1-to-U1 pair. Check total P/N skew across both sections after routing.
-(rule "USB pair skew"
-    (condition "A.hasNetclass('USB_90ohm')")
-    (constraint skew (max 30mil) (within_diff_pairs)))
+(rule "USB U1 to damping resistors"
+    (condition "A.NetName == 'USB_P' || A.NetName == 'USB_N'")
+    (constraint disallow via)
+    (constraint skew (max 15mil) (within_diff_pairs))
+    (constraint length (max 6mm))
+    (constraint via_count (max 0))
+    (constraint diff_pair_uncoupled (max 2mm)))
+
+(rule "USB J1 to damping resistors"
+    (condition "A.hasNetclass('USB_90ohm') && (A.fromTo('J1-3', 'R62-1') || A.fromTo('J1-2', 'R63-1'))")
+    (constraint skew (max 15mil) (within_diff_pairs))
+    (constraint length (max 146.4mm)))
+
+# On a tee, the stub belongs to both paths to D1 and lies off the J1-to-R path.
+(rule "USB ESD lands on the signal path"
+    (condition "A.hasNetclass('USB_90ohm') && ((A.fromTo('J1-3', 'D1-1') && A.fromTo('D1-1', 'R62-1') && !A.fromTo('J1-3', 'R62-1')) || (A.fromTo('J1-2', 'D1-2') && A.fromTo('D1-2', 'R63-1') && !A.fromTo('J1-2', 'R63-1')))")
+    (constraint length (max 0mm)))
+
+(rule "USB connector and ESD fanout"
+    (condition "A.NetName == 'USB_CONN_P' || A.NetName == 'USB_CONN_N'")
+    (constraint via_count (max 2))
+    (constraint diff_pair_uncoupled (max 4mm)))
+
+(rule "FSPI and camera clock source terminations"
+    (condition "A.NetName == 'FSPI_CLK_SOC' || A.NetName == 'MIPI_CLK'")
+    (constraint disallow via)
+    (constraint length (max 3mm))
+    (constraint via_count (max 0)))
+
+# U1-to-U2 paths exclude the R10/R11 pull-up stubs. The driver-to-R13
+# allowance leaves 98.60 mm of the 4 inch clock length and 4.62 mm of skew.
+(rule "FSPI flash clock, chip select and data paths"
+    (condition "A.hasNetclass('FSPI_50ohm') && (A.fromTo('R13-2', 'U2-6') || A.fromTo('U1-*', 'U2-*'))")
+    (constraint length (max 98.6mm))
+    (constraint skew (max 4.62mm)))
+
+(rule "FSPI flash pull-up stubs"
+    (condition "((A.NetName == 'FSPI_D2' && A.fromTo('U1-31', 'R10-2') && A.fromTo('U2-3', 'R10-2')) || (A.NetName == 'FSPI_D3' && A.fromTo('U1-28', 'R11-2') && A.fromTo('U2-7', 'R11-2'))) && !A.fromTo('U1-*', 'U2-*')")
+    (constraint length (max 4mm)))
+
+(rule "Camera clock to H1"
+    (condition "A.NetName == '/Camera/MIPI_LVDS_MCLK0'")
+    (constraint via_count (max 1)))
 
 (rule "JLC through vias only"
     (constraint disallow blind_via buried_via micro_via))

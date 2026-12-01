@@ -8,7 +8,7 @@
 		(title "rvcam - USB and input power")
 	)
 	(lib_symbols
-		(symbol "Connector_Generic_MountingPin:Conn_01x04_MountingPin"
+		(symbol "Connector_Generic:Conn_01x04"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -28,15 +28,14 @@
 					)
 				)
 			)
-			(property "Value" "Conn_01x04_MountingPin"
-				(at 1.27 -7.62 0)
+			(property "Value" "Conn_01x04"
+				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
 			(property "Footprint" ""
@@ -61,7 +60,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connectable mounting pin connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -83,7 +82,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Connector*:*_1x??-1MP*"
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -94,7 +93,7 @@
 					)
 				)
 			)
-			(symbol "Conn_01x04_MountingPin_1_1"
+			(symbol "Conn_01x04_1_1"
 				(rectangle
 					(start -1.27 3.81)
 					(end 1.27 -6.35)
@@ -148,26 +147,6 @@
 					)
 					(fill
 						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.016 -7.112) (xy 1.016 -7.112)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(text "Mounting"
-					(at 0 -6.731 0)
-					(effects
-						(font
-							(size 0.381 0.381)
-						)
 					)
 				)
 				(pin passive line
@@ -235,24 +214,6 @@
 						)
 					)
 					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -10.16 90)
-					(length 3.048)
-					(name "MountPin"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "MP"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1713,7 +1674,7 @@
 		)
 		(uuid "f99a31da-ada2-53d9-95b7-4afa5a7642ad")
 	)
-	(text "J1.MP solder tabs are electrically isolated. Pin 4 is GND."
+	(text "J1 solder tabs are electrically isolated. Pin 4 is GND."
 		(exclude_from_sim no)
 		(at 20.32 77.47 0)
 		(effects
@@ -1977,10 +1938,6 @@
 	(no_connect
 		(at 123.19 133.35)
 		(uuid "d81b78c7-6a2c-5aef-81b3-743e2b4d964f")
-	)
-	(no_connect
-		(at 60.96 58.42)
-		(uuid "efe58168-e6dd-441c-a768-9c40483e601c")
 	)
 	(wire
 		(pts
@@ -4241,7 +4198,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic_MountingPin:Conn_01x04_MountingPin")
+		(lib_id "Connector_Generic:Conn_01x04")
 		(at 60.96 48.26 0)
 		(unit 1)
 		(body_style 1)
@@ -4358,9 +4315,6 @@
 		)
 		(pin "4"
 			(uuid "c8efe733-fe97-4915-96ed-606bc8136843")
-		)
-		(pin "MP"
-			(uuid "057f07b5-9043-4a30-855f-cdcda81f825f")
 		)
 		(instances
 			(project "rvcam"
