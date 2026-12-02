@@ -1,0 +1,3 @@
+interface:
+  display_name: "KiCad Differential Pair Routing"
+  short_description: "Route and verify rvcam high-speed differential pairs"
