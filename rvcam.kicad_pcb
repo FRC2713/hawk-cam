@@ -29599,11 +29599,11 @@
 	(footprint "Resistor_SMD:R_0201_0603Metric"
 		(layer "B.Cu")
 		(uuid "70e81ab0-29ec-4248-80b8-b17359a7a042")
-		(at 146.4 122.5)
+		(at 144.63 116.72 -90)
 		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
 		(tags "resistor")
 		(property "Reference" "R23"
-			(at 0 1.05 180)
+			(at 0 1.05 90)
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "31607eff-a411-4361-a6ce-e2292b36293e")
@@ -29616,7 +29616,7 @@
 			)
 		)
 		(property "Value" "4.7K"
-			(at 0 -1.05 180)
+			(at 0 -1.05 90)
 			(layer "B.Fab")
 			(uuid "3925d66c-89ea-4287-983f-df97c9598dc6")
 			(effects
@@ -29628,7 +29628,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C270346"
-			(at 0 0 180)
+			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "027c0539-b662-4a39-95e5-a0f613ce3947")
@@ -29640,7 +29640,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 0 0 180)
+			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "a2443b85-24db-47de-a51e-4a511ec62e57")
@@ -29652,7 +29652,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
+			(at 0 0 90)
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "8f12e36e-8e42-4696-b30c-07611d799d7d")
@@ -29665,7 +29665,7 @@
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 0 0 180)
+			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "ff46b16f-bfca-4126-a8f1-cac96db0da67")
@@ -29678,7 +29678,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at 0 0 180)
+			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "9740e1a4-186f-4a5c-bb44-f552655c82f1")
@@ -29691,7 +29691,7 @@
 			)
 		)
 		(property "MPN" "0201WMF4701TEE"
-			(at 0 0 180)
+			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "3a534131-dd9f-4c41-addb-7591c7ab6478")
@@ -29704,7 +29704,7 @@
 			)
 		)
 		(property "LCSC Part" "C270346"
-			(at 0 0 180)
+			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "90eb31a2-0a83-48ab-a9fb-596d293cd3cd")
@@ -29717,7 +29717,7 @@
 			)
 		)
 		(property "LCSC URL" "https://www.lcsc.com/product-detail/C270346.html"
-			(at 0 0 180)
+			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "83be4acf-922b-4276-978b-79e6dcc34a92")
@@ -29730,7 +29730,7 @@
 			)
 		)
 		(property "Power" "50mW"
-			(at 0 0 180)
+			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "3d6f7157-b741-4957-806b-1fe5173c1f50")
@@ -29743,7 +29743,7 @@
 			)
 		)
 		(property "Voltage" "25V"
-			(at 0 0 180)
+			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "e493cdad-f57d-4d23-8249-c40fb24293fd")
@@ -29783,7 +29783,7 @@
 			(uuid "8f79291c-f460-46cf-a413-268086d06383")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0.68 180)
+			(at 0 0.68 90)
 			(layer "B.Fab")
 			(uuid "e0eb3308-342f-4c5d-b662-4dd0a92bcdc9")
 			(effects
@@ -29795,21 +29795,21 @@
 			)
 		)
 		(pad "" smd roundrect
-			(at -0.345 0)
+			(at -0.345 0 270)
 			(size 0.318 0.36)
 			(layers "B.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "7b9e7e7d-7182-41f3-a2a9-5cca2c1f00ef")
 		)
 		(pad "" smd roundrect
-			(at 0.345 0)
+			(at 0.345 0 270)
 			(size 0.318 0.36)
 			(layers "B.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "fc4201a9-476f-41e4-bdf6-92f6e20b35dc")
 		)
 		(pad "1" smd roundrect
-			(at -0.32 0)
+			(at -0.32 0 270)
 			(size 0.46 0.4)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.25)
@@ -29818,7 +29818,7 @@
 			(uuid "76bf552d-7d33-4d7e-8792-7898b08745a4")
 		)
 		(pad "2" smd roundrect
-			(at 0.32 0)
+			(at 0.32 0 270)
 			(size 0.46 0.4)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.25)
@@ -45270,11 +45270,11 @@
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "eee2a3f4-948c-47f4-968b-786b5218410a")
-		(at 144.63 116.72 -90)
+		(at 146.58 122.76 180)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C71"
-			(at 0 1.16 90)
+			(at 0 1.16 0)
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "ba811aaa-be4a-44bb-aa6a-e8776a35eb20")
@@ -45287,7 +45287,7 @@
 			)
 		)
 		(property "Value" "4.7uF"
-			(at 0 -1.16 90)
+			(at 0 -1.16 0)
 			(layer "B.Fab")
 			(uuid "7f76016e-2dc4-4578-8b75-4ecfaaeb0a86")
 			(effects
@@ -45299,7 +45299,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/9874915bdca4316f79bdc7cb48f2493d.pdf?productCode=C318563"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "023bf382-2e5e-461e-b1df-a3ae366aa609")
@@ -45311,7 +45311,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "35987197-3d27-464b-ab4a-bf12769ffb61")
@@ -45323,7 +45323,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "40449bd5-7653-4768-a12e-958c36c37b5c")
@@ -45336,7 +45336,7 @@
 			)
 		)
 		(property "Voltage" "16V"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "2b1d185a-7ef3-4cca-9ade-56e05604aa83")
@@ -45349,7 +45349,7 @@
 			)
 		)
 		(property "Tolerance" "20%"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "272d0283-3085-463e-8e9c-66cb9deab0c1")
@@ -45362,7 +45362,7 @@
 			)
 		)
 		(property "Dielectric" "X5R"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "db673c9e-7d1a-4be4-86b7-a4fb6bb87c49")
@@ -45375,7 +45375,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "a28892fa-926e-4204-811c-e30a0f9efdeb")
@@ -45388,7 +45388,7 @@
 			)
 		)
 		(property "MPN" "CL05A475MO5NUNC"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "614846b1-cd24-4379-859c-9bedbf878645")
@@ -45401,7 +45401,7 @@
 			)
 		)
 		(property "LCSC Part" "C318563"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "9f462104-c084-48bc-9b97-b74017bcd87a")
@@ -45414,7 +45414,7 @@
 			)
 		)
 		(property "LCSC URL" "https://www.lcsc.com/product-detail/C318563.html"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "9a4803ff-5744-4dea-83b7-43dd0008d367")
@@ -45474,7 +45474,7 @@
 			(uuid "e8c82c24-b769-4191-89d6-85a8482906d5")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(uuid "2feec2c3-cb19-41f1-8c07-53a70a5c7a49")
 			(effects
@@ -45486,7 +45486,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0 270)
+			(at -0.48 0 180)
 			(size 0.56 0.62)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
@@ -45495,7 +45495,7 @@
 			(uuid "3595054c-9ea6-4ce6-824a-dd284bc6983d")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0 270)
+			(at 0.48 0 180)
 			(size 0.56 0.62)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
@@ -46835,14 +46835,6 @@
 		(uuid "430c8e5b-de43-490c-9d4f-a80cd73ee32d")
 	)
 	(via
-		(at 152.56 122.84)
-		(size 0.45)
-		(drill 0.2)
-		(layers "F.Cu" "B.Cu")
-		(net "GND")
-		(uuid "43ac9dc7-5088-4262-a606-ba64dc400528")
-	)
-	(via
 		(at 162.76 111.52)
 		(size 0.45)
 		(drill 0.2)
@@ -46907,6 +46899,14 @@
 		(uuid "609e3750-ca07-4324-81ed-a566617bbfef")
 	)
 	(via
+		(at 153.82 122.842)
+		(size 0.45)
+		(drill 0.2)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "617f6e50-1038-4ff2-82f4-8e894410f960")
+	)
+	(via
 		(at 157.21 121.406667)
 		(size 0.45)
 		(drill 0.2)
@@ -46955,6 +46955,14 @@
 		(uuid "712ee9b5-4796-4937-bb5e-b891a68c95f1")
 	)
 	(via
+		(at 151.12 122.82)
+		(size 0.45)
+		(drill 0.2)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "72f5ddc6-8f24-4cf6-bdb0-7075315cfd15")
+	)
+	(via
 		(at 143.91 120.35)
 		(size 0.45)
 		(drill 0.2)
@@ -47001,14 +47009,6 @@
 		(layers "F.Cu" "B.Cu")
 		(net "GND")
 		(uuid "8c9dad42-7a08-4336-97c3-607c1ef11864")
-	)
-	(via
-		(at 153.92 122.81)
-		(size 0.45)
-		(drill 0.2)
-		(layers "F.Cu" "B.Cu")
-		(net "GND")
-		(uuid "8e0d9b12-efa8-484c-8a21-c9c3789e14e8")
 	)
 	(via
 		(at 141 105.05)
@@ -47283,6 +47283,14 @@
 		(uuid "14854d49-69a9-45dc-9b0b-edcff30cfc50")
 	)
 	(segment
+		(start 153.29 122.835)
+		(end 153.82 122.842)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "1551e1ce-f808-4f4b-9e01-e02311badba8")
+	)
+	(segment
 		(start 157.21 121.14833)
 		(end 157.21 121.40667)
 		(width 0.25)
@@ -47443,6 +47451,14 @@
 		(uuid "5b8af958-8d5d-4458-b44d-f3c0e5637337")
 	)
 	(segment
+		(start 153.91 122.51)
+		(end 153.82 122.842)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "5c702f3c-3451-4a63-ba7c-a2c669b9dd1a")
+	)
+	(segment
 		(start 138.95 103.6)
 		(end 138.15 103.6)
 		(width 0.25)
@@ -47561,14 +47577,6 @@
 		(layer "B.Cu")
 		(net "GND")
 		(uuid "749a7560-1b9b-48bd-a850-45abf1bb1857")
-	)
-	(segment
-		(start 152.808 122.848)
-		(end 152.56 122.84)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "GND")
-		(uuid "754ece11-b010-48a2-8296-4110927496f3")
 	)
 	(segment
 		(start 136.45 108.5)
@@ -47763,12 +47771,12 @@
 		(uuid "c0109b6e-32de-4471-96c0-167650b0dbab")
 	)
 	(segment
-		(start 153.91 122.51)
-		(end 153.92 122.81)
+		(start 151.5 122.82)
+		(end 151.12 122.82)
 		(width 0.25)
 		(layer "B.Cu")
 		(net "GND")
-		(uuid "c098e07c-4d0d-4467-b2c8-811aabe31151")
+		(uuid "c10f066b-282c-4bae-ad6f-5f4ab3d301c7")
 	)
 	(segment
 		(start 137.11579 110.14737)
@@ -55956,13 +55964,12 @@
 				(xy 142.998231 116.941367) (xy 143.042778 116.9116) (xy 143.079559 116.904284) (xy 143.097219 116.911599)
 				(xy 143.141769 116.941367) (xy 143.200252 116.953) (xy 143.200255 116.953) (xy 143.439745 116.953)
 				(xy 143.439748 116.953) (xy 143.498231 116.941367) (xy 143.564552 116.897052) (xy 143.608867 116.830731)
-				(xy 143.6205 116.772248) (xy 143.6205 116.239) (xy 143.634852 116.204352) (xy 143.6695 116.19) (xy 144.0705 116.19)
-				(xy 144.105148 116.204352) (xy 144.1195 116.239) (xy 144.1195 116.419896) (xy 144.119501 116.419901)
-				(xy 144.126027 116.469487) (xy 144.176776 116.578316) (xy 144.176777 116.578318) (xy 144.195647 116.597187)
-				(xy 144.21 116.631835) (xy 144.21 117.151) (xy 144.195648 117.185648) (xy 144.161 117.2) (xy 142.468025 117.2)
-				(xy 142.439141 117.190581) (xy 142.409507 117.168955) (xy 142.409504 117.168954) (xy 142.40703 117.167148)
-				(xy 142.40703 117.167147) (xy 142.407021 117.167142) (xy 142.344615 117.1216) (xy 142.325087 117.089582)
-				(xy 142.3245 117.082019) (xy 142.3245 116.239) (xy 142.338852 116.204352) (xy 142.3735 116.19) (xy 142.4705 116.19)
+				(xy 143.6205 116.772248) (xy 143.6205 116.239) (xy 143.634852 116.204352) (xy 143.6695 116.19) (xy 144.161 116.19)
+				(xy 144.195648 116.204352) (xy 144.21 116.239) (xy 144.21 117.151) (xy 144.195648 117.185648) (xy 144.161 117.2)
+				(xy 142.468025 117.2) (xy 142.439141 117.190581) (xy 142.409507 117.168955) (xy 142.409504 117.168954)
+				(xy 142.40703 117.167148) (xy 142.40703 117.167147) (xy 142.407021 117.167142) (xy 142.344615 117.1216)
+				(xy 142.325087 117.089582) (xy 142.3245 117.082019) (xy 142.3245 116.239) (xy 142.338852 116.204352)
+				(xy 142.3735 116.19) (xy 142.4705 116.19)
 			)
 		)
 	)
