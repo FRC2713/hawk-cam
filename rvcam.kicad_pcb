@@ -47235,6 +47235,14 @@
 		(net "GND")
 		(uuid "fb719972-d43d-4f56-be09-fab284af6e37")
 	)
+	(via
+		(at 144.23333 112.68333)
+		(size 0.45)
+		(drill 0.2)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "fdd3dd73-72c5-4048-b249-618630e8140c")
+	)
 	(segment
 		(start 138.4 103.85)
 		(end 138.15 103.6)
@@ -47276,6 +47284,14 @@
 		(uuid "11092091-300f-4932-b28d-000cb47527b5")
 	)
 	(segment
+		(start 148.42778 100.38222)
+		(end 149.32778 100.38222)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "1444ad05-d030-4725-a26a-3a4fe5f2f272")
+	)
+	(segment
 		(start 141.66316 111.97895)
 		(end 141.44211 111.96842)
 		(width 0.25)
@@ -47290,6 +47306,14 @@
 		(layer "B.Cu")
 		(net "GND")
 		(uuid "1691527c-3408-419f-afa3-2dd8d469cd09")
+	)
+	(segment
+		(start 144.20833 113.075)
+		(end 144.23333 112.68333)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "18ae4e5f-4e26-410c-adda-72dda1e44003")
 	)
 	(segment
 		(start 156.36 102.24)
@@ -47484,6 +47508,22 @@
 		(uuid "5c870961-82cd-44df-bb83-903f77820c40")
 	)
 	(segment
+		(start 143.32778 99.73778)
+		(end 143.72778 99.76)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "5d14f2a2-88a7-4ad8-a966-fdedb6f5c9b8")
+	)
+	(segment
+		(start 154.78 106.66)
+		(end 154.78 107.48)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "5d4c3715-b5a6-44a6-bc69-4397a345c848")
+	)
+	(segment
 		(start 138.4 104.4)
 		(end 138.4 104.15)
 		(width 0.25)
@@ -47650,6 +47690,14 @@
 		(layer "B.Cu")
 		(net "GND")
 		(uuid "888ad161-7839-49de-9c43-3657595d7b3d")
+	)
+	(segment
+		(start 160.73111 104.43111)
+		(end 161.13111 104.43111)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "90ce6498-d2f2-43c2-b662-5ef8239e6082")
 	)
 	(segment
 		(start 140.3 103.075)
@@ -47874,6 +47922,14 @@
 		(layer "B.Cu")
 		(net "GND")
 		(uuid "e6b1cccb-c109-4b3f-9c6b-7ba7f14f2396")
+	)
+	(segment
+		(start 143.72778 99.76)
+		(end 144.16111 100.19333)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "ec412c13-a1fc-439f-afac-e591c434097c")
 	)
 	(segment
 		(start 145.48 106.39)
