@@ -1,0 +1,79 @@
+{
+  "bsc": 1,
+  "name": "rvcam Rev A — SoC VDD_0V9 & VCC_DDR PDN AC Impedance Profile Z(f)",
+  "category": "rvcam Rev A",
+  "description": "100% native BetterSPICE AC impedance sweep (1 kHz to 100 MHz) of BOTH rvcam Rev A SoC PDNs simultaneously in a single sweep: a shared 1 V AC source drives two 1 A/V transconductance sources (G_AC_0V9, G_AC_DDR) so |V(node)| = |Z_PDN(f)| in Ohms (0 dBV = 1 Ohm, -30 dBV = 31.6 mOhm) on both VDD_0V9 and VCC_DDR at U1's pins. Uses DC-bias-derated MLCC capacitances (from bom/capacitor-audit.md), per-package ESR/ESL, buck inductor L2/L3 + loop impedance, and 20-25 mOhm / 1.5 nH PCB distribution parasitics.",
+  "sim": {
+    "dt": 1e-8,
+    "speed": 1e-5,
+    "vRange": 1,
+    "ac": {
+      "source": "V_AC_REF",
+      "fStart": 1000,
+      "fStop": 100000000,
+      "ppd": 30
+    }
+  },
+  "parts": [
+    {"id":"V_AC_REF","type":"vdc","pins":[[2,20],[2,24]],"p":{"v":0,"ac":1}},
+    {"id":"R_AC_REF","type":"res","pins":[[2,20],[2,16]],"p":{"r":1000}},
+
+    {"id":"G_AC_0V9","type":"vccs","pins":[[8,14],[8,10],[6,11],[6,13]],"p":{"gm":1}},
+    {"id":"L_100N_0V9","type":"ind","pins":[[12,10],[12,14]],"p":{"l":2e-10,"dcr":0.010}},
+    {"id":"C_U1_100N","type":"cap","pins":[[12,14],[12,18]],"p":{"c":674.8e-9,"esr":0.001}},
+    {"id":"L_1U_0V9","type":"ind","pins":[[16,10],[16,14]],"p":{"l":2.5e-10,"dcr":0.008}},
+    {"id":"C_U1_1U","type":"cap","pins":[[16,14],[16,18]],"p":{"c":2.82e-6,"esr":0.001}},
+    {"id":"L_10U_0V9","type":"ind","pins":[[20,10],[20,14]],"p":{"l":3e-10,"dcr":0.003}},
+    {"id":"C_U1_10U","type":"cap","pins":[[20,14],[20,18]],"p":{"c":36.32e-6,"esr":0.001}},
+    {"id":"L_PCB_0V9","type":"ind","pins":[[20,10],[26,10]],"p":{"l":1.5e-9,"dcr":0.020}},
+    {"id":"L_C58_59","type":"ind","pins":[[28,10],[28,14]],"p":{"l":4e-10,"dcr":0.005}},
+    {"id":"C58_59","type":"cap","pins":[[28,14],[28,18]],"p":{"c":18.16e-6,"esr":0.001}},
+    {"id":"L2_BUCK","type":"ind","pins":[[28,10],[34,10]],"p":{"l":2.2e-6,"dcr":0.065}},
+    {"id":"R_VRM_0V9","type":"res","pins":[[34,10],[34,14]],"p":{"r":0.015}},
+
+    {"id":"G_AC_DDR","type":"vccs","pins":[[8,34],[8,30],[6,31],[6,33]],"p":{"gm":1}},
+    {"id":"L_100N_DDR","type":"ind","pins":[[12,30],[12,34]],"p":{"l":2e-10,"dcr":0.010}},
+    {"id":"C_DDR_100N","type":"cap","pins":[[12,34],[12,38]],"p":{"c":714.4e-9,"esr":0.001}},
+    {"id":"L_1U_DDR","type":"ind","pins":[[16,30],[16,34]],"p":{"l":2.5e-10,"dcr":0.010}},
+    {"id":"C_DDR_1U","type":"cap","pins":[[16,34],[16,38]],"p":{"c":1.54e-6,"esr":0.001}},
+    {"id":"L_10U_DDR","type":"ind","pins":[[20,30],[20,34]],"p":{"l":3.5e-10,"dcr":0.004}},
+    {"id":"C_DDR_10U","type":"cap","pins":[[20,34],[20,38]],"p":{"c":24.56e-6,"esr":0.001}},
+    {"id":"L_PCB_DDR","type":"ind","pins":[[20,30],[26,30]],"p":{"l":1.5e-9,"dcr":0.025}},
+    {"id":"L_C61_65","type":"ind","pins":[[28,30],[28,34]],"p":{"l":4e-10,"dcr":0.005}},
+    {"id":"C61_65_44","type":"cap","pins":[[28,34],[28,38]],"p":{"c":20.08e-6,"esr":0.001}},
+    {"id":"L3_BUCK","type":"ind","pins":[[28,30],[34,30]],"p":{"l":1.5e-6,"dcr":0.085}},
+    {"id":"R_VRM_DDR","type":"res","pins":[[34,30],[34,34]],"p":{"r":0.015}},
+
+    {"id":"G00a","type":"gnd","pins":[[2,24]]},
+    {"id":"G00b","type":"gnd","pins":[[2,16]]},
+    {"id":"G01","type":"gnd","pins":[[8,14]]},
+    {"id":"G01b","type":"gnd","pins":[[6,13]]},
+    {"id":"G02","type":"gnd","pins":[[12,18]]},
+    {"id":"G03","type":"gnd","pins":[[16,18]]},
+    {"id":"G04","type":"gnd","pins":[[20,18]]},
+    {"id":"G05","type":"gnd","pins":[[28,18]]},
+    {"id":"G06","type":"gnd","pins":[[34,14]]},
+    {"id":"G07","type":"gnd","pins":[[8,34]]},
+    {"id":"G07b","type":"gnd","pins":[[6,33]]},
+    {"id":"G08","type":"gnd","pins":[[12,38]]},
+    {"id":"G09","type":"gnd","pins":[[16,38]]},
+    {"id":"G10","type":"gnd","pins":[[20,38]]},
+    {"id":"G11","type":"gnd","pins":[[28,38]]},
+    {"id":"G12","type":"gnd","pins":[[34,34]]}
+  ],
+  "wires": [
+    [8,10,12,10], [12,10,16,10], [16,10,20,10], [26,10,28,10],
+    [8,30,12,30], [12,30,16,30], [16,30,20,30], [26,30,28,30]
+  ],
+  "labels": [
+    {"name":"AC_REF","at":[2,20]},
+    {"name":"AC_REF","at":[6,11]},
+    {"name":"AC_REF","at":[6,31]},
+    {"name":"Z_VDD_0V9","at":[8,10]},
+    {"name":"Z_VCC_DDR","at":[8,30]}
+  ],
+  "probes": [
+    {"label":"Z_PDN VDD_0V9 (Ohms)","kind":"v","at":[8,10]},
+    {"label":"Z_PDN VCC_DDR (Ohms)","kind":"v","at":[8,30]}
+  ]
+}

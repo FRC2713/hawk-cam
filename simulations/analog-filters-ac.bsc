@@ -1,0 +1,99 @@
+{
+  "bsc": 1,
+  "name": "rvcam Rev A — Analog 1.8 V Supply Filters (FB2/C28, R2/C4, R25/C37, FB1/C12)",
+  "category": "rvcam Rev A",
+  "description": "100% native BetterSPICE small-signal AC transfer function (10 kHz to 200 MHz) of the four VCC_1V8 (1.776 V) analog branches on rvcam Rev A using Murata's exact 9-element BLM03AX121SN1 SPICE equivalent network for FB2 and DC-bias-derated MLCC capacitances (89.3 nF for 0201 100 nF, 6.91 uF for 0402 10 uF) with realistic ESR and mounting ESL. Screens for ferrite-bead LC peaking near U4's 2.5 MHz switching frequency and checks attenuation at 2.5 MHz and 24 MHz.",
+  "sim": {
+    "dt": 1e-8,
+    "speed": 1e-5,
+    "vRange": 2.5,
+    "ac": {
+      "source": "V_1V8",
+      "fStart": 10000,
+      "fStop": 200000000,
+      "ppd": 30
+    }
+  },
+  "parts": [
+    {"id":"V_1V8","type":"vdc","pins":[[2,20],[2,24]],"p":{"v":1.776,"ac":1}},
+    {"id":"GND_SRC","type":"gnd","pins":[[2,24]]},
+
+    {"id":"FB2_R1","type":"res","pins":[[10,4],[14,4]],"p":{"r":66.71}},
+    {"id":"FB2_C2","type":"cap","pins":[[14,4],[18,4]],"p":{"c":2.784e-10,"esr":0}},
+    {"id":"FB2_L1","type":"ind","pins":[[10,6],[18,6]],"p":{"l":2.577e-7,"dcr":0}},
+    {"id":"FB2_R2","type":"res","pins":[[18,4],[22,4]],"p":{"r":88.0}},
+    {"id":"FB2_L2","type":"ind","pins":[[18,6],[22,6]],"p":{"l":7.027e-8,"dcr":0}},
+    {"id":"FB2_C1","type":"cap","pins":[[10,2],[22,2]],"p":{"c":3.688e-13,"esr":0}},
+    {"id":"FB2_R3","type":"res","pins":[[22,4],[26,4]],"p":{"r":27.92}},
+    {"id":"FB2_L3","type":"ind","pins":[[22,6],[26,6]],"p":{"l":5.215e-8,"dcr":0}},
+    {"id":"FB2_R4","type":"res","pins":[[26,6],[30,6]],"p":{"r":0.17}},
+    {"id":"L_ESL_C28","type":"ind","pins":[[34,6],[34,10]],"p":{"l":5e-10,"dcr":0.03}},
+    {"id":"C28","type":"cap","pins":[[34,10],[34,14]],"p":{"c":89.3e-9,"esr":0.001}},
+    {"id":"RL_OTP","type":"res","pins":[[40,6],[40,10]],"p":{"r":180}},
+    {"id":"GND_OTP1","type":"gnd","pins":[[34,14]]},
+    {"id":"GND_OTP2","type":"gnd","pins":[[40,10]]},
+
+    {"id":"FB2NL_R1","type":"res","pins":[[10,18],[14,18]],"p":{"r":66.71}},
+    {"id":"FB2NL_C2","type":"cap","pins":[[14,18],[18,18]],"p":{"c":2.784e-10,"esr":0}},
+    {"id":"FB2NL_L1","type":"ind","pins":[[10,20],[18,20]],"p":{"l":2.577e-7,"dcr":0}},
+    {"id":"FB2NL_R2","type":"res","pins":[[18,18],[22,18]],"p":{"r":88.0}},
+    {"id":"FB2NL_L2","type":"ind","pins":[[18,20],[22,20]],"p":{"l":7.027e-8,"dcr":0}},
+    {"id":"FB2NL_C1","type":"cap","pins":[[10,16],[22,16]],"p":{"c":3.688e-13,"esr":0}},
+    {"id":"FB2NL_R3","type":"res","pins":[[22,18],[26,18]],"p":{"r":27.92}},
+    {"id":"FB2NL_L3","type":"ind","pins":[[22,20],[26,20]],"p":{"l":5.215e-8,"dcr":0}},
+    {"id":"FB2NL_R4","type":"res","pins":[[26,20],[30,20]],"p":{"r":0.17}},
+    {"id":"L_ESL_C28NL","type":"ind","pins":[[34,20],[34,24]],"p":{"l":5e-10,"dcr":0.03}},
+    {"id":"C28_NL","type":"cap","pins":[[34,24],[34,28]],"p":{"c":89.3e-9,"esr":0.001}},
+    {"id":"RL_OTPNL","type":"res","pins":[[40,20],[40,24]],"p":{"r":10000}},
+    {"id":"GND_OTPNL1","type":"gnd","pins":[[34,28]]},
+    {"id":"GND_OTPNL2","type":"gnd","pins":[[40,24]]},
+
+    {"id":"R2","type":"res","pins":[[10,32],[16,32]],"p":{"r":1}},
+    {"id":"L_ESL_C4","type":"ind","pins":[[34,32],[34,36]],"p":{"l":5e-10,"dcr":0.03}},
+    {"id":"C4","type":"cap","pins":[[34,36],[34,40]],"p":{"c":89.3e-9,"esr":0.001}},
+    {"id":"RL_USB","type":"res","pins":[[40,32],[40,36]],"p":{"r":100}},
+    {"id":"GND_USB1","type":"gnd","pins":[[34,40]]},
+    {"id":"GND_USB2","type":"gnd","pins":[[40,36]]},
+
+    {"id":"R25","type":"res","pins":[[10,44],[16,44]],"p":{"r":1}},
+    {"id":"L_ESL_C37","type":"ind","pins":[[34,44],[34,48]],"p":{"l":5e-10,"dcr":0.03}},
+    {"id":"C37","type":"cap","pins":[[34,48],[34,52]],"p":{"c":89.3e-9,"esr":0.001}},
+    {"id":"RL_MIPI","type":"res","pins":[[40,44],[40,48]],"p":{"r":100}},
+    {"id":"GND_MIPI1","type":"gnd","pins":[[34,52]]},
+    {"id":"GND_MIPI2","type":"gnd","pins":[[40,48]]},
+
+    {"id":"FB1_LINK","type":"ind","pins":[[10,56],[16,56]],"p":{"l":3e-10,"dcr":0.05}},
+    {"id":"L_ESL_C12","type":"ind","pins":[[34,56],[34,60]],"p":{"l":6e-10,"dcr":0.01}},
+    {"id":"C12","type":"cap","pins":[[34,60],[34,64]],"p":{"c":6.91e-6,"esr":0.001}},
+    {"id":"RL_CODEC","type":"res","pins":[[40,56],[40,60]],"p":{"r":180}},
+    {"id":"GND_COD1","type":"gnd","pins":[[34,64]]},
+    {"id":"GND_COD2","type":"gnd","pins":[[40,60]]}
+  ],
+  "wires": [
+    [2,20,6,20], [6,6,6,20], [6,20,6,32], [6,32,6,44], [6,44,6,56],
+    [6,6,10,6], [10,2,10,4], [10,4,10,6], [18,4,18,6], [22,2,22,4], [22,4,22,6], [26,4,26,6],
+    [30,6,34,6], [34,6,40,6],
+
+    [6,20,10,20], [10,16,10,18], [10,18,10,20], [18,18,18,20], [22,16,22,18], [22,18,22,20], [26,18,26,20],
+    [30,20,34,20], [34,20,40,20],
+
+    [6,32,10,32], [16,32,34,32], [34,32,40,32],
+    [6,44,10,44], [16,44,34,44], [34,44,40,44],
+    [6,56,10,56], [16,56,34,56], [34,56,40,56]
+  ],
+  "labels": [
+    {"name":"VCC_1V8","at":[6,20]},
+    {"name":"OTP_ETH_TSADC_1V8","at":[34,6]},
+    {"name":"OTP_NOLOAD_1V8","at":[34,20]},
+    {"name":"AVDD1V8_USB","at":[34,32]},
+    {"name":"MIPI_AVDD1V8","at":[34,44]},
+    {"name":"CODEC_AVDD1V8","at":[34,56]}
+  ],
+  "probes": [
+    {"label":"OTP_1V8 (10mA)","kind":"v","at":[34,6]},
+    {"label":"OTP_1V8 (light)","kind":"v","at":[34,20]},
+    {"label":"AVDD1V8_USB","kind":"v","at":[34,32]},
+    {"label":"MIPI_AVDD1V8","kind":"v","at":[34,44]},
+    {"label":"CODEC_AVDD1V8","at":[34,56],"kind":"v"}
+  ]
+}

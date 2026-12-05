@@ -1,0 +1,97 @@
+{
+  "bsc": 1,
+  "name": "rvcam Rev A — SoC VDD_0V9 & VCC_DDR Load-Step Transient Droop",
+  "category": "rvcam Rev A",
+  "description": "100% native BetterSPICE load-step transient simulation of RV1103G1 core (VDD_0V9, 0.8994 V nom, 0.850 V min floor = 49.4 mV total budget) and DDR2/1.8V (VCC_DDR, 1.776 V nom) using native buck models (U3, U4), DC-bias-derated MLCC banks (local U3 C58/C59 + U1 distributed 10uF/1uF/100nF banks separated by 20-25 mOhm + 1.5 nH PCB trace/via parasitics), and fast switched load steps: VDD_0V9 steps +1.0 A (0.2->1.2 A in 500 ns at t=1.0 ms) and +1.4 A (0.2->1.6 A peak NPU burst in 1 us at t=2.5 ms); VCC_DDR steps +0.4 A (0.1->0.5 A in 500 ns at t=1.5 ms).",
+  "sim": {
+    "dt": 1e-6,
+    "speed": 0.0005,
+    "vRange": 2.5,
+    "simulate": {
+      "stop": 0.0045,
+      "maxStep": 2e-6
+    }
+  },
+  "parts": [
+    {"id":"V_SYS","type":"vdc","pins":[[2,10],[2,14]],"p":{"v":5.0}},
+    {"id":"C48_51","type":"cap","pins":[[6,10],[6,14]],"p":{"c":20.4e-6,"esr":0.005}},
+
+    {"id":"U3","type":"reg","pins":[[10,10],[18,10],[14,14]],"p":{"kind":"buck","vset":0.903,"eff":0.88,"fsw":1000000,"ripple":0.004,"tau":2e-5,"ilim":3.0,"iq":0.00003,"rout":0.012}},
+    {"id":"L_C58_59","type":"ind","pins":[[20,10],[20,14]],"p":{"l":4e-10,"dcr":0.005}},
+    {"id":"C58_59","type":"cap","pins":[[20,14],[20,18]],"p":{"c":18.16e-6,"esr":0.001}},
+    {"id":"L_PCB_0V9","type":"ind","pins":[[20,10],[26,10]],"p":{"l":1.5e-9,"dcr":0.020}},
+    {"id":"L_10U_0V9","type":"ind","pins":[[28,10],[28,14]],"p":{"l":3e-10,"dcr":0.003}},
+    {"id":"C_U1_10U","type":"cap","pins":[[28,14],[28,18]],"p":{"c":36.32e-6,"esr":0.001}},
+    {"id":"L_1U_0V9","type":"ind","pins":[[32,10],[32,14]],"p":{"l":2.5e-10,"dcr":0.008}},
+    {"id":"C_U1_1U","type":"cap","pins":[[32,14],[32,18]],"p":{"c":2.82e-6,"esr":0.001}},
+    {"id":"L_100N_0V9","type":"ind","pins":[[36,10],[36,14]],"p":{"l":2e-10,"dcr":0.010}},
+    {"id":"C_U1_100N","type":"cap","pins":[[36,14],[36,18]],"p":{"c":674.8e-9,"esr":0.001}},
+    {"id":"R_CORE_BASE","type":"res","pins":[[40,10],[40,14]],"p":{"r":4.5}},
+    {"id":"S_STEP1","type":"vswitch","pins":[[44,10],[44,14],[46,11],[46,13]],"p":{"von":2.5,"voff":2.0,"ron":0.005,"roff":1e8}},
+    {"id":"R_STEP1","type":"res","pins":[[44,14],[44,18]],"p":{"r":0.895}},
+    {"id":"V_STEP1","type":"vpwl","pins":[[48,11],[48,15]],"p":{"points":[[0,0],[0.001,0],[0.0010005,5],[0.0018,5],[0.0018005,0],[0.0045,0]]}},
+    {"id":"S_STEP2","type":"vswitch","pins":[[52,10],[52,14],[54,11],[54,13]],"p":{"von":2.5,"voff":2.0,"ron":0.005,"roff":1e8}},
+    {"id":"R_STEP2","type":"res","pins":[[52,14],[52,18]],"p":{"r":0.638}},
+    {"id":"V_STEP2","type":"vpwl","pins":[[56,11],[56,15]],"p":{"points":[[0,0],[0.0025,0],[0.002501,5],[0.0035,5],[0.003501,0],[0.0045,0]]}},
+
+    {"id":"U4","type":"reg","pins":[[10,28],[18,28],[14,32]],"p":{"kind":"buck","vset":1.779,"eff":0.91,"fsw":2500000,"ripple":0.005,"tau":2e-5,"ilim":3.0,"iq":0.00003,"rout":0.015}},
+    {"id":"L_C61_65","type":"ind","pins":[[20,28],[20,32]],"p":{"l":4e-10,"dcr":0.005}},
+    {"id":"C61_65_44","type":"cap","pins":[[20,32],[20,36]],"p":{"c":20.08e-6,"esr":0.001}},
+    {"id":"L_PCB_DDR","type":"ind","pins":[[20,28],[26,28]],"p":{"l":1.5e-9,"dcr":0.025}},
+    {"id":"L_DDR_10U","type":"ind","pins":[[28,28],[28,32]],"p":{"l":3.5e-10,"dcr":0.004}},
+    {"id":"C_DDR_10U","type":"cap","pins":[[28,32],[28,36]],"p":{"c":24.56e-6,"esr":0.001}},
+    {"id":"L_DDR_1U","type":"ind","pins":[[32,28],[32,32]],"p":{"l":2.5e-10,"dcr":0.010}},
+    {"id":"C_DDR_1U","type":"cap","pins":[[32,32],[32,36]],"p":{"c":1.54e-6,"esr":0.001}},
+    {"id":"L_DDR_100N","type":"ind","pins":[[36,28],[36,32]],"p":{"l":2e-10,"dcr":0.010}},
+    {"id":"C_DDR_100N","type":"cap","pins":[[36,32],[36,36]],"p":{"c":714.4e-9,"esr":0.001}},
+    {"id":"R_DDR_BASE","type":"res","pins":[[40,28],[40,32]],"p":{"r":17.76}},
+    {"id":"S_STEP_DDR","type":"vswitch","pins":[[44,28],[44,32],[46,29],[46,31]],"p":{"von":2.5,"voff":2.0,"ron":0.005,"roff":1e8}},
+    {"id":"R_STEP_DDR","type":"res","pins":[[44,32],[44,36]],"p":{"r":4.435}},
+    {"id":"V_STEP_DDR","type":"vpwl","pins":[[48,29],[48,33]],"p":{"points":[[0,0],[0.0015,0],[0.0015005,5],[0.0023,5],[0.0023005,0],[0.0045,0]]}},
+
+    {"id":"G01","type":"gnd","pins":[[2,14]]},
+    {"id":"G02","type":"gnd","pins":[[6,14]]},
+    {"id":"G03","type":"gnd","pins":[[14,14]]},
+    {"id":"G04","type":"gnd","pins":[[20,18]]},
+    {"id":"G05","type":"gnd","pins":[[28,18]]},
+    {"id":"G06","type":"gnd","pins":[[32,18]]},
+    {"id":"G07","type":"gnd","pins":[[36,18]]},
+    {"id":"G08","type":"gnd","pins":[[40,14]]},
+    {"id":"G09","type":"gnd","pins":[[44,18]]},
+    {"id":"G10","type":"gnd","pins":[[46,13]]},
+    {"id":"G11","type":"gnd","pins":[[48,15]]},
+    {"id":"G12","type":"gnd","pins":[[52,18]]},
+    {"id":"G13","type":"gnd","pins":[[54,13]]},
+    {"id":"G14","type":"gnd","pins":[[56,15]]},
+    {"id":"G15","type":"gnd","pins":[[14,32]]},
+    {"id":"G16","type":"gnd","pins":[[20,36]]},
+    {"id":"G17","type":"gnd","pins":[[28,36]]},
+    {"id":"G18","type":"gnd","pins":[[32,36]]},
+    {"id":"G19","type":"gnd","pins":[[36,36]]},
+    {"id":"G20","type":"gnd","pins":[[40,32]]},
+    {"id":"G21","type":"gnd","pins":[[44,36]]},
+    {"id":"G22","type":"gnd","pins":[[46,31]]},
+    {"id":"G23","type":"gnd","pins":[[48,33]]}
+  ],
+  "wires": [
+    [2,10,6,10], [6,10,10,10],
+    [18,10,20,10], [26,10,28,10], [28,10,32,10], [32,10,36,10], [36,10,40,10], [40,10,44,10], [44,10,52,10],
+    [46,11,48,11], [54,11,56,11],
+    [18,28,20,28], [26,28,28,28], [28,28,32,28], [32,28,36,28], [36,28,40,28], [40,28,44,28],
+    [46,29,48,29]
+  ],
+  "labels": [
+    {"name":"VSYS_5V","at":[6,10]},
+    {"name":"VSYS_5V","at":[10,28]},
+    {"name":"VDD_0V9_REG","at":[20,10]},
+    {"name":"VDD_0V9_U1","at":[40,10]},
+    {"name":"VCC_DDR_REG","at":[20,28]},
+    {"name":"VCC_DDR_U1","at":[40,28]}
+  ],
+  "probes": [
+    {"label":"VDD_0V9 @ U1 pins","kind":"v","at":[40,10]},
+    {"label":"VDD_0V9 @ U3 COUT","kind":"v","at":[20,10]},
+    {"label":"VCC_DDR @ U1 pins","kind":"v","at":[40,28]},
+    {"label":"VCC_DDR @ U4 COUT","kind":"v","at":[20,28]}
+  ]
+}

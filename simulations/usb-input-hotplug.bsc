@@ -1,0 +1,81 @@
+{
+  "bsc": 1,
+  "name": "rvcam Rev A — USB Hot-Plug, SMF6.5A TVS & TPS259470A eFuse Front-End",
+  "category": "rvcam Rev A",
+  "description": "100% native BetterSPICE simulation of usb-input.kicad_sch (runs identically in live view, Simulate, and HTML reports): 5.5 V USB cable hot-plug (R_cable=0.25 Ohm, L_cable=1 uH, 100 ns edge) into native SMF6.5A TVS diode (D2, exact BetterSPICE curve fit) and DC-bias-derated C66 (2.62 uF eff @ 5 V), feeding TPS259470A eFuse (U5, R42/R50/C68 EN-UVLO delay, R47/R48 OVLO 6.504 V / 5.908 V with R59 DNP, 0.426 V/ms DVDT soft-start ramp, R49=5.1 kOhm -> 0.654 A ILIM) into the bias-derated 46.1 uF VSYS_5V bank (C39 DNP). Injects a 12 V surge at t=18..21 ms to test SMF6.5A clamping, EFUSE_EN abs-max margin (<6.5 V), fast OVLO disconnect, and soft-start recovery.",
+  "sim": {
+    "dt": 2e-6,
+    "speed": 0.005,
+    "vRange": 12,
+    "simulate": {
+      "stop": 0.032,
+      "maxStep": 5e-6
+    }
+  },
+  "parts": [
+    {"id":"V_USB","type":"vpwl","pins":[[2,10],[2,14]],"p":{"points":[[0,0],[0.0001,0],[0.0001001,5.5],[0.018,5.5],[0.01801,12.0],[0.021,12.0],[0.02101,5.0],[0.032,5.0]]}},
+    {"id":"R_CABLE","type":"res","pins":[[2,10],[6,10]],"p":{"r":0.25}},
+    {"id":"L_CABLE","type":"ind","pins":[[6,10],[10,10]],"p":{"l":1e-6,"dcr":0.001}},
+
+    {"id":"D2","type":"diode","variant":"zener","pins":[[12,14],[12,10]],"p":{"bv":7.51075,"ibv":0.001,"is":9.57e-13,"n":1.24682,"rs":0.12,"cj0":5.9e-10}},
+    {"id":"L_ESL_C66","type":"ind","pins":[[16,10],[16,14]],"p":{"l":6e-10,"dcr":0.015}},
+    {"id":"C66","type":"cap","pins":[[16,14],[16,18]],"p":{"c":2.62e-6,"esr":0.001}},
+
+    {"id":"R42","type":"res","pins":[[20,10],[20,14]],"p":{"r":10000}},
+    {"id":"R50","type":"res","pins":[[20,14],[20,18]],"p":{"r":5100}},
+    {"id":"C68","type":"cap","pins":[[22,14],[22,18]],"p":{"c":86.8e-9,"esr":0.03}},
+    {"id":"R_OVISO","type":"res","pins":[[22,14],[26,14]],"p":{"r":50000}},
+
+    {"id":"R47","type":"res","pins":[[24,10],[24,20]],"p":{"r":4420}},
+    {"id":"R48","type":"res","pins":[[24,20],[24,24]],"p":{"r":1000}},
+    {"id":"UV_OVLO","type":"uvlo","pins":[[26,20],[34,20],[30,23]],"p":{"von":1.20,"voff":1.09,"vhi":5}},
+    {"id":"N_OVLO","type":"not","pins":[[34,20],[40,20]],"p":{"vdd":5}},
+    {"id":"S_OV_EN","type":"vswitch","pins":[[28,14],[28,18],[30,15],[30,17]],"p":{"von":2.5,"voff":2.0,"ron":10,"roff":1e9}},
+
+    {"id":"U5","type":"loadsw","variant":"efuse","pins":[[34,10],[40,10],[34,12],[40,12],[37,15]],"p":{"ron":0.028,"k_ilim":3337,"t_flt":0.005,"t_rise":0.01175}},
+    {"id":"R_U5BLD","type":"res","pins":[[40,10],[40,6]],"p":{"r":10000}},
+    {"id":"S_OV_CUT","type":"vswitch","pins":[[40,10],[44,10],[42,14],[42,16]],"p":{"von":2.5,"voff":2.0,"ron":0.005,"roff":1e7}},
+    {"id":"R49","type":"res","pins":[[40,12],[40,16]],"p":{"r":5100}},
+    {"id":"C_VSYS","type":"cap","pins":[[46,10],[46,14]],"p":{"c":46.1e-6,"esr":0.005}},
+    {"id":"R_LOAD","type":"res","pins":[[50,10],[50,14]],"p":{"r":25}},
+
+    {"id":"G01","type":"gnd","pins":[[2,14]]},
+    {"id":"G02","type":"gnd","pins":[[12,14]]},
+    {"id":"G03","type":"gnd","pins":[[16,18]]},
+    {"id":"G04","type":"gnd","pins":[[20,18]]},
+    {"id":"G05","type":"gnd","pins":[[22,18]]},
+    {"id":"G06","type":"gnd","pins":[[24,24]]},
+    {"id":"G07","type":"gnd","pins":[[30,23]]},
+    {"id":"G08","type":"gnd","pins":[[28,18]]},
+    {"id":"G09","type":"gnd","pins":[[30,17]]},
+    {"id":"G10","type":"gnd","pins":[[37,15]]},
+    {"id":"G11","type":"gnd","pins":[[40,6]]},
+    {"id":"G12","type":"gnd","pins":[[42,16]]},
+    {"id":"G13","type":"gnd","pins":[[40,16]]},
+    {"id":"G14","type":"gnd","pins":[[46,14]]},
+    {"id":"G15","type":"gnd","pins":[[50,14]]}
+  ],
+  "wires": [
+    [10,10,12,10], [12,10,16,10], [16,10,20,10], [20,10,24,10], [24,10,34,10],
+    [20,14,22,14], [26,14,28,14], [28,14,28,12], [28,12,34,12],
+    [24,20,26,20],
+    [44,10,46,10], [46,10,50,10]
+  ],
+  "labels": [
+    {"name":"VBUS","at":[12,10]},
+    {"name":"EFUSE_EN","at":[20,14]},
+    {"name":"EFUSE_OV","at":[24,20]},
+    {"name":"OV_TRIP","at":[34,20]},
+    {"name":"OV_TRIP","at":[30,15]},
+    {"name":"OV_OK","at":[40,20]},
+    {"name":"OV_OK","at":[42,14]},
+    {"name":"VSYS_5V","at":[46,10]}
+  ],
+  "probes": [
+    {"label":"VBUS","kind":"v","at":[12,10]},
+    {"label":"VSYS_5V","kind":"v","at":[46,10]},
+    {"label":"EFUSE_EN","kind":"v","at":[20,14]},
+    {"label":"EFUSE_OV","kind":"v","at":[24,20]},
+    {"label":"OV_OK","kind":"v","at":[40,20]}
+  ]
+}
