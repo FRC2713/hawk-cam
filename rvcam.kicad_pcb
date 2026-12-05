@@ -7900,236 +7900,6 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0201_0603Metric"
-		(layer "F.Cu")
-		(uuid "73278b38-ac79-48c7-8699-34746a5aea07")
-		(at 146.35 123.5)
-		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
-		(tags "resistor")
-		(property "Reference" "R22"
-			(at 0 -1.05 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "163d7d79-5ea1-40c4-b8dd-f6361badda13")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Value" "4.7K"
-			(at 0 1.05 0)
-			(layer "F.Fab")
-			(uuid "fa6ada69-12e8-4312-9e40-1e143ecdeb4a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C270346"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "8ced94a9-8392-4e7b-869d-31d38ec40525")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d9a33290-fd46-4384-8656-f527eb313552")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "7b6b1c89-5ee2-4b82-9b08-18a47966f754")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Tolerance" "1%"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e64bd47e-f0d8-456b-976c-0daac41afa39")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f750499f-e7f3-46b0-ac1f-8637672b7253")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "0201WMF4701TEE"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a19263fc-d835-42d4-b92a-58dcb0314d70")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part" "C270346"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "281d76cd-4fb8-4230-9e91-3026f3c9a8d7")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C270346.html"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "972bd144-e07a-46d0-9bbd-435a212594db")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Power" "50mW"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "58404fcf-370b-4e47-996a-04cd782ce85e")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Voltage" "25V"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "33237598-141b-4788-a66a-1313279ad102")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(path "/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c/294494d3-7880-4a29-a57f-97e4ce916bf3")
-		(sheetname "Camera")
-		(sheetfile "schematics/camera.kicad_sch")
-		(attr smd)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_rect
-			(start -0.7 -0.35)
-			(end 0.7 0.35)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.CrtYd")
-			(uuid "e7112237-733f-4c4f-ac71-77dfd888f366")
-		)
-		(fp_rect
-			(start -0.3 -0.15)
-			(end 0.3 0.15)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.Fab")
-			(uuid "0d1fa964-df8a-4445-87d1-163c2e69f065")
-		)
-		(fp_text user "${REFERENCE}"
-			(at 0 -0.68 0)
-			(layer "F.Fab")
-			(uuid "c7a697d3-27fb-4d6d-863b-6e0a074d5dec")
-			(effects
-				(font
-					(size 0.25 0.25)
-					(thickness 0.04)
-				)
-			)
-		)
-		(pad "" smd roundrect
-			(at -0.345 0)
-			(size 0.318 0.36)
-			(layers "F.Paste")
-			(roundrect_rratio 0.25)
-			(uuid "18768a2c-e469-407c-bd01-e3347e79cadf")
-		)
-		(pad "" smd roundrect
-			(at 0.345 0)
-			(size 0.318 0.36)
-			(layers "F.Paste")
-			(roundrect_rratio 0.25)
-			(uuid "d76b9d43-24e5-47bc-9ce3-034e03429e21")
-		)
-		(pad "1" smd roundrect
-			(at -0.32 0)
-			(size 0.46 0.4)
-			(layers "F.Cu" "F.Mask")
-			(roundrect_rratio 0.25)
-			(net "CAM_IO_1V8")
-			(pintype "passive")
-			(uuid "c06fa851-8c17-4361-97db-b427d57f101f")
-		)
-		(pad "2" smd roundrect
-			(at 0.32 0)
-			(size 0.46 0.4)
-			(layers "F.Cu" "F.Mask")
-			(roundrect_rratio 0.25)
-			(net "MIPI_I2C_SDA")
-			(pintype "passive")
-			(uuid "18dd50dd-02ee-4916-81d6-3c5e9be42c4b")
-		)
-		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0201_0603Metric.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
-	)
 	(footprint "Capacitor_SMD:C_0201_0603Metric"
 		(layer "F.Cu")
 		(uuid "73a963c3-0754-4bdb-a465-6d445fd107d4")
@@ -30386,6 +30156,249 @@
 		)
 		(embedded_fonts no)
 		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Resistor_SMD:R_0201_0603Metric"
+		(layer "B.Cu")
+		(uuid "73278b38-ac79-48c7-8699-34746a5aea07")
+		(at 147.0625 121.9375)
+		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
+		(tags "resistor")
+		(property "Reference" "R22"
+			(at 0 1.05 180)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "163d7d79-5ea1-40c4-b8dd-f6361badda13")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "4.7K"
+			(at 0 -1.05 180)
+			(layer "B.Fab")
+			(uuid "fa6ada69-12e8-4312-9e40-1e143ecdeb4a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C270346"
+			(at 0 0 180)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "8ced94a9-8392-4e7b-869d-31d38ec40525")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 180)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "d9a33290-fd46-4384-8656-f527eb313552")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 180)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "7b6b1c89-5ee2-4b82-9b08-18a47966f754")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 0 0 180)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e64bd47e-f0d8-456b-976c-0daac41afa39")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 180)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f750499f-e7f3-46b0-ac1f-8637672b7253")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "0201WMF4701TEE"
+			(at 0 0 180)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a19263fc-d835-42d4-b92a-58dcb0314d70")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC Part" "C270346"
+			(at 0 0 180)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "281d76cd-4fb8-4230-9e91-3026f3c9a8d7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C270346.html"
+			(at 0 0 180)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "972bd144-e07a-46d0-9bbd-435a212594db")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Power" "50mW"
+			(at 0 0 180)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "58404fcf-370b-4e47-996a-04cd782ce85e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 0 0 180)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "33237598-141b-4788-a66a-1313279ad102")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(path "/ee5dc09e-81ef-5aaa-8010-666d3ffdfb5c/294494d3-7880-4a29-a57f-97e4ce916bf3")
+		(sheetname "Camera")
+		(sheetfile "schematics/camera.kicad_sch")
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_rect
+			(start -0.7 0.35)
+			(end 0.7 -0.35)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.CrtYd")
+			(uuid "e7112237-733f-4c4f-ac71-77dfd888f366")
+		)
+		(fp_rect
+			(start -0.3 0.15)
+			(end 0.3 -0.15)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.Fab")
+			(uuid "0d1fa964-df8a-4445-87d1-163c2e69f065")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0.68 180)
+			(layer "B.Fab")
+			(uuid "c7a697d3-27fb-4d6d-863b-6e0a074d5dec")
+			(effects
+				(font
+					(size 0.25 0.25)
+					(thickness 0.04)
+				)
+				(justify mirror)
+			)
+		)
+		(pad "" smd roundrect
+			(at -0.345 0)
+			(size 0.318 0.36)
+			(layers "B.Paste")
+			(roundrect_rratio 0.25)
+			(uuid "18768a2c-e469-407c-bd01-e3347e79cadf")
+		)
+		(pad "" smd roundrect
+			(at 0.345 0)
+			(size 0.318 0.36)
+			(layers "B.Paste")
+			(roundrect_rratio 0.25)
+			(uuid "d76b9d43-24e5-47bc-9ce3-034e03429e21")
+		)
+		(pad "1" smd roundrect
+			(at -0.32 0)
+			(size 0.46 0.4)
+			(layers "B.Cu" "B.Mask")
+			(roundrect_rratio 0.25)
+			(net "CAM_IO_1V8")
+			(pintype "passive")
+			(uuid "c06fa851-8c17-4361-97db-b427d57f101f")
+		)
+		(pad "2" smd roundrect
+			(at 0.32 0)
+			(size 0.46 0.4)
+			(layers "B.Cu" "B.Mask")
+			(roundrect_rratio 0.25)
+			(net "MIPI_I2C_SDA")
+			(pintype "passive")
+			(uuid "18dd50dd-02ee-4916-81d6-3c5e9be42c4b")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0201_0603Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -52711,6 +52724,14 @@
 		(layer "B.Cu")
 		(net "CAM_IO_1V8")
 		(uuid "4104d811-fd66-51ed-ae8a-f4fbf35167f1")
+	)
+	(segment
+		(start 146.7425 121.9375)
+		(end 146.614128 122.065871)
+		(width 0.3)
+		(layer "B.Cu")
+		(net "CAM_IO_1V8")
+		(uuid "5e1746ef-39b7-5875-bb74-2b1d1fbc0e38")
 	)
 	(segment
 		(start 145.911071 121.362814)
