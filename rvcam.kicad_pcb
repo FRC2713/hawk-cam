@@ -7632,7 +7632,7 @@
 	(footprint "LED_SMD:LED_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "6612b8ac-0724-4b36-bb9f-f6c34a7cb0ba")
-		(at 158.285 103.495 -90)
+		(at 161 119.84375 -90)
 		(descr "LED SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "LED2"
@@ -11611,11 +11611,11 @@
 	(footprint "Resistor_SMD:R_0201_0603Metric"
 		(layer "F.Cu")
 		(uuid "a6348b47-b4ea-4391-a60b-767b69af2e75")
-		(at 141.53 98.84 180)
+		(at 161.90625 119.90625 90)
 		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
 		(tags "resistor")
 		(property "Reference" "R15"
-			(at 0 -1.05 180)
+			(at 0 -1.05 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "2897998f-04a8-481f-a12f-1b4a072bb693")
@@ -11627,7 +11627,7 @@
 			)
 		)
 		(property "Value" "1K"
-			(at 0 1.05 180)
+			(at 0 1.05 90)
 			(layer "F.Fab")
 			(uuid "09c12586-56e9-431a-8fc5-aa25e28c7405")
 			(effects
@@ -11638,7 +11638,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C270365"
-			(at 0 0 180)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "aa23f82b-046d-4203-9c6b-a5fcfa0b61f5")
@@ -11649,7 +11649,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 0 0 180)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "03707571-1f46-42a0-8400-db4a3b8f4496")
@@ -11660,7 +11660,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "77a9ed78-9bd6-4899-8c27-ebb6ee046b7d")
@@ -11672,7 +11672,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at 0 0 180)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d6e9f6b6-724c-4178-8308-6b10853979d6")
@@ -11684,7 +11684,7 @@
 			)
 		)
 		(property "MPN" "0201WMF1001TEE"
-			(at 0 0 180)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f4ebee9d-ef66-4140-b67d-03f0a646e1d5")
@@ -11696,7 +11696,7 @@
 			)
 		)
 		(property "LCSC Part" "C270365"
-			(at 0 0 180)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5da44716-7433-4697-a633-2ab9a0e12736")
@@ -11708,7 +11708,7 @@
 			)
 		)
 		(property "LCSC URL" "https://www.lcsc.com/product-detail/C270365.html"
-			(at 0 0 180)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a0ff92e3-6d4b-4aac-a23e-9918f44cdfc2")
@@ -11720,7 +11720,7 @@
 			)
 		)
 		(property "Power" "50mW"
-			(at 0 0 180)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "82d2f059-a8ef-4bb5-abdd-f23ccc06474a")
@@ -11732,7 +11732,7 @@
 			)
 		)
 		(property "Voltage" "25V"
-			(at 0 0 180)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6717bcbc-9f0f-4a85-9d24-66471a06a057")
@@ -11744,7 +11744,7 @@
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 0 0 180)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e2558e98-bb7a-49a8-86ec-50dc6ee829a2")
@@ -11783,7 +11783,7 @@
 			(uuid "cdc2dbb3-8054-4695-9dd8-373aa2931a84")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 -0.68 180)
+			(at 0 -0.68 90)
 			(layer "F.Fab")
 			(uuid "7029adcc-d22a-47f8-b56f-a6d2d89ec659")
 			(effects
@@ -11794,21 +11794,21 @@
 			)
 		)
 		(pad "" smd roundrect
-			(at -0.345 0 180)
+			(at -0.345 0 90)
 			(size 0.318 0.36)
 			(layers "F.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "94d0d51d-c5e2-4c2a-8714-e0bb1f348b50")
 		)
 		(pad "" smd roundrect
-			(at 0.345 0 180)
+			(at 0.345 0 90)
 			(size 0.318 0.36)
 			(layers "F.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "b7d1acc2-ec54-45bb-94f7-1042c244395d")
 		)
 		(pad "1" smd roundrect
-			(at -0.32 0 180)
+			(at -0.32 0 90)
 			(size 0.46 0.4)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
@@ -11817,7 +11817,7 @@
 			(uuid "f6a91c33-0149-44be-b58b-ae19b3b9c07d")
 		)
 		(pad "2" smd roundrect
-			(at 0.32 0 180)
+			(at 0.32 0 90)
 			(size 0.46 0.4)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
@@ -46488,6 +46488,14 @@
 		(uuid "5aef690c-8d1d-5e2b-84d1-07a97f56a3d5")
 	)
 	(segment
+		(start 161 119.35875)
+		(end 160.21582 119.52788)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "5b98473f-9d33-5e8d-a038-3129ed78c156")
+	)
+	(segment
 		(start 148.606316 119.965)
 		(end 148.581 119.337216)
 		(width 0.14)
@@ -46942,14 +46950,6 @@
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "ea75696b-0b83-4f04-b545-7db6c961a2bd")
-	)
-	(segment
-		(start 158.01905 102.78095)
-		(end 157.55238 102.30476)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "eceee512-771f-4607-b64e-74e96aa37525")
 	)
 	(segment
 		(start 140.875 116.5)
@@ -54599,6 +54599,14 @@
 		(layer "B.Cu")
 		(net "/PMIC and buck outputs/PG_DDR")
 		(uuid "efe52799-c006-46e1-bce7-83be888e2b7f")
+	)
+	(segment
+		(start 161 120.32875)
+		(end 161.90625 120.22625)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/Clock, recovery and debug/NetLED2_A")
+		(uuid "2022b264-34d2-5eb1-93ac-d477e6c92c94")
 	)
 	(segment
 		(start 143.470977 117.206121)
