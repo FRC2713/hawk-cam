@@ -4780,6 +4780,238 @@
 	)
 	(footprint "Capacitor_SMD:C_0201_0603Metric"
 		(layer "F.Cu")
+		(uuid "2b53a519-ceb4-4dbf-9cf1-002449886021")
+		(at 139.1875 113.53125 75)
+		(descr "Capacitor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
+		(tags "capacitor")
+		(property "Reference" "C34"
+			(at 0 -1.05 75)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "24d1e6c2-4037-46da-b18f-698212cc6952")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "1nF"
+			(at 0 1.05 75)
+			(layer "F.Fab")
+			(uuid "89c9bcb2-a793-4e28-be97-a7804ef3cb83")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0b2878c49ff86b0f575c47589aa7c790.pdf?productCode=C3870067"
+			(at 0 0 75)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bf9ba885-dc04-40f9-bb27-3218595ceb47")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 0 0 75)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7209b34c-79f4-4b59-a9e2-befaa2e3d20b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 75)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "f23fcb5f-d96a-49c6-9c99-c198ad60f33b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 0 0 75)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1f5ef77c-5a5d-40dc-99ae-8b0b49366f4d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Tolerance" "5%"
+			(at 0 0 75)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "948895ce-7546-40f4-818b-1d9410a4d88d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Dielectric" "C0G"
+			(at 0 0 75)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8c0ce1a4-8594-4cc4-8129-5e847b927e10")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "muRata"
+			(at 0 0 75)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "254b6070-2697-48b5-add4-aab1c5c7d97f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "GRM0335C1H102JE01D"
+			(at 0 0 75)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "09875a94-b15b-4ec2-b983-9dafeaacb4c3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C3870067"
+			(at 0 0 75)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b8ec42ed-c8c4-446b-9916-a122ebfb1693")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C3870067.html"
+			(at 0 0 75)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4d7ecdb3-3436-4e3e-928b-283b2be1b82b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/df43cce2-4372-5e67-9754-4eeddf1e0ee5/5d324767-d059-42a7-9e86-f913cccb14e3")
+		(sheetname "Clock, recovery and debug")
+		(sheetfile "schematics/expansion.kicad_sch")
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_poly
+			(pts
+				(xy -0.7 -0.35) (xy 0.7 -0.35) (xy 0.7 0.35) (xy -0.7 0.35)
+			)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "a111d7b1-09a7-4896-9dda-202b117240cf")
+		)
+		(fp_poly
+			(pts
+				(xy -0.3 -0.15) (xy 0.3 -0.15) (xy 0.3 0.15) (xy -0.3 0.15)
+			)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "a12a0ece-8772-4fe5-93d4-b264aefad32f")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 -0.68 75)
+			(layer "F.Fab")
+			(uuid "411fdc32-03bf-4fd4-b22c-0a4ab6dca880")
+			(effects
+				(font
+					(size 0.25 0.25)
+					(thickness 0.04)
+				)
+			)
+		)
+		(pad "" smd roundrect
+			(at -0.345 -0.000001 75)
+			(size 0.318 0.36)
+			(layers "F.Paste")
+			(roundrect_rratio 0.25)
+			(uuid "6d0194cc-9d9c-499f-bf25-c6bf2e95ba99")
+		)
+		(pad "" smd roundrect
+			(at 0.345 0.000001 75)
+			(size 0.318 0.36)
+			(layers "F.Paste")
+			(roundrect_rratio 0.25)
+			(uuid "a61a6b6e-1fd9-4bb2-9f2b-65dbc4fbde27")
+		)
+		(pad "1" smd roundrect
+			(at -0.32 0 75)
+			(size 0.46 0.4)
+			(layers "F.Cu" "F.Mask")
+			(roundrect_rratio 0.25)
+			(net "RECOVERY")
+			(pintype "passive")
+			(uuid "1fe0f418-41dd-4a24-95b3-2ebc6d010bf1")
+		)
+		(pad "2" smd roundrect
+			(at 0.32 0 75)
+			(size 0.46 0.4)
+			(layers "F.Cu" "F.Mask")
+			(roundrect_rratio 0.25)
+			(net "GND")
+			(pintype "passive")
+			(uuid "6cb686f3-27eb-496b-8d02-3f16fd06b3c5")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Capacitor_SMD:C_0201_0603Metric"
+		(layer "F.Cu")
 		(uuid "30edde59-213c-4ce1-acd3-eaf9921759c7")
 		(at 158.26333 102.20833 180)
 		(descr "Capacitor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
@@ -12227,6 +12459,236 @@
 		)
 		(embedded_fonts no)
 		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Resistor_SMD:R_0201_0603Metric"
+		(layer "F.Cu")
+		(uuid "c4036bc8-0b4f-4179-8094-4a1f615d24bb")
+		(at 139.375 115.03125 -90)
+		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
+		(tags "resistor")
+		(property "Reference" "R18"
+			(at 0 -1.05 270)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "4c73e506-1e30-4037-b30f-e123d31736a3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "100R"
+			(at 0 1.05 270)
+			(layer "F.Fab")
+			(uuid "995411d4-cc1b-47d9-83df-4e7d6271bc16")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C270366"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "51fc3675-6881-46d5-9968-e35e2824a728")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4d8da9c6-77b6-4eed-83f2-9187418fe000")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 270)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "5e8d831c-7432-49f8-8036-fe04ca573cbb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "84828f5a-4abb-47a2-ad9d-8be24ae2770c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c8fd23c6-d3a3-4aab-b6f4-1a3418ffa751")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "0201WMF1000TEE"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0f50e8d7-e581-4104-a2cc-9db6fa47984f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part" "C270366"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "40532c99-5850-4841-a9f6-952774034175")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC URL" "https://www.lcsc.com/product-detail/C270366.html"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "df25a278-4d14-4b82-9323-9aefba2f63b0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Power" "50mW"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7a5a0ce1-9ddc-40c9-9fcc-259af75f0344")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "658915fb-1f9d-493b-8c41-e62622a11ec4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/df43cce2-4372-5e67-9754-4eeddf1e0ee5/04d453aa-f118-4a52-a36a-5bcfe7f736fe")
+		(sheetname "Clock, recovery and debug")
+		(sheetfile "schematics/expansion.kicad_sch")
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_rect
+			(start -0.7 -0.35)
+			(end 0.7 0.35)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "d36ad2b6-c623-452f-9a9c-053aae0d70f4")
+		)
+		(fp_rect
+			(start -0.3 -0.15)
+			(end 0.3 0.15)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "cbfe2aeb-2a61-4a1a-8642-f1d8948e036b")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 -0.68 270)
+			(layer "F.Fab")
+			(uuid "a53a2d9a-8e2a-4bb1-b40f-1520ce2ec74a")
+			(effects
+				(font
+					(size 0.25 0.25)
+					(thickness 0.04)
+				)
+			)
+		)
+		(pad "" smd roundrect
+			(at -0.345 0 270)
+			(size 0.318 0.36)
+			(layers "F.Paste")
+			(roundrect_rratio 0.25)
+			(uuid "e678a10f-9b13-43ee-891f-42d89f5ddb3e")
+		)
+		(pad "" smd roundrect
+			(at 0.345 0 270)
+			(size 0.318 0.36)
+			(layers "F.Paste")
+			(roundrect_rratio 0.25)
+			(uuid "7bbfc822-8afa-4b27-bd9a-985b847f28e8")
+		)
+		(pad "1" smd roundrect
+			(at -0.32 0 270)
+			(size 0.46 0.4)
+			(layers "F.Cu" "F.Mask")
+			(roundrect_rratio 0.25)
+			(net "RECOVERY")
+			(pintype "passive")
+			(uuid "13c4ce02-37a9-4378-9808-0513194cbbc9")
+		)
+		(pad "2" smd roundrect
+			(at 0.32 0 270)
+			(size 0.46 0.4)
+			(layers "F.Cu" "F.Mask")
+			(roundrect_rratio 0.25)
+			(net "/Clock, recovery and debug/RECOVERY_KEY")
+			(pintype "passive")
+			(uuid "0959abb3-479d-4431-a0d0-c0dc6671dbe7")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0201_0603Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -19818,249 +20280,6 @@
 			(net "GND")
 			(pintype "passive")
 			(uuid "1310b4e0-9358-42ba-9321-1c4aace1d0ab")
-		)
-		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
-	)
-	(footprint "Capacitor_SMD:C_0201_0603Metric"
-		(layer "B.Cu")
-		(uuid "2b53a519-ceb4-4dbf-9cf1-002449886021")
-		(at 143.1 109.6 180)
-		(descr "Capacitor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
-		(tags "capacitor")
-		(property "Reference" "C34"
-			(at 0 1.05 0)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "24d1e6c2-4037-46da-b18f-698212cc6952")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Value" "1nF"
-			(at 0 -1.05 0)
-			(layer "B.Fab")
-			(uuid "89c9bcb2-a793-4e28-be97-a7804ef3cb83")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0b2878c49ff86b0f575c47589aa7c790.pdf?productCode=C3870067"
-			(at 0 0 0)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "bf9ba885-dc04-40f9-bb27-3218595ceb47")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 0 0 0)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "7209b34c-79f4-4b59-a9e2-befaa2e3d20b")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify mirror)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "f23fcb5f-d96a-49c6-9c99-c198ad60f33b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Voltage" "50V"
-			(at 0 0 0)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "1f5ef77c-5a5d-40dc-99ae-8b0b49366f4d")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Tolerance" "5%"
-			(at 0 0 0)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "948895ce-7546-40f4-818b-1d9410a4d88d")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Dielectric" "C0G"
-			(at 0 0 0)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "8c0ce1a4-8594-4cc4-8129-5e847b927e10")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Manufacturer" "muRata"
-			(at 0 0 0)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "254b6070-2697-48b5-add4-aab1c5c7d97f")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "MPN" "GRM0335C1H102JE01D"
-			(at 0 0 0)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "09875a94-b15b-4ec2-b983-9dafeaacb4c3")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "LCSC Part" "C3870067"
-			(at 0 0 0)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "b8ec42ed-c8c4-446b-9916-a122ebfb1693")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C3870067.html"
-			(at 0 0 0)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "4d7ecdb3-3436-4e3e-928b-283b2be1b82b")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(path "/df43cce2-4372-5e67-9754-4eeddf1e0ee5/5d324767-d059-42a7-9e86-f913cccb14e3")
-		(sheetname "Clock, recovery and debug")
-		(sheetfile "schematics/expansion.kicad_sch")
-		(attr smd)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_rect
-			(start -0.7 0.35)
-			(end 0.7 -0.35)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(fill no)
-			(layer "B.CrtYd")
-			(uuid "a111d7b1-09a7-4896-9dda-202b117240cf")
-		)
-		(fp_rect
-			(start -0.3 0.15)
-			(end 0.3 -0.15)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(fill no)
-			(layer "B.Fab")
-			(uuid "a12a0ece-8772-4fe5-93d4-b264aefad32f")
-		)
-		(fp_text user "${REFERENCE}"
-			(at 0 0.68 0)
-			(layer "B.Fab")
-			(uuid "411fdc32-03bf-4fd4-b22c-0a4ab6dca880")
-			(effects
-				(font
-					(size 0.25 0.25)
-					(thickness 0.04)
-				)
-				(justify mirror)
-			)
-		)
-		(pad "" smd roundrect
-			(at -0.345 0 180)
-			(size 0.318 0.36)
-			(layers "B.Paste")
-			(roundrect_rratio 0.25)
-			(uuid "6d0194cc-9d9c-499f-bf25-c6bf2e95ba99")
-		)
-		(pad "" smd roundrect
-			(at 0.345 0 180)
-			(size 0.318 0.36)
-			(layers "B.Paste")
-			(roundrect_rratio 0.25)
-			(uuid "a61a6b6e-1fd9-4bb2-9f2b-65dbc4fbde27")
-		)
-		(pad "1" smd roundrect
-			(at -0.32 0 180)
-			(size 0.46 0.4)
-			(layers "B.Cu" "B.Mask")
-			(roundrect_rratio 0.25)
-			(net "RECOVERY")
-			(pintype "passive")
-			(uuid "1fe0f418-41dd-4a24-95b3-2ebc6d010bf1")
-		)
-		(pad "2" smd roundrect
-			(at 0.32 0 180)
-			(size 0.46 0.4)
-			(layers "B.Cu" "B.Mask")
-			(roundrect_rratio 0.25)
-			(net "GND")
-			(pintype "passive")
-			(uuid "6cb686f3-27eb-496b-8d02-3f16fd06b3c5")
 		)
 		(embedded_fonts no)
 		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step"
@@ -38083,249 +38302,6 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0201_0603Metric"
-		(layer "B.Cu")
-		(uuid "c4036bc8-0b4f-4179-8094-4a1f615d24bb")
-		(at 136.55 116.9 90)
-		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
-		(tags "resistor")
-		(property "Reference" "R18"
-			(at 0 1.05 270)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "4c73e506-1e30-4037-b30f-e123d31736a3")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Value" "100R"
-			(at 0 -1.05 270)
-			(layer "B.Fab")
-			(uuid "995411d4-cc1b-47d9-83df-4e7d6271bc16")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C270366"
-			(at 0 0 270)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "51fc3675-6881-46d5-9968-e35e2824a728")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 0 0 270)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "4d8da9c6-77b6-4eed-83f2-9187418fe000")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify mirror)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 270)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "5e8d831c-7432-49f8-8036-fe04ca573cbb")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Tolerance" "1%"
-			(at 0 0 270)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "84828f5a-4abb-47a2-ad9d-8be24ae2770c")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at 0 0 270)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "c8fd23c6-d3a3-4aab-b6f4-1a3418ffa751")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "MPN" "0201WMF1000TEE"
-			(at 0 0 270)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "0f50e8d7-e581-4104-a2cc-9db6fa47984f")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "LCSC Part" "C270366"
-			(at 0 0 270)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "40532c99-5850-4841-a9f6-952774034175")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "LCSC URL" "https://www.lcsc.com/product-detail/C270366.html"
-			(at 0 0 270)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "df25a278-4d14-4b82-9323-9aefba2f63b0")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Power" "50mW"
-			(at 0 0 270)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "7a5a0ce1-9ddc-40c9-9fcc-259af75f0344")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Voltage" "25V"
-			(at 0 0 270)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "658915fb-1f9d-493b-8c41-e62622a11ec4")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(path "/df43cce2-4372-5e67-9754-4eeddf1e0ee5/04d453aa-f118-4a52-a36a-5bcfe7f736fe")
-		(sheetname "Clock, recovery and debug")
-		(sheetfile "schematics/expansion.kicad_sch")
-		(attr smd)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_rect
-			(start -0.7 0.35)
-			(end 0.7 -0.35)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(fill no)
-			(layer "B.CrtYd")
-			(uuid "d36ad2b6-c623-452f-9a9c-053aae0d70f4")
-		)
-		(fp_rect
-			(start -0.3 0.15)
-			(end 0.3 -0.15)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(fill no)
-			(layer "B.Fab")
-			(uuid "cbfe2aeb-2a61-4a1a-8642-f1d8948e036b")
-		)
-		(fp_text user "${REFERENCE}"
-			(at 0 0.68 270)
-			(layer "B.Fab")
-			(uuid "a53a2d9a-8e2a-4bb1-b40f-1520ce2ec74a")
-			(effects
-				(font
-					(size 0.25 0.25)
-					(thickness 0.04)
-				)
-				(justify mirror)
-			)
-		)
-		(pad "" smd roundrect
-			(at -0.345 0 90)
-			(size 0.318 0.36)
-			(layers "B.Paste")
-			(roundrect_rratio 0.25)
-			(uuid "e678a10f-9b13-43ee-891f-42d89f5ddb3e")
-		)
-		(pad "" smd roundrect
-			(at 0.345 0 90)
-			(size 0.318 0.36)
-			(layers "B.Paste")
-			(roundrect_rratio 0.25)
-			(uuid "7bbfc822-8afa-4b27-bd9a-985b847f28e8")
-		)
-		(pad "1" smd roundrect
-			(at -0.32 0 90)
-			(size 0.46 0.4)
-			(layers "B.Cu" "B.Mask")
-			(roundrect_rratio 0.25)
-			(net "RECOVERY")
-			(pintype "passive")
-			(uuid "13c4ce02-37a9-4378-9808-0513194cbbc9")
-		)
-		(pad "2" smd roundrect
-			(at 0.32 0 90)
-			(size 0.46 0.4)
-			(layers "B.Cu" "B.Mask")
-			(roundrect_rratio 0.25)
-			(net "/Clock, recovery and debug/RECOVERY_KEY")
-			(pintype "passive")
-			(uuid "0959abb3-479d-4431-a0d0-c0dc6671dbe7")
-		)
-		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0201_0603Metric.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
-	)
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "c52e0d37-b6f5-4833-ba4b-571f93ee69c2")
@@ -46180,7 +46156,7 @@
 		(uuid "043a20c5-82a7-4900-a190-f65d72593118")
 	)
 	(gr_text "REC"
-		(at 138.15 115.02 0)
+		(at 137.63 114.98 0)
 		(layer "F.SilkS")
 		(uuid "ff6d652a-2269-44a2-bcfd-b7fb037a447e")
 		(effects
@@ -46637,6 +46613,14 @@
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "81b42d0c-07e8-5c91-8ca6-35b51b4b5276")
+	)
+	(segment
+		(start 139.270322 113.222154)
+		(end 138.244137 113.354565)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "8412fec8-9fdb-5cd0-b548-e27aa9f512a0")
 	)
 	(segment
 		(start 163.3 118.71)
@@ -47679,14 +47663,6 @@
 		(uuid "fb719972-d43d-4f56-be09-fab284af6e37")
 	)
 	(segment
-		(start 142.78 109.82)
-		(end 143.2 110.24)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "GND")
-		(uuid "00884c1b-8c15-5105-8c1f-2ed16e34b355")
-	)
-	(segment
 		(start 137.10333 120.22333)
 		(end 137.10333 119.33333)
 		(width 0.25)
@@ -48063,14 +48039,6 @@
 		(uuid "6be78cc7-86c7-488b-91b8-f7ddcfcf0550")
 	)
 	(segment
-		(start 142.78 109.6)
-		(end 142.78 109.82)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "GND")
-		(uuid "7126be2f-e33a-58ab-9137-f6dd9306c631")
-	)
-	(segment
 		(start 159.42826 111.655)
 		(end 159.0913 111.655)
 		(width 0.25)
@@ -48221,14 +48189,6 @@
 		(layer "B.Cu")
 		(net "GND")
 		(uuid "a34d72df-1759-56d3-a63e-b33b02e6670c")
-	)
-	(segment
-		(start 143.2 110.24)
-		(end 143.38 110.24)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "GND")
-		(uuid "a823c646-cad0-5dfb-841d-79fabc8d24a4")
 	)
 	(segment
 		(start 143.485 108.78)
@@ -54360,6 +54320,14 @@
 		(uuid "ec6f5cc6-c4be-4385-9366-965ba9621e48")
 	)
 	(segment
+		(start 139.104678 113.840346)
+		(end 139.375 114.71125)
+		(width 0.1524)
+		(layer "F.Cu")
+		(net "RECOVERY")
+		(uuid "539784c0-46f8-5cb2-9f8e-347b9f460f4d")
+	)
+	(segment
 		(start 144 111.49)
 		(end 144.36 113.815)
 		(width 0.3)
@@ -55112,6 +55080,14 @@
 		(uuid "43de1fa3-d8db-5b9c-b9e5-4b6c23da2e1a")
 	)
 	(segment
+		(start 139.250981 115.536753)
+		(end 138.8 116.33)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/Clock, recovery and debug/RECOVERY_KEY")
+		(uuid "54071284-a692-5822-bc18-bb2297a50286")
+	)
+	(segment
 		(start 136.95 116.15)
 		(end 137.125 116.325)
 		(width 0.2)
@@ -55144,14 +55120,6 @@
 		(uuid "e2aff7d4-d289-5015-8f7d-7a9bb51917e3")
 	)
 	(segment
-		(start 136.55 116.58)
-		(end 136.95 116.18)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "/Clock, recovery and debug/RECOVERY_KEY")
-		(uuid "002f8209-d8e8-5b28-b2c1-a0c1681b2032")
-	)
-	(segment
 		(start 137.5 116.33)
 		(end 138.8 116.33)
 		(width 0.2)
@@ -55166,14 +55134,6 @@
 		(layer "B.Cu")
 		(net "/Clock, recovery and debug/RECOVERY_KEY")
 		(uuid "899aa41c-b71b-5aca-b9c3-59b42ea35bf5")
-	)
-	(segment
-		(start 136.95 116.18)
-		(end 136.95 115.78)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "/Clock, recovery and debug/RECOVERY_KEY")
-		(uuid "f5688b99-4aa9-55f5-bd91-b8c085fd50a7")
 	)
 	(segment
 		(start 139.6 119.83529)
