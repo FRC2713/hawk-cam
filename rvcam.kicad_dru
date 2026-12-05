@@ -20,10 +20,15 @@
     (condition "A.NetName != 'GND'")
     (constraint disallow track zone))
 
-(rule "In2 is GND except the local 2.8 V camera pour"
+(rule "In2 carries ground and the bounded camera supply pour"
     (layer In2.Cu)
-    (condition "A.NetName != 'GND' && !(A.NetName == '' && A.Name == 'Camera 2.8 V local pour extent') && (A.NetName != 'CAM_VANA_2V8' || A.Type != 'Zone' || !A.enclosedByArea('Camera 2.8 V local pour extent'))")
-    (constraint disallow track zone))
+    (condition "A.NetName != 'GND' && !(A.NetName == '' && (A.Name == 'Camera 2.8 V local pour extent' || A.Name == 'L3 CAM_VANA_2V8 6627ec')) && !(A.NetName == 'CAM_VANA_2V8' && A.enclosedByArea('Camera 2.8 V local pour extent'))")
+    (constraint disallow zone))
+
+(rule "In2 signal traces stay within the named local crossings"
+    (layer In2.Cu)
+    (condition "A.NetName != 'GND' && !((A.NetName == 'CAM_VANA_2V8' && A.enclosedByArea('L3 CAM_VANA_2V8 6627ec')))")
+    (constraint disallow track))
 
 (rule "Do not route schematic no-connects"
     (condition "A.hasNetclass('No_Connect')")
@@ -97,7 +102,7 @@
     (constraint track_width (min 0.14mm) (opt 0.14mm) (max 0.14mm)))
 
 (rule "CAM_IO_1V8 0.14mm pad exit"
-    (condition "A.NetName == 'CAM_IO_1V8' && A.Width == 0.14mm && A.intersectsArea('Contact 0.14 CAM_IO_1V8') && A.enclosedByArea('Landing 0.14 CAM_IO_1V8')")
+    (condition "A.NetName == 'CAM_IO_1V8' && A.Width == 0.14mm && A.intersectsArea('Contact 0.14 CAM_IO_1V8') && (A.enclosedByArea('Landing 0.14 CAM_IO_1V8') || A.enclosedByArea('H1 pin 3 camera IO pad exit'))")
     (constraint track_width (min 0.14mm) (opt 0.14mm) (max 0.14mm)))
 
 (rule "CPU_SWCLK 0.14mm pad exit"
