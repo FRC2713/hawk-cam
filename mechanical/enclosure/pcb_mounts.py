@@ -22,7 +22,7 @@ MOUNTS = {
 JST = from_top_left(5.50, 22.60)
 HEADER = from_top_left(25.45, 7.95)
 KEY = from_top_left(3.00, 21.50)
-LED = from_top_left(6.25, 4.30)
+LED = from_top_left(22.285, 5.495)
 H1 = from_top_left(14.00, 22.75)
 
 
@@ -46,7 +46,7 @@ def audit(board_path):
 
     interfaces = [
         ("J1", JST, k.B_Cu, 180), ("J2", HEADER, k.F_Cu, 0),
-        ("Key1", KEY, k.F_Cu, 90), ("LED2", LED, k.F_Cu, 90), ("H1", H1, k.F_Cu, 0),
+        ("Key1", KEY, k.F_Cu, 90), ("LED2", LED, k.F_Cu, 270), ("H1", H1, k.F_Cu, 0),
     ]
     for ref, xy, side, angle in interfaces:
         fp = footprints[ref]

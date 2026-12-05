@@ -34,7 +34,7 @@ The assembly STEP contains the working KiCad carrier and ST camera at the **regi
 
 ## Print and hardware
 
-Print one [fixed bracket](output/stl/fixed-bracket.stl), [cradle](output/stl/cradle.stl), [cover](output/stl/cover.stl) and either the [7.75 bezel](output/stl/bezel-7.75.stl) or [10.75 bezel](output/stl/bezel-10.75.stl). One notch marks 7.75 and two mark 10.75. Each STL is in mm with its build face on Z=0. The bosses print upright, the cover outside face down and the bezel flange down. Use opaque filament with a matte black optical lip. ASA, a 0.4 mm nozzle, 0.2 mm layers and four perimeters are a starting point for the first article.
+Print one [fixed bracket](output/stl/fixed-bracket.stl), [cradle](output/stl/cradle.stl), [cover](output/stl/cover.stl) and either the [7.75 bezel](output/stl/bezel-7.75.stl) or [10.75 bezel](output/stl/bezel-10.75.stl). To adapt an existing three-boss enclosure to the board with LED2 beside J2, replace the cover and the selected bezel. One notch marks 7.75 and two mark 10.75. Each STL is in mm with its build face on Z=0. The bosses print upright, the cover outside face down and the bezel flange down. Use opaque filament with a matte black optical lip. ASA, a 0.4 mm nozzle, 0.2 mm layers and four perimeters are a starting point for the first article.
 
 | Qty per installation | Hardware |
 |---:|---|
@@ -61,7 +61,8 @@ Print one [fixed bracket](output/stl/fixed-bracket.stl), [cradle](output/stl/cra
 - **Optics.** Both bezels clear ST's 68° horizontal, 55° vertical and 81° diagonal fields, including corners. The gauge starts 23.55 mm above the reverse board datum with a 7.05 mm radius plus 0.55 mm of radial decenter allowance. At the 27.50 mm lip, the required radius is 10.97 mm and the opening is 11.50 mm. The lip stands about 2.44 mm ahead of the registered retaining ring. The gauge's launch plane is a design assumption. [ST optical specification, Table 2](../../references/cam-5943-081clr/CAM-5943-081CLR-data-brief.pdf#page=3)
 - **J1 and strain relief.** The bottom notch is 13.20 mm wide. A 7.2 × 3.0 mm gauge covers the 5 mm housing and its grip ears through a continuous 9 mm withdrawal. A 1 mm jaw fits on each side. The four leads run to a Ø4 mm sleeve and a fixed saddle before a modeled R20 bend. Sleeve size and bend radius are harness assumptions. [JST SH side-entry assembly and housing](https://www.jst.com/wp-content/uploads/2021/01/eSH.pdf)
 - **J2 service access.** The header model uses the FTSH-103-01-L-D drawing and registers in the six plated PCB holes. The installed bezel clears its posts. With the bezel off, an **8.0 × 5.2 mm** plug gauge reaches J2 normal to the board through the 8.8 × 6.0 mm cover opening. That gauge defines the available service-plug envelope. [Samtec FTSH drawing](https://suddendocs.samtec.com/catalog_english/ftsh_th.pdf)
-- **Controls and tools.** A straight Ø2 mm probe reaches Key1 while J1 moves. LED2 has a Ø1.2 mm sightline through a Ø2.4 mm bore angled 35° toward camera-view left. Both checks include both bezels. The dock and cover hardware clear a 52 mm approach for Ø7.4 mm M3 and Ø10 mm frame drivers, plus a rear Ø14 mm deep socket. Use a 5/32 in hex for the frame screws.
+- **Status LED.** LED2 is 22.285 mm right and 5.495 mm down from the upper-left board corner. View it from the upper right through the Ø2.4 mm bore. The bore tilts 35° from the board normal, with its in-plane direction 15° from right toward the top edge. A Ø1.2 mm sightline clears both bezels, the MH2 screw and the installed J2 header. The nominal gap from the sightline to J2 is 0.44 mm.
+- **Controls and tools.** A straight Ø2 mm probe reaches Key1 with either bezel fitted while J1 moves. The dock and cover hardware clear a 52 mm approach for Ø7.4 mm M3 and Ø10 mm frame drivers, plus a rear Ø14 mm deep socket. Use a 5/32 in hex for the frame screws.
 - **Print files.** Each STL passed a single-body, watertight, positive-volume mesh check and a volume comparison with its CAD solid.
 
 ## First physical article
@@ -76,7 +77,7 @@ From the repository root, run the following with Python 3.12, uv and KiCad 10 wi
 uv run --no-project --python 3.12 mechanical/enclosure/enclosure.py
 ```
 
-`--lens-from-top 9.2` also builds and checks an intermediate bezel. `--prints-only` generates the meshes without KiCad. `--out DIRECTORY` selects another output location. To reuse an existing PCBA file, export it using `kicad-cli pcb export step --user-origin 150x98mm --no-dnp --subst-models` and pass its path with `--pcba-step`. The checked-in STEP assembly uses the board from `12e5bf8` (SHA-256 prefix `509d73a56c15` with CRLF line endings). The assembly fit checks also pass with the routing constraints in `117d6dd`. The assembly represents the engaged M2 threads at the tap-drill diameter.
+`--lens-from-top 9.2` also builds and checks an intermediate bezel. `--prints-only` generates the meshes without KiCad. `--out DIRECTORY` selects another output location. To reuse an existing PCBA file, export it using `kicad-cli pcb export step --user-origin 150x98mm --no-dnp --subst-models` and pass its path with `--pcba-step`. The supplied assembly uses the working [carrier PCB](../../rvcam.kicad_pcb) with Git blob ID `0bbf400ec259b8061b109574e747cb78675c96dc` (compare with `git hash-object rvcam.kicad_pcb`). The assembly represents the engaged M2 threads at the tap-drill diameter.
 
 To check the carrier datums and mounting reserves with KiCad's bundled Python on Windows, run
 

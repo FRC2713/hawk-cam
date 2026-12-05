@@ -183,6 +183,7 @@ def check_installation(board, header, tray, lid, bracket, guards, tube, hardware
                     e.WIRE_Z-1, e.WIRE_Z+1) for dx in (-4.6, 3.6)]
     stylus = e.pin(*pcb.KEY, 3.13, 55, 2)
     sight = e.led_sight(1.2)
+    clear("LED2 sightline past J2", sight, [header])
     service_plug = e.service_port(pcb.THICKNESS+2.51, 58, 0)
     cord, tie = e.cable(), e.strap()
     clear("seated tie", tie, [bracket, cord])

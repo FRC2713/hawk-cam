@@ -11,7 +11,7 @@ The four-layer carrier measures **28 × 26 mm**. Dimensions below use the upper-
 | J1 USB harness | (5.50, 22.60) | Reverse. The right-angle JST opens toward the bottom edge. Its nominal body face is recessed 0.83 mm from the cut. |
 | Key1 recovery | (3.00, 21.50) | Camera face. The top actuator can be approached independently of the harness. |
 | J2 service header | (25.45, 7.95) | Camera face. Allow access normal to the board for the 2 × 3 service plug. |
-| LED2 status | (6.25, 4.30) | Camera face. Use this emitter center for the sightline. |
+| LED2 status | (22.285, 5.495) | Camera face, beside J2. The enclosure sightline exits toward the upper right. |
 
 At the registered H1 position, the 8.90 × 2.90 mm courtyard clears both front-side flex keepouts by 0.05 mm along the flex. The nominal connector body is 2.40 mm from the board edge. Review that spacing against the 2.50 mm assembly guideline when panelizing. [Camera connector footprint](../../lib/rvlib.pretty/CONN-SMD_BM28B0.6-30DS-2-0.35V-51.kicad_mod) · [Assembly spacing rules](../jlcpcb/README.md)
 
@@ -21,7 +21,7 @@ The solid and dashed circles on `User.Drawings` mark the STEP and data-brief len
 
 **PCB retention.** Use three M2 screws on insulating cradle bosses. MH1, MH2 and MH3 are centered at **(2.70, 2.70), (25.30, 2.70), and (25.30, 23.30) mm**, respectively. The top pair spans 22.60 mm and the right pair spans 20.60 mm. Each Ø2.20 mm non-plated drill leaves 1.60 mm of laminate to either adjoining edge. The Ø5.00 mm screw-head, boss and straight-tool envelope stays 0.20 mm inside both edges. The footprints reserve that envelope on both faces and all four copper layers. [Mounting footprint](../../lib/rvlib.pretty/MountingHole_M2_2.2mm_5mm_Keepout.kicad_mod) · [Carrier layout](../../rvcam.kicad_pcb)
 
-Across all three mounts and both faces, the closest component courtyard to the Ø5.00 mm envelope is R38 at MH1, with 0.096 mm clearance. The closest copper land is R15 at MH1, with 0.285 mm clearance. A straight Ø5.00 mm cylindrical gauge cleared the fitted component STEP solids, including the registered camera, by at least 0.30 mm. J2 was checked by its lands and courtyard. The enclosure uses Ø4.80 mm tapped insulating bosses, M2 × 6 screws and a separately fastened cover. Its assembly checks use a dimensional J2 model and a gauge for the service plug with the bezel removed. Record the board revision and measured lens center from a seated production sample when selecting its bezel. [Front and reverse placement views](carrier-placement.png) · [Enclosure mounting plan and fit checks](../../mechanical/enclosure/README.md)
+FB2 on the reverse face is the closest component to the Ø5.00 mm mounting envelope. At MH3 the nominal clearance is 0.0045 mm to its courtyard and 0.250 mm to its nearest copper land. The Ø4.80 mm insulating boss clears the modeled ferrite body by 0.30 mm. The enclosure uses M2 × 6 screws and a separately fastened cover. Its assembly checks use a dimensional J2 model and a gauge for the service plug with the bezel removed. Record the board revision and measured lens center from a seated production sample when selecting its bezel. [Front and reverse placement views](carrier-placement.png) · [Enclosure mounting plan and fit checks](../../mechanical/enclosure/README.md)
 
 ## Mating orientation and contact map
 

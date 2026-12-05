@@ -78,8 +78,8 @@ def insert_pilot(x, y, top, bottom):
 
 
 def led_sight(diameter):
-    # Look in from camera-view left, past the shoulder of either lens guard.
-    return Pos(*pcb.LED, 2.13) * Rot(0, -35, 0) * Cylinder(diameter / 2, 60, align=BOTTOM)
+    # Aim outboard past the guard, angled toward the top edge to clear J2.
+    return Pos(*pcb.LED, 2.13) * Rot(Z=15) * Rot(Y=35) * Cylinder(diameter / 2, 60, align=BOTTOM)
 
 
 def harness_notch():
