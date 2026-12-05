@@ -8379,11 +8379,11 @@
 	(footprint "Resistor_SMD:R_0201_0603Metric"
 		(layer "F.Cu")
 		(uuid "70e81ab0-29ec-4248-80b8-b17359a7a042")
-		(at 142.3125 120.77325 90)
+		(at 149.8125 123.125)
 		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
 		(tags "resistor")
 		(property "Reference" "R23"
-			(at 0 -1.05 270)
+			(at 0 -1.05 180)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "31607eff-a411-4361-a6ce-e2292b36293e")
@@ -8395,7 +8395,7 @@
 			)
 		)
 		(property "Value" "4.7K"
-			(at 0 1.05 270)
+			(at 0 1.05 180)
 			(layer "F.Fab")
 			(uuid "3925d66c-89ea-4287-983f-df97c9598dc6")
 			(effects
@@ -8406,7 +8406,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C270346"
-			(at 0 0 270)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "027c0539-b662-4a39-95e5-a0f613ce3947")
@@ -8417,7 +8417,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 0 0 270)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a2443b85-24db-47de-a51e-4a511ec62e57")
@@ -8428,7 +8428,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 270)
+			(at 0 0 180)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "8f12e36e-8e42-4696-b30c-07611d799d7d")
@@ -8440,7 +8440,7 @@
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 0 0 270)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ff46b16f-bfca-4126-a8f1-cac96db0da67")
@@ -8452,7 +8452,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at 0 0 270)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9740e1a4-186f-4a5c-bb44-f552655c82f1")
@@ -8464,7 +8464,7 @@
 			)
 		)
 		(property "MPN" "0201WMF4701TEE"
-			(at 0 0 270)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3a534131-dd9f-4c41-addb-7591c7ab6478")
@@ -8476,7 +8476,7 @@
 			)
 		)
 		(property "LCSC Part" "C270346"
-			(at 0 0 270)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "90eb31a2-0a83-48ab-a9fb-596d293cd3cd")
@@ -8488,7 +8488,7 @@
 			)
 		)
 		(property "LCSC URL" "https://www.lcsc.com/product-detail/C270346.html"
-			(at 0 0 270)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "83be4acf-922b-4276-978b-79e6dcc34a92")
@@ -8500,7 +8500,7 @@
 			)
 		)
 		(property "Power" "50mW"
-			(at 0 0 270)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3d6f7157-b741-4957-806b-1fe5173c1f50")
@@ -8512,7 +8512,7 @@
 			)
 		)
 		(property "Voltage" "25V"
-			(at 0 0 270)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e493cdad-f57d-4d23-8249-c40fb24293fd")
@@ -8551,7 +8551,7 @@
 			(uuid "8f79291c-f460-46cf-a413-268086d06383")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 -0.68 270)
+			(at 0 -0.68 180)
 			(layer "F.Fab")
 			(uuid "e0eb3308-342f-4c5d-b662-4dd0a92bcdc9")
 			(effects
@@ -8562,21 +8562,21 @@
 			)
 		)
 		(pad "" smd roundrect
-			(at -0.345 0 90)
+			(at -0.345 0)
 			(size 0.318 0.36)
 			(layers "F.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "7b9e7e7d-7182-41f3-a2a9-5cca2c1f00ef")
 		)
 		(pad "" smd roundrect
-			(at 0.345 0 90)
+			(at 0.345 0)
 			(size 0.318 0.36)
 			(layers "F.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "fc4201a9-476f-41e4-bdf6-92f6e20b35dc")
 		)
 		(pad "1" smd roundrect
-			(at -0.32 0 90)
+			(at -0.32 0)
 			(size 0.46 0.4)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
@@ -8585,7 +8585,7 @@
 			(uuid "76bf552d-7d33-4d7e-8792-7898b08745a4")
 		)
 		(pad "2" smd roundrect
-			(at 0.32 0 90)
+			(at 0.32 0)
 			(size 0.46 0.4)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
@@ -8609,11 +8609,11 @@
 	(footprint "Resistor_SMD:R_0201_0603Metric"
 		(layer "F.Cu")
 		(uuid "73278b38-ac79-48c7-8699-34746a5aea07")
-		(at 151.625 123.125 180)
+		(at 151.625 123.125)
 		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
 		(tags "resistor")
 		(property "Reference" "R22"
-			(at 0 -1.05 0)
+			(at 0 -1.05 180)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "163d7d79-5ea1-40c4-b8dd-f6361badda13")
@@ -8625,7 +8625,7 @@
 			)
 		)
 		(property "Value" "4.7K"
-			(at 0 1.05 0)
+			(at 0 1.05 180)
 			(layer "F.Fab")
 			(uuid "fa6ada69-12e8-4312-9e40-1e143ecdeb4a")
 			(effects
@@ -8636,7 +8636,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C270346"
-			(at 0 0 0)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8ced94a9-8392-4e7b-869d-31d38ec40525")
@@ -8647,7 +8647,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 0 0 0)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d9a33290-fd46-4384-8656-f527eb313552")
@@ -8658,7 +8658,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 180)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "7b6b1c89-5ee2-4b82-9b08-18a47966f754")
@@ -8670,7 +8670,7 @@
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 0 0 0)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e64bd47e-f0d8-456b-976c-0daac41afa39")
@@ -8682,7 +8682,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at 0 0 0)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f750499f-e7f3-46b0-ac1f-8637672b7253")
@@ -8694,7 +8694,7 @@
 			)
 		)
 		(property "MPN" "0201WMF4701TEE"
-			(at 0 0 0)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a19263fc-d835-42d4-b92a-58dcb0314d70")
@@ -8706,7 +8706,7 @@
 			)
 		)
 		(property "LCSC Part" "C270346"
-			(at 0 0 0)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "281d76cd-4fb8-4230-9e91-3026f3c9a8d7")
@@ -8718,7 +8718,7 @@
 			)
 		)
 		(property "LCSC URL" "https://www.lcsc.com/product-detail/C270346.html"
-			(at 0 0 0)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "972bd144-e07a-46d0-9bbd-435a212594db")
@@ -8730,7 +8730,7 @@
 			)
 		)
 		(property "Power" "50mW"
-			(at 0 0 0)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "58404fcf-370b-4e47-996a-04cd782ce85e")
@@ -8742,7 +8742,7 @@
 			)
 		)
 		(property "Voltage" "25V"
-			(at 0 0 0)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "33237598-141b-4788-a66a-1313279ad102")
@@ -8781,7 +8781,7 @@
 			(uuid "0d1fa964-df8a-4445-87d1-163c2e69f065")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 -0.68 0)
+			(at 0 -0.68 180)
 			(layer "F.Fab")
 			(uuid "c7a697d3-27fb-4d6d-863b-6e0a074d5dec")
 			(effects
@@ -8792,21 +8792,21 @@
 			)
 		)
 		(pad "" smd roundrect
-			(at -0.345 0 180)
+			(at -0.345 0)
 			(size 0.318 0.36)
 			(layers "F.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "18768a2c-e469-407c-bd01-e3347e79cadf")
 		)
 		(pad "" smd roundrect
-			(at 0.345 0 180)
+			(at 0.345 0)
 			(size 0.318 0.36)
 			(layers "F.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "d76b9d43-24e5-47bc-9ce3-034e03429e21")
 		)
 		(pad "1" smd roundrect
-			(at -0.32 0 180)
+			(at -0.32 0)
 			(size 0.46 0.4)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
@@ -8815,7 +8815,7 @@
 			(uuid "c06fa851-8c17-4361-97db-b427d57f101f")
 		)
 		(pad "2" smd roundrect
-			(at 0.32 0 180)
+			(at 0.32 0)
 			(size 0.46 0.4)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
@@ -46500,6 +46500,14 @@
 		(uuid "6b535738-a237-5f47-9888-f9c23aebb482")
 	)
 	(segment
+		(start 151.325 121.926)
+		(end 151.185 122.07)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "6b5f53ae-3b0b-584e-983f-ebaf96f41f58")
+	)
+	(segment
 		(start 151.185 122.07)
 		(end 150.35 122.07)
 		(width 0.25)
@@ -46644,6 +46652,14 @@
 		(uuid "978f3847-2fad-468d-9bd6-1b86ef5f33e0")
 	)
 	(segment
+		(start 151.384 121.535)
+		(end 151.382 121.919)
+		(width 0.14)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "9927f40f-36d3-5676-9b4f-c74e947f094e")
+	)
+	(segment
 		(start 146.32 121.9)
 		(end 145.48 121.9)
 		(width 0.25)
@@ -46746,14 +46762,6 @@
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "b513a1c5-d5b0-4a95-9905-5e3c5412d8e9")
-	)
-	(segment
-		(start 151.4 121.535)
-		(end 151.4 121.855)
-		(width 0.14)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "bb3127dc-48f7-5266-a89d-0c4625624ae1")
 	)
 	(segment
 		(start 143.81 120.01)
@@ -46922,14 +46930,6 @@
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "f66f23a9-e1eb-5e0b-b412-28d44a8b493e")
-	)
-	(segment
-		(start 151.4 121.855)
-		(end 151.185 122.07)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "f6faf344-4d04-5fa2-b041-18b41ada2f77")
 	)
 	(segment
 		(start 157.85375 103.178058)
@@ -52748,12 +52748,12 @@
 		(uuid "1178cff1-722b-54ec-95d2-91b3a5a2b8c4")
 	)
 	(segment
-		(start 151.906977 123.27907)
-		(end 151.906977 123.441861)
+		(start 150.421875 123.671875)
+		(end 150.71875 123.671875)
 		(width 0.3)
 		(layer "F.Cu")
 		(net "CAM_IO_1V8")
-		(uuid "1bc86d92-666d-5f20-a726-c407877c4d95")
+		(uuid "12a8838d-30ca-5c56-b39b-1f9d0521619c")
 	)
 	(segment
 		(start 149.813953 123.697674)
@@ -52762,6 +52762,14 @@
 		(layer "F.Cu")
 		(net "CAM_IO_1V8")
 		(uuid "1d21f51b-639b-53af-9432-368871db3951")
+	)
+	(segment
+		(start 149.813953 123.697674)
+		(end 150.390625 123.703125)
+		(width 0.3)
+		(layer "F.Cu")
+		(net "CAM_IO_1V8")
+		(uuid "1edb3fbf-5b9a-593c-ad12-f2a8ff304b78")
 	)
 	(segment
 		(start 148.364706 122.258824)
@@ -52788,6 +52796,14 @@
 		(uuid "4e463871-bc5f-53c3-83a8-3e26068cfe9b")
 	)
 	(segment
+		(start 150.390625 123.703125)
+		(end 150.421875 123.671875)
+		(width 0.3)
+		(layer "F.Cu")
+		(net "CAM_IO_1V8")
+		(uuid "54045233-b046-5a1c-8aff-e38f4c999b00")
+	)
+	(segment
 		(start 147.941176 123.058824)
 		(end 147.870588 123.129412)
 		(width 0.3)
@@ -52802,14 +52818,6 @@
 		(layer "F.Cu")
 		(net "CAM_IO_1V8")
 		(uuid "888e9f4e-9222-5f21-9efc-d2399d35af00")
-	)
-	(segment
-		(start 151.651164 123.697674)
-		(end 149.813953 123.697674)
-		(width 0.3)
-		(layer "F.Cu")
-		(net "CAM_IO_1V8")
-		(uuid "9907bc04-1542-5185-8da3-115afc6054d1")
 	)
 	(segment
 		(start 148.411765 122.682352)
@@ -52844,12 +52852,12 @@
 		(uuid "d8afcbc4-e1c5-5b90-9f48-5c56be6bcbe6")
 	)
 	(segment
-		(start 151.906977 123.441861)
-		(end 151.651164 123.697674)
+		(start 150.71875 123.671875)
+		(end 151.133373 123.243014)
 		(width 0.3)
 		(layer "F.Cu")
 		(net "CAM_IO_1V8")
-		(uuid "e33d2a3b-6dd7-54e5-83ec-fbece2468ef5")
+		(uuid "e7681bea-f328-519f-8d73-f74c7f4a7284")
 	)
 	(segment
 		(start 142.38889 118.26389)
@@ -52956,44 +52964,52 @@
 		(uuid "96ece01b-902c-556e-b6e8-e524e83b756c")
 	)
 	(segment
-		(start 152.1 122.135)
-		(end 151.491 122.744)
+		(start 151.733 122.267)
+		(end 151.472 122.43)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "MIPI_I2C_SCL")
+		(uuid "051376a4-5e9f-5813-a195-51bb9b1949ce")
+	)
+	(segment
+		(start 151.749 121.535)
+		(end 151.733 122.267)
+		(width 0.14)
+		(layer "F.Cu")
+		(net "MIPI_I2C_SCL")
+		(uuid "74d009a2-4101-5e80-a9ad-ecba0c9b8086")
+	)
+	(segment
+		(start 151.472 122.43)
+		(end 150.295951 122.999053)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "MIPI_I2C_SCL")
+		(uuid "82cb3dca-ef51-52e4-9f85-9cefadcd1928")
+	)
+	(segment
+		(start 152.177 122.55)
+		(end 152.081405 122.98)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "MIPI_I2C_SDA")
-		(uuid "0a01b360-9a55-526a-b0ef-f6e355a40bb6")
+		(uuid "101fe730-38f9-5140-809f-ac3fff40e73f")
 	)
 	(segment
-		(start 151.395349 122.837209)
-		(end 151.465116 122.767442)
+		(start 152.155 122.17)
+		(end 152.177 122.55)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "MIPI_I2C_SDA")
-		(uuid "0ee9b38c-8a29-599d-9bd2-fbf397b5a316")
+		(uuid "610c3bed-fad1-5b68-83b4-ce72da9ab26e")
 	)
 	(segment
-		(start 151.395349 122.976744)
-		(end 151.395349 122.837209)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "MIPI_I2C_SDA")
-		(uuid "32f25965-a29f-59bb-8c29-8a75dc593592")
-	)
-	(segment
-		(start 152.1 121.535)
-		(end 152.1 122.135)
+		(start 152.098 121.535)
+		(end 152.097 122.16)
 		(width 0.14)
 		(layer "F.Cu")
 		(net "MIPI_I2C_SDA")
-		(uuid "4d5c2238-58e5-5a2a-8b00-eb92dcfe396b")
-	)
-	(segment
-		(start 151.465116 122.767442)
-		(end 151.491 122.744)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "MIPI_I2C_SDA")
-		(uuid "a6931dc7-95ad-5881-870d-d9b774b70169")
+		(uuid "fd6922b2-3504-55b6-97fc-f846cfc4bd4e")
 	)
 	(segment
 		(start 153.07 118.6)
