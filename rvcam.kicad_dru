@@ -15,9 +15,14 @@
 
 # JLC04161H-3313 outer microstrip, referenced to the adjacent ground plane.
 # The project net classes supply the routing widths and differential gap.
-(rule "In1 and In2 are GND reference planes"
-    (layer inner)
+(rule "In1 is a GND reference plane"
+    (layer In1.Cu)
     (condition "A.NetName != 'GND'")
+    (constraint disallow track zone))
+
+(rule "In2 is GND except the local 2.8 V camera pour"
+    (layer In2.Cu)
+    (condition "A.NetName != 'GND' && !(A.NetName == '' && A.Name == 'Camera 2.8 V local pour extent') && (A.NetName != 'CAM_VANA_2V8' || A.Type != 'Zone' || !A.enclosedByArea('Camera 2.8 V local pour extent'))")
     (constraint disallow track zone))
 
 (rule "Do not route schematic no-connects"
