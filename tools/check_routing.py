@@ -13,7 +13,7 @@ from routing_angles import angle_runs
 
 REFERENCE = {pcb.F_Cu: pcb.In1_Cu, pcb.B_Cu: pcb.In2_Cu}
 EDGE_CLASSES = {"CSI_100ohm", "USB_90ohm"}
-CONTROLLED = EDGE_CLASSES | {"FSPI_50ohm", "Camera_MCLK"}
+CONTROLLED = EDGE_CLASSES | {"FSPI_50ohm", "Camera_MCLK", "Crystal"}
 PLANE_MARGIN = pcb.FromMM(1.016)  # Rockchip's 40 mil, measured from the track edge
 STITCH_RADIUS = pcb.FromMM(1.0)
 BYPASS_LIMIT = pcb.FromMM(3.0)
@@ -284,7 +284,7 @@ def main():
     pending = check_bypasses(board, issues)
     d1_vias = check_d1(board, gnd_vias, {v.m_Uuid.AsString() for v in stitches}, issues)
     segments, vias = check_signals(board, tracks, planes, stitches, issues)
-    escapes = list(angle_runs(board, CONTROLLED | {"Crystal"}))
+    escapes = list(angle_runs(board, CONTROLLED))
     angle_issues = [escape.describe() for escape in escapes if not escape.allowed]
     for message in sorted(issues):
         print(message)
