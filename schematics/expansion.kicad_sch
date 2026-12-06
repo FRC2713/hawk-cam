@@ -1509,6 +1509,28 @@
 		)
 		(uuid "f24754f5-2fc3-5ce9-81d9-2eb92d3963ef")
 	)
+	(text "LED2 draws ≈ 1.5 mA at 3.15 V (VF ≈ 1.6 V)."
+		(exclude_from_sim yes)
+		(at 180.34 62.23 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left top)
+		)
+		(uuid "39c116db-b47a-5455-8982-45a95305fd3d")
+	)
+	(text "C25/C26 give 9 pF in series.\nY1's 12 pF load leaves 3 pF for pins and traces."
+		(exclude_from_sim yes)
+		(at 19.05 140.97 0)
+		(effects
+			(font
+				(size 1.15 1.15)
+			)
+			(justify left top)
+		)
+		(uuid "4f7cad2e-25fc-5f9d-9ca8-99f8c29e27be")
+	)
 	(text "UART2_M1   /   3.3 V, 115200 8N1"
 		(exclude_from_sim no)
 		(at 19.05 27.94 0)

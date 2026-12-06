@@ -1445,6 +1445,17 @@
 		)
 		(uuid "f3a9ab1b-f7c8-5ffd-961a-47366dab084f")
 	)
+	(text "R25/C37 nominal pole ≈ 1.6 MHz"
+		(exclude_from_sim yes)
+		(at 24.13 150.5 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left top)
+		)
+		(uuid "fa408e2c-d73f-573e-8fe2-08d68f070708")
+	)
 	(text "C70 (22 µF) at H1 pin 29"
 		(exclude_from_sim no)
 		(at 81.28 113.03 0)

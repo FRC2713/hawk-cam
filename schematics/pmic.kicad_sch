@@ -1259,7 +1259,7 @@
 		)
 		(uuid "98b278ab-25c1-51fe-9105-1427fa09fb19")
 	)
-	(text "0.8994 V   /   1 MHz forced PWM"
+	(text "0.8994 V = 0.6 V(1+R34/R35), 1 MHz FPWM"
 		(exclude_from_sim no)
 		(at 26.67 20.066 0)
 		(effects
@@ -1282,7 +1282,7 @@
 		)
 		(uuid "a2c0e573-3b49-554f-afb9-0bfba4f750a0")
 	)
-	(text "Start at 3.76 V typ."
+	(text "3.76 V on, 3.21 V off typ.\nR39 || 500 kΩ at startup"
 		(exclude_from_sim no)
 		(at 27.94 49.53 0)
 		(effects
@@ -1293,7 +1293,7 @@
 		)
 		(uuid "a497b287-a1bc-5160-bde8-c95cf8879ad9")
 	)
-	(text "3.150 V   /   2.5 MHz"
+	(text "3.150 V = 0.6 V(1 + R30/R31), 2.5 MHz"
 		(exclude_from_sim no)
 		(at 26.67 131.826 0)
 		(effects
@@ -1327,7 +1327,7 @@
 		)
 		(uuid "afeb07b5-1b9d-539a-843f-940847187f32")
 	)
-	(text "1.776 V   /   2.5 MHz"
+	(text "1.776 V ≈ 0.6 V(1 + R36/R38), 2.5 MHz"
 		(exclude_from_sim no)
 		(at 26.67 75.946 0)
 		(effects
