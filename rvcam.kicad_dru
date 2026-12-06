@@ -55,6 +55,12 @@
     (constraint diff_pair_gap (min 7mil) (opt 8mil) (max 9mil))
     (severity warning))
 
+# The project routing checker measures the complete escape back to its pad or via.
+(rule "Ordinary off-angle segment over 1 mm"
+    (condition "A.Type == 'Track' && !(A.hasNetclass('CSI_100ohm') || A.hasNetclass('USB_90ohm') || A.hasNetclass('FSPI_50ohm') || A.hasNetclass('Camera_MCLK') || A.hasNetclass('Crystal')) && A.Start_X != A.End_X && A.Start_Y != A.End_Y && (A.End_X - A.Start_X) != (A.End_Y - A.Start_Y) && (A.End_X - A.Start_X) != (A.Start_Y - A.End_Y)")
+    (constraint track_segment_length (max 1mm))
+    (severity warning))
+
 (rule "Default routing width"
     (constraint track_width (min 0.2mm) (opt 0.2mm) (max 0.2mm)))
 

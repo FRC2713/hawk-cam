@@ -1,4 +1,4 @@
-"""Check rvcam return paths against fresh KiCad 10 zone fills, in memory."""
+"""Check rvcam return paths, bypass connections and ordinary track escapes."""
 
 import argparse
 import heapq
@@ -7,6 +7,8 @@ from collections import defaultdict
 from pathlib import Path
 
 import pcbnew as pcb
+
+from routing_angles import angle_runs
 
 
 REFERENCE = {pcb.F_Cu: pcb.In1_Cu, pcb.B_Cu: pcb.In2_Cu}
@@ -282,11 +284,17 @@ def main():
     pending = check_bypasses(board, issues)
     d1_vias = check_d1(board, gnd_vias, {v.m_Uuid.AsString() for v in stitches}, issues)
     segments, vias = check_signals(board, tracks, planes, stitches, issues)
+    escapes = list(angle_runs(board, CONTROLLED | {"Crystal"}))
+    angle_issues = [escape.describe() for escape in escapes if not escape.allowed]
     for message in sorted(issues):
         print(message)
     print(f"{len(issues)} return-path findings, {segments} controlled track segments/arcs, "
           f"{vias} controlled vias, {d1_vias}/2 D1 via areas populated, {pending}/8 bypass paths still open.")
-    return int(bool(issues))
+    for message in sorted(angle_issues):
+        print(message)
+    print(f"{len(angle_issues)} ordinary routing angle findings, "
+          f"{len(escapes) - len(angle_issues)} off-angle pad/via escapes within 1 mm.")
+    return int(bool(issues or angle_issues))
 
 
 if __name__ == "__main__":

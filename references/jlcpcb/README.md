@@ -107,6 +107,8 @@ From the project directory, the first command fails on native DRC errors, includ
 & "$env:ProgramFiles/KiCad/10.0/bin/python.exe" tools/check_routing.py rvcam.kicad_pcb
 ```
 
+Route ordinary copper horizontally, vertically or on 45° diagonals. KiCad flags individual off-angle segments over 1 mm. The project checker also traces connected pieces back to a pad or via and reports escapes that exceed 1 mm in total or lack a terminal. These angle checks exclude CSI, USB, flash SPI, camera master clock and crystal routes.
+
 ## Assembly checks
 
 - KiCad warns about pasted, numbered SMD copper lands with a dimension below JLCPCB’s general 0.25 × 0.25 mm guidance. The Standard service also lists 0.35 mm pitch. For fine-pitch packages, check the manufacturer’s land pattern and have JLCPCB confirm the copper, mask and paste geometry together. [Rigid PCB capabilities](https://jlcpcb.com/capabilities/pcb-capabilities) · [Assembly capabilities](https://jlcpcb.com/capabilities/pcb-assembly-capabilities)
