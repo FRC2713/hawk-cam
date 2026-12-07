@@ -1,4 +1,4 @@
-# rvcam capacitor audit
+# hawk-cam capacitor audit
 
 The USB-powered RV1103G1 schematic has two unpopulated capacitor positions, C39 and C82. The capacitances below are typical values interpolated from Samsung and Murata DC-bias curves at 25 °C using the DC voltage across each capacitor. The input stage is screened through the U5 OVLO window (6.50 V nominal, 6.66 V maximum static trip), well within the 3–17 V operating range of U3/U4/U6/U8 (`TPS62903RPJR`). X5R parts are rated to +85 °C at the component. [Purchasing BOM and datasheets](lcsc-passives.csv) · [TI input switch](https://www.ti.com/lit/ds/symlink/tps25947.pdf) · [TI PoL buck][tps62903] · [TI camera LDO][tps7a20] · [TI camera load switch][tps22919]
 

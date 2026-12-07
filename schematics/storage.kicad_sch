@@ -5,7 +5,7 @@
 	(uuid "1f52ba40-b987-5c93-a6d7-6d3155ee0449")
 	(paper "USLetter")
 	(title_block
-		(title "rvcam - Storage")
+		(title "hawk-cam - Storage")
 	)
 	(lib_symbols
 		(symbol "Device:C"
@@ -1352,7 +1352,7 @@
 			(uuid "ce0b83da-523f-4889-8736-c9c379d2aee0")
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/a359e9b1-b20d-55cf-bd01-345083eb2f22"
 					(reference "#PWR0087")
 					(unit 1)
@@ -1508,7 +1508,7 @@
 			(uuid "1de77425-77d2-4632-8ffb-f96d3013227f")
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/a359e9b1-b20d-55cf-bd01-345083eb2f22"
 					(reference "R13")
 					(unit 1)
@@ -1664,7 +1664,7 @@
 			(uuid "902419f1-f320-4ece-ba7c-5fd76671f44c")
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/a359e9b1-b20d-55cf-bd01-345083eb2f22"
 					(reference "C31")
 					(unit 1)
@@ -1820,7 +1820,7 @@
 			(uuid "958322ff-dd4b-47cd-a984-f3b8f6236a57")
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/a359e9b1-b20d-55cf-bd01-345083eb2f22"
 					(reference "R11")
 					(unit 1)
@@ -1895,7 +1895,7 @@
 			(uuid "95bc0e25-352b-4208-a99d-244ddf081e58")
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/a359e9b1-b20d-55cf-bd01-345083eb2f22"
 					(reference "#PWR0044")
 					(unit 1)
@@ -2028,7 +2028,7 @@
 			(uuid "48081981-878c-42df-8f34-0926ddc32137")
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/a359e9b1-b20d-55cf-bd01-345083eb2f22"
 					(reference "U2")
 					(unit 1)
@@ -2102,7 +2102,7 @@
 			(uuid "9017be80-7662-4398-aaaf-d568f66a6465")
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/a359e9b1-b20d-55cf-bd01-345083eb2f22"
 					(reference "#PWR0045")
 					(unit 1)
@@ -2258,7 +2258,7 @@
 			(uuid "1a6a4c0b-ddbd-4f9a-889e-21e4bedba146")
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/a359e9b1-b20d-55cf-bd01-345083eb2f22"
 					(reference "R10")
 					(unit 1)
@@ -2333,7 +2333,7 @@
 			(uuid "c0f2cacb-9065-4827-8ad5-37e8b372aaa0")
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/a359e9b1-b20d-55cf-bd01-345083eb2f22"
 					(reference "#PWR0049")
 					(unit 1)

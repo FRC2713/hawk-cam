@@ -1,4 +1,4 @@
-# JLCPCB rules for rvcam
+# JLCPCB rules for hawk-cam
 
 Use **Standard PCB Assembly** for this revision. The schematic has 81 fitted 0201 parts and a 0.35 mm pitch RV1103G1. JLCPCB lists 01005 and 0.35 mm IC pitch for Standard, and 0402 and 0.40 mm for Economic. [Assembly capabilities](https://jlcpcb.com/capabilities/pcb-assembly-capabilities)
 
@@ -6,7 +6,7 @@ The [offline capability archive](capabilities-2026-11-26.zip) contains the full 
 
 ## Active KiCad rules
 
-Order **JLC04161H-3313** with controlled impedance, rigid four-layer FR-4, 1.6 mm nominal thickness, 1 oz outer copper, 0.5 oz inner copper, green solder mask, CNC-routed edges and tented through vias. Select Nan Ya NP-155F to match JLCPCB’s calculator. The 3313 prepreg between each outer signal layer and its reference plane is 0.0994 mm thick (εr 4.10). The center core dielectric is 1.265 mm thick (εr 4.43 for NP-155F cores over 0.70 mm). [JLCPCB stackup table](https://jlcpcb.com/impedance) · [JLCPCB’s NP-155F material table](https://rs.jlcpcb.com/static/image/blog/pcb/nan-ya-plastics-np-155f.png) · [Board stackup](../../rvcam.kicad_pcb)
+Order **JLC04161H-3313** with controlled impedance, rigid four-layer FR-4, 1.6 mm nominal thickness, 1 oz outer copper, 0.5 oz inner copper, green solder mask, CNC-routed edges and tented through vias. Select Nan Ya NP-155F to match JLCPCB’s calculator. The 3313 prepreg between each outer signal layer and its reference plane is 0.0994 mm thick (εr 4.10). The center core dielectric is 1.265 mm thick (εr 4.43 for NP-155F cores over 0.70 mm). [JLCPCB stackup table](https://jlcpcb.com/impedance) · [JLCPCB’s NP-155F material table](https://rs.jlcpcb.com/static/image/blog/pcb/nan-ya-plastics-np-155f.png) · [Board stackup](../../hawk-cam.kicad_pcb)
 
 | Feature | Project setting in mm |
 | --- | --- |
@@ -19,7 +19,7 @@ Order **JLC04161H-3313** with controlled impedance, rigid four-layer FR-4, 1.6 m
 | Solder mask | Pad openings at 1:1, green mask web 0.10, opening to foreign copper 0.09. KiCad flags merged openings that bridge different nets. |
 | Silkscreen | 1.00 text height, 0.15 text and graphic stroke, 0.15 clearance to exposed pads. |
 
-Board Setup holds the global constraints and router presets. The board file holds mask plotting settings. The custom rule file adds the checks for individual object types. The community rules and their pass/fail boards were a cross-check. The numerical limits here follow JLCPCB’s published tables. [Project settings](../../rvcam.kicad_pro) · [Custom rules](../../rvcam.kicad_dru) · [KiCad rule reference](https://docs.kicad.org/10.0/en/pcbnew/pcbnew.html#custom_design_rules) · [Community rules with tests](https://github.com/tinfever/KiCAD-Custom-DRC-Rules-for-JLCPCB-with-Unit-Tests)
+Board Setup holds the global constraints and router presets. The board file holds mask plotting settings. The custom rule file adds the checks for individual object types. The community rules and their pass/fail boards were a cross-check. The numerical limits here follow JLCPCB’s published tables. [Project settings](../../hawk-cam.kicad_pro) · [Custom rules](../../hawk-cam.kicad_dru) · [KiCad rule reference](https://docs.kicad.org/10.0/en/pcbnew/pcbnew.html#custom_design_rules) · [Community rules with tests](https://github.com/tinfever/KiCAD-Custom-DRC-Rules-for-JLCPCB-with-Unit-Tests)
 
 ## Routing constraints
 
@@ -30,7 +30,7 @@ Board Setup holds the global constraints and router presets. The board file hold
 | L3 · In2.Cu | 15.2 µm | Continuous GND reference for B.Cu. |
 | L4 · B.Cu | 35 µm | Signals and local power. Start CSI at U1 on this face. Prefer it for USB and SPI NAND, and keep the Y1 crystal loop here. |
 
-The two ground planes give the camera link a nearby reference at both ends of its transition between U1 and H1. Both fills connect to J2-1. DRC reserves In1.Cu for GND. On In2.Cu it allows ordinary tracks inside their net-specific crossing areas and a camera 2.8 V pour inside its marked boundary. Put a GND stitch within 1.00 mm of each controlled-signal via, positioned symmetrically for a pair. After refill, verify the ground beneath each protected route, including its fanouts and via fields. [Board and reference planes](../../rvcam.kicad_pcb) · [Rockchip hardware guide, §3.2](../luckfox-pico/Hardware/Rockchip-RV1103G-RV1106G-hardware-design-guide-CN.pdf#page=38)
+The two ground planes give the camera link a nearby reference at both ends of its transition between U1 and H1. Both fills connect to J2-1. DRC reserves In1.Cu for GND. On In2.Cu it allows ordinary tracks inside their net-specific crossing areas and a camera 2.8 V pour inside its marked boundary. Put a GND stitch within 1.00 mm of each controlled-signal via, positioned symmetrically for a pair. After refill, verify the ground beneath each protected route, including its fanouts and via fields. [Board and reference planes](../../hawk-cam.kicad_pcb) · [Rockchip hardware guide, §3.2](../luckfox-pico/Hardware/Rockchip-RV1103G-RV1106G-hardware-design-guide-CN.pdf#page=38)
 
 The widths below use JLCPCB’s **non-coplanar** differential or single-ended model on either outer layer. Select rigid, four layers, 1.6 mm, 1 oz outer and 0.5 oz inner copper, then select **JLC04161H-3313**. The calculator lists this construction at 1.56 mm finished thickness with ±10% thickness tolerance. On 2026-11-30 its coated outer-layer model used εr 4.3 and returned the widths below. KiCad records the nominal 3313 material value of 4.10. [Impedance calculator](https://jlcpcb.com/pcb-impedance-calculator/) · [Calculator model and parameters](https://jlcpcb.com/help/article/user-guide-to-the-jlcpcb-impedance-calculator)
 
@@ -54,7 +54,7 @@ Route the four controlled classes with tracks and 0.45 mm diameter / 0.20 mm dri
 | `Ground` | 0.25 mm | Routed stubs. Use ground planes and direct local copper for power, bypass and ESD returns. |
 | `No_Connect` | — | The `unconnected-*` pattern protects 53 intentional single-pin nets. DRC forbids tracks, vias and pours on them. J1’s two unnumbered solder anchors have no electrical net. |
 
-All 81 routable nets have explicit assignments, including the optional U10/C82 timing connection. The four feedback dividers sense the output after the inductor. Take each VOS and divider pickup from the output capacitor’s positive pad and return the lower resistor to quiet ground. Size distribution copper for the load and allowable voltage drop. [Net assignments](../../rvcam.kicad_pro) · [Native DRC rules](../../rvcam.kicad_dru) · [TI TPS62903 layout](https://www.ti.com/lit/ds/symlink/tps62903.pdf)
+All 81 routable nets have explicit assignments, including the optional U10/C82 timing connection. The four feedback dividers sense the output after the inductor. Take each VOS and divider pickup from the output capacitor’s positive pad and return the lower resistor to quiet ground. Size distribution copper for the load and allowable voltage drop. [Net assignments](../../hawk-cam.kicad_pro) · [Native DRC rules](../../hawk-cam.kicad_dru) · [TI TPS62903 layout](https://www.ti.com/lit/ds/symlink/tps62903.pdf)
 
 ### Pad-local width exceptions
 
@@ -102,9 +102,9 @@ SPECCTRA is a PCB autorouter whose design and session formats are also used by e
 From the project directory, the first command fails on native DRC errors, including open connections. The second includes warnings. The third uses KiCad’s bundled Python and exits with status 1 for filled-copper findings. On the unrouted board, native DRC reports 352 open connections, two missing D1 vias, zero schematic parity entries and 243 warnings. The filled-copper summary counts the routes and vias it could check. After routing, require zero opens, zero DRC errors and zero parity entries, and review the warnings and return-path results. KiCad 10.0.7 caps assertion findings at 199. [KiCad DRC reporting limits](https://github.com/KiCad/kicad-source-mirror/blob/10.0.7/pcbnew/drc/drc_engine.cpp)
 
 ```powershell
-& "$env:ProgramFiles/KiCad/10.0/bin/kicad-cli.exe" pcb drc --refill-zones --format json --severity-error --exit-code-violations --schematic-parity --output "$env:TEMP/rvcam-drc-errors.json" rvcam.kicad_pcb
-& "$env:ProgramFiles/KiCad/10.0/bin/kicad-cli.exe" pcb drc --refill-zones --format json --severity-all --schematic-parity --output "$env:TEMP/rvcam-drc.json" rvcam.kicad_pcb
-& "$env:ProgramFiles/KiCad/10.0/bin/python.exe" tools/check_routing.py rvcam.kicad_pcb
+& "$env:ProgramFiles/KiCad/10.0/bin/kicad-cli.exe" pcb drc --refill-zones --format json --severity-error --exit-code-violations --schematic-parity --output "$env:TEMP/hawk-cam-drc-errors.json" hawk-cam.kicad_pcb
+& "$env:ProgramFiles/KiCad/10.0/bin/kicad-cli.exe" pcb drc --refill-zones --format json --severity-all --schematic-parity --output "$env:TEMP/hawk-cam-drc.json" hawk-cam.kicad_pcb
+& "$env:ProgramFiles/KiCad/10.0/bin/python.exe" tools/check_routing.py hawk-cam.kicad_pcb
 ```
 
 Route ordinary copper horizontally, vertically or on 45° diagonals. KiCad flags individual off-angle segments over 1 mm. The project checker also traces connected pieces back to a pad or via and reports escapes that exceed 1 mm in total or lack a terminal. These angle checks exclude CSI, USB, flash SPI, camera master clock and crystal routes.

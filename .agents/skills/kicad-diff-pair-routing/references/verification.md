@@ -7,9 +7,9 @@ $bin = Join-Path $env:ProgramFiles 'KiCad/10.0/bin'
 $kp = Join-Path $bin 'python.exe'
 $cli = Join-Path $bin 'kicad-cli.exe'
 $helpers = '.agents/skills/kicad-diff-pair-routing/scripts'
-$board = 'rvcam.kicad_pcb'
+$board = 'hawk-cam.kicad_pcb'
 $nets = 'MIPI_LVDS_CLK_P','MIPI_LVDS_CLK_N','MIPI_LVDS_D0_P','MIPI_LVDS_D0_N','MIPI_LVDS_D1_P','MIPI_LVDS_D1_N'
-$view = Join-Path $env:TEMP 'rvcam-pair-layers.svg'
+$view = Join-Path $env:TEMP 'hawk-cam-pair-layers.svg'
 ```
 
 **Constructing a rounded trunk.** For a scripted layout, give `pair_bends.py` the selected centerline vertices, track width, edge gap and centerline radius in millimeters. This example uses the CSI cross-section.
@@ -45,7 +45,7 @@ $selection = foreach ($net in $nets) { '--net'; $net }
 
 ```powershell
 & $kp tools/check_routing.py $board
-& $cli pcb drc --refill-zones --format json --severity-all --schematic-parity --output "$env:TEMP/rvcam-final-pair-drc.json" $board
+& $cli pcb drc --refill-zones --format json --severity-all --schematic-parity --output "$env:TEMP/hawk-cam-final-pair-drc.json" $board
 ```
 
 **Copper view.** Generate and inspect the actual SVG. Both panels have the same orientation and scale. The drawing shows the selected nets and nearby ground vias. Include relevant neighboring signal names when checking a congested launch. Inspect the board and filled copper separately for switch-node proximity, available escape corridors and reference-plane coverage.

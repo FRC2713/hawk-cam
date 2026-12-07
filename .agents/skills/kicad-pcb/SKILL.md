@@ -1,11 +1,11 @@
 ---
 name: kicad-pcb
-description: Review rvcam PCB edits and autorouter candidates using stock KiCad DRC, project routing checks, copper layer exports and 3D inspection.
+description: Review hawk-cam PCB edits and autorouter candidates using stock KiCad DRC, project routing checks, copper layer exports and 3D inspection.
 ---
 
-# Review layout changes on rvcam
+# Review layout changes on hawk-cam
 
-Use the project-root rvcam.kicad_pcb with its adjacent project and rule files. Save interactive edits before inspecting the file. For an autorouter experiment, copy the project to a temporary directory and keep the board basename. Capture a baseline before editing. Keep the active board under a single writer while comparing candidates.
+Use the project-root hawk-cam.kicad_pcb with its adjacent project and rule files. Save interactive edits before inspecting the file. For an autorouter experiment, copy the project to a temporary directory and keep the board basename. Capture a baseline before editing. Keep the active board under a single writer while comparing candidates.
 
 ## Check the saved copper
 
@@ -14,9 +14,9 @@ Run these PowerShell commands from the project root. Adjust the stock KiCad 10 i
 ```powershell
 $kiBin = Join-Path $env:ProgramFiles 'KiCad/10.0/bin'
 $out = New-Item -ItemType Directory (Join-Path $env:TEMP ([guid]::NewGuid().ToString()))
-& "$kiBin/kicad-cli.exe" pcb drc --refill-zones --exit-code-violations --format json -o "$out/drc.json" rvcam.kicad_pcb
-& "$kiBin/python.exe" tools/check_routing.py rvcam.kicad_pcb
-& "$kiBin/kicad-cli.exe" pcb export svg --mode-multi --layers F.Cu,B.Cu --common-layers Edge.Cuts --check-zones --fit-page-to-board -o "$out" rvcam.kicad_pcb
+& "$kiBin/kicad-cli.exe" pcb drc --refill-zones --exit-code-violations --format json -o "$out/drc.json" hawk-cam.kicad_pcb
+& "$kiBin/python.exe" tools/check_routing.py hawk-cam.kicad_pcb
+& "$kiBin/kicad-cli.exe" pcb export svg --mode-multi --layers F.Cu,B.Cu --common-layers Edge.Cuts --check-zones --fit-page-to-board -o "$out" hawk-cam.kicad_pcb
 ```
 
 Read the DRC report even when the CLI exits with violations. Compare violation types, affected nets and locations, and unconnected items against the baseline. Check the routing script’s return-path findings **and** the printed count of open bypass paths. Record both counts. For a board with unfinished routing, report the remaining opens explicitly.

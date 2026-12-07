@@ -1,8 +1,8 @@
 {
   "bsc": 1,
-  "name": "rvcam Rev A — Analog 1.8 V Supply Filters (FB2/C28, R2/C4, R25/C37, FB1/C12)",
-  "category": "rvcam Rev A",
-  "description": "100% native BetterSPICE small-signal AC transfer function (10 kHz to 200 MHz) of the four VCC_1V8 (1.776 V) analog branches on rvcam Rev A using Murata's exact 9-element BLM03AX121SN1 SPICE equivalent network for FB2 and DC-bias-derated MLCC capacitances (89.3 nF for 0201 100 nF, 6.91 uF for 0402 10 uF) with realistic ESR and mounting ESL. Screens for ferrite-bead LC peaking near U4's 2.5 MHz switching frequency and checks attenuation at 2.5 MHz and 24 MHz.",
+  "name": "hawk-cam Rev A — Analog 1.8 V Supply Filters (FB2/C28, R2/C4, R25/C37, FB1/C12)",
+  "category": "hawk-cam Rev A",
+  "description": "100% native BetterSPICE small-signal AC transfer function (10 kHz to 200 MHz) of the four VCC_1V8 (1.776 V) analog branches on hawk-cam Rev A using Murata's exact 9-element BLM03AX121SN1 SPICE equivalent network for FB2 and DC-bias-derated MLCC capacitances (89.3 nF for 0201 100 nF, 6.91 uF for 0402 10 uF) with realistic ESR and mounting ESL. Screens for ferrite-bead LC peaking near U4's 2.5 MHz switching frequency and checks attenuation at 2.5 MHz and 24 MHz.",
   "sim": {
     "dt": 1e-8,
     "speed": 1e-5,

@@ -2,7 +2,7 @@
 # requires-python = ">=3.12,<3.14"
 # dependencies = ["build123d==0.13.0", "trimesh==5.2.2"]
 # ///
-"""rvcam enclosure, build123d algebra mode. All lengths in mm.
+"""hawk-cam enclosure, build123d algebra mode. All lengths in mm.
 
 Lens-side view: X right, Y up, Z out through the lens. The carrier's top
 edge is Y=0. Z=0 is the nominal reverse mask. Run with --help for options.
@@ -26,7 +26,7 @@ import pcb_mounts as pcb
 
 
 HERE = Path(__file__).resolve().parent
-PCB = HERE.parents[1] / "rvcam.kicad_pcb"
+PCB = HERE.parents[1] / "hawk-cam.kicad_pcb"
 VARIANTS = (7.75, 10.75)
 REGISTERED = 10.75
 MASK_OFFSET = 0.05024  # KiCad dielectric-body zero to outside of reverse Cu + mask
@@ -316,13 +316,13 @@ def load_board(args):
         board = import_step(args.pcba_step)
     else:
         with tempfile.TemporaryDirectory() as tmp:
-            path = Path(tmp) / "rvcam.step"
+            path = Path(tmp) / "hawk-cam.step"
             subprocess.run([find_kicad(args.kicad_cli), "pcb", "export", "step",
                             "--user-origin", f"{pcb.ORIGIN[0]:g}x{pcb.ORIGIN[1]:g}mm", "--no-dnp", "--subst-models",
                             "-o", str(path), str(PCB)], check=True)
             board = import_step(path)
     board.move(Pos(Z=MASK_OFFSET))
-    return named(board, "rvcam PCBA - registered 10.75")
+    return named(board, "hawk-cam PCBA - registered 10.75")
 
 
 def printable(part, name, out, flip=False):
@@ -380,10 +380,10 @@ def main():
         named(leads(), "Four insulated leads", "#56676e"), named(cable(), "Sleeved bundle R20", "#454a51"),
         named(strap(), "Releasable tie on fixed bracket", "#959da6"),
     ])
-    assembly = Compound(label="rvcam - installed - lens 10.75 mm", children=[
+    assembly = Compound(label="hawk-cam - installed - lens 10.75 mm", children=[
         base, tray, lid, guards[REGISTERED], board, header, hardware, tube, cable_ref,
     ])
-    path = args.out / "rvcam-enclosure.step"
+    path = args.out / "hawk-cam-enclosure.step"
     if not export_step(assembly, path):
         raise OSError(path)
     print(f"STEP {path}")

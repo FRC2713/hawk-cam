@@ -1,7 +1,7 @@
 {
   "bsc": 1,
-  "name": "rvcam Rev A — PMIC Power Sequencing, 5 ms Brownout & OVLO Recovery (Stock, U10 DNP)",
-  "category": "rvcam Rev A",
+  "name": "hawk-cam Rev A — PMIC Power Sequencing, 5 ms Brownout & OVLO Recovery (Stock, U10 DNP)",
+  "category": "hawk-cam Rev A",
   "description": "100% native BetterSPICE Rev A power sequencing circuit (runs identically in live view, Simulate, and HTML reports): VBUS -> SMF6.5A TVS (D2) + C66 (2.62 uF eff) -> TPS259470A eFuse (U5, R42/R50/C68 EN delay, R47/R48 OVLO 6.504 V / 5.908 V, R49=5.1 kOhm -> 0.654 A ILIM, 0.426 V/ms cold-start ramp) -> VSYS_5V (46.1 uF eff, C39 DNP) -> PG-sequenced TPS62903 bucks U3 (VDD_0V9 0.8994 V with R32/R39, 500 kOhm disabled EN pulldown, 333 us SS, 40 Ohm active discharge), U4 (VCC_DDR 1.776 V via R33=330k/R64=10k/C55=32.7n), and U6 (VCC_3V3 3.150 V via R41=330k/R65=10k/C60=32.7n). Exercises (1) Cold start (0..25 ms), (2) 5 ms brownout (25..30 ms), and (3) 7.5 V OVLO trip & recovery (55..58 ms).",
   "sim": {
     "dt": 1e-5,

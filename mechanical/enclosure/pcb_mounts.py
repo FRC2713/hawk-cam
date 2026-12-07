@@ -107,5 +107,5 @@ def audit(board_path):
 
 
 if __name__ == "__main__":
-    default = Path(__file__).resolve().parents[2] / "rvcam.kicad_pcb"
+    default = Path(__file__).resolve().parents[2] / "hawk-cam.kicad_pcb"
     audit(Path(sys.argv[1]) if len(sys.argv) > 1 else default)

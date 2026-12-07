@@ -1,6 +1,6 @@
 ---
 name: frc-enclosures
-description: Design or review robot-mounted FRC electronics cases and camera brackets, including rvcam. Use for case selection, enclosure DFM and cost, mounting hardware, optical alignment, cable access, or pit replacement.
+description: Design or review robot-mounted FRC electronics cases and camera brackets, including hawk-cam. Use for case selection, enclosure DFM and cost, mounting hardware, optical alignment, cable access, or pit replacement.
 ---
 
 # FRC enclosures

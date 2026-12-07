@@ -1,7 +1,7 @@
 {
   "bsc": 1,
-  "name": "rvcam Rev A — PMIC Power Sequencing with Optional U10 (TPS3840DL35) + C82 Fitted",
-  "category": "rvcam Rev A",
+  "name": "hawk-cam Rev A — PMIC Power Sequencing with Optional U10 (TPS3840DL35) + C82 Fitted",
+  "category": "hawk-cam Rev A",
   "description": "100% native BetterSPICE Rev A power sequencing circuit with optional brownout supervisor U10 (TPS3840DL35DBVR, 3.50 V falling / 3.71 V rising) and C82 (22 nF, ~13.7 ms release delay) fitted on EN_CORE. Runs identically in BetterSPICE live view, Simulate, and HTML reports. Exercises (1) Cold start (0..38 ms), (2) 5 ms brownout (38..43 ms), and (3) 7.5 V OVLO fault & recovery (78..81 ms).",
   "sim": {
     "dt": 1e-5,

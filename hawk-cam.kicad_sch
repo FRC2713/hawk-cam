@@ -5,7 +5,7 @@
 	(uuid "e2276533-a97e-4d5d-8dce-32e81229ee33")
 	(paper "USLetter")
 	(title_block
-		(title "rvcam - Schematic index")
+		(title "hawk-cam - Schematic index")
 	)
 	(lib_symbols)
 	(text "CAM-5943-081CLR interface and CSI supply"
@@ -30,7 +30,7 @@
 		)
 		(uuid "0a1125bf-c643-526e-990d-5ebb6c29f0f2")
 	)
-	(text "rvcam  /  RV1103G1 camera board"
+	(text "hawk-cam  /  RV1103G1 camera board"
 		(exclude_from_sim no)
 		(at 17.78 26.67 0)
 		(effects
@@ -233,7 +233,7 @@
 			)
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33"
 					(page "5")
 				)
@@ -278,7 +278,7 @@
 			)
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33"
 					(page "2")
 				)
@@ -323,7 +323,7 @@
 			)
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33"
 					(page "3")
 				)
@@ -368,7 +368,7 @@
 			)
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33"
 					(page "4")
 				)
@@ -413,7 +413,7 @@
 			)
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33"
 					(page "7")
 				)
@@ -458,7 +458,7 @@
 			)
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33"
 					(page "6")
 				)
@@ -503,7 +503,7 @@
 			)
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33"
 					(page "9")
 				)
@@ -548,7 +548,7 @@
 			)
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33"
 					(page "8")
 				)

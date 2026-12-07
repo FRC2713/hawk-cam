@@ -1,8 +1,8 @@
 {
   "bsc": 1,
-  "name": "rvcam Rev A — SoC VDD_0V9 & VCC_DDR PDN AC Impedance Profile Z(f)",
-  "category": "rvcam Rev A",
-  "description": "100% native BetterSPICE AC impedance sweep (1 kHz to 100 MHz) of BOTH rvcam Rev A SoC PDNs simultaneously in a single sweep: a shared 1 V AC source drives two 1 A/V transconductance sources (G_AC_0V9, G_AC_DDR) so |V(node)| = |Z_PDN(f)| in Ohms (0 dBV = 1 Ohm, -30 dBV = 31.6 mOhm) on both VDD_0V9 and VCC_DDR at U1's pins. Uses DC-bias-derated MLCC capacitances (from bom/capacitor-audit.md), per-package ESR/ESL, buck inductor L2/L3 + loop impedance, and 20-25 mOhm / 1.5 nH PCB distribution parasitics.",
+  "name": "hawk-cam Rev A — SoC VDD_0V9 & VCC_DDR PDN AC Impedance Profile Z(f)",
+  "category": "hawk-cam Rev A",
+  "description": "100% native BetterSPICE AC impedance sweep (1 kHz to 100 MHz) of BOTH hawk-cam Rev A SoC PDNs simultaneously in a single sweep: a shared 1 V AC source drives two 1 A/V transconductance sources (G_AC_0V9, G_AC_DDR) so |V(node)| = |Z_PDN(f)| in Ohms (0 dBV = 1 Ohm, -30 dBV = 31.6 mOhm) on both VDD_0V9 and VCC_DDR at U1's pins. Uses DC-bias-derated MLCC capacitances (from bom/capacitor-audit.md), per-package ESR/ESL, buck inductor L2/L3 + loop impedance, and 20-25 mOhm / 1.5 nH PCB distribution parasitics.",
   "sim": {
     "dt": 1e-8,
     "speed": 1e-5,

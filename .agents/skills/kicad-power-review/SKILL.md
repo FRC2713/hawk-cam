@@ -1,6 +1,6 @@
 ---
 name: kicad-power-review
-description: Review KiCad power designs for buck placement, feedback routing, rail sequencing, and processor power delivery. Use for read-only reviews of rvcam power schematics or PCB layouts, including partially placed or routed boards.
+description: Review KiCad power designs for buck placement, feedback routing, rail sequencing, and processor power delivery. Use for read-only reviews of hawk-cam power schematics or PCB layouts, including partially placed or routed boards.
 ---
 # KiCad power design review
 
@@ -8,7 +8,7 @@ Return a review in the conversation. Keep the design and project files read-only
 
 ## Establish what the design shows
 
-Start from the current root schematic, fitted options, and saved board. Follow the requested rail from source through the regulator, feedback network, and distribution to the load pin and its ground return. For resolved nets and pin numbers, `kicad-cli sch export netlist --format kicadxml -o <temp>/rvcam.xml rvcam.kicad_sch` works from the project root. Check each series link’s DNP flag before tracing through it. Its pads can still appear on both nets when the part is omitted.
+Start from the current root schematic, fitted options, and saved board. Follow the requested rail from source through the regulator, feedback network, and distribution to the load pin and its ground return. For resolved nets and pin numbers, `kicad-cli sch export netlist --format kicadxml -o <temp>/hawk-cam.xml hawk-cam.kicad_sch` works from the project root. Check each series link’s DNP flag before tracing through it. Its pads can still appear on both nets when the part is omitted.
 
 For physical claims, inspect the relevant footprints and their transformed pads, then follow the tracks, vias, and filled copper on their actual layers. A pad assignment establishes intent. A zone outline, footprint keepout, or ratsnest cannot establish a current path. With placement alone, assess pad orientation and proximity. With absent or incomplete copper, identify the affected checks and finish the schematic review. Use vendor pin tables and layout figures for the exact package when a board note or comparison design disagrees.
 

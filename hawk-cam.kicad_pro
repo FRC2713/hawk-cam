@@ -513,7 +513,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "rvcam.kicad_pro",
+    "filename": "hawk-cam.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -1125,8 +1125,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "rvcam.kicad_sch",
-        "name": "rvcam",
+        "filename": "hawk-cam.kicad_sch",
+        "name": "hawk-cam",
         "uuid": "e2276533-a97e-4d5d-8dce-32e81229ee33"
       }
     ],
@@ -1136,7 +1136,7 @@
   "sheets": [
     [
       "e2276533-a97e-4d5d-8dce-32e81229ee33",
-      "rvcam"
+      "hawk-cam"
     ],
     [
       "7a85c3f8-08d7-5586-a7d7-e7544627a949",

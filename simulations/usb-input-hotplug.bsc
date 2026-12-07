@@ -1,7 +1,7 @@
 {
   "bsc": 1,
-  "name": "rvcam Rev A — USB Hot-Plug, SMF6.5A TVS & TPS259470A eFuse Front-End",
-  "category": "rvcam Rev A",
+  "name": "hawk-cam Rev A — USB Hot-Plug, SMF6.5A TVS & TPS259470A eFuse Front-End",
+  "category": "hawk-cam Rev A",
   "description": "100% native BetterSPICE simulation of usb-input.kicad_sch (runs identically in live view, Simulate, and HTML reports): 5.5 V USB cable hot-plug (R_cable=0.25 Ohm, L_cable=1 uH, 100 ns edge) into native SMF6.5A TVS diode (D2, exact BetterSPICE curve fit) and DC-bias-derated C66 (2.62 uF eff @ 5 V), feeding TPS259470A eFuse (U5, R42/R50/C68 EN-UVLO delay, R47/R48 OVLO 6.504 V / 5.908 V with R59 DNP, 0.426 V/ms DVDT soft-start ramp, R49=5.1 kOhm -> 0.654 A ILIM) into the bias-derated 46.1 uF VSYS_5V bank (C39 DNP). Injects a 12 V surge at t=18..21 ms to test SMF6.5A clamping, EFUSE_EN abs-max margin (<6.5 V), fast OVLO disconnect, and soft-start recovery.",
   "sim": {
     "dt": 2e-6,

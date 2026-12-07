@@ -2,7 +2,7 @@
 
 ## Trace the fitted rail to the package
 
-U1 is the QFN88 RV1103G1 with embedded DDR2. Use the G1 pinout, Rockchip’s operating limits, and the fitted rvcam schematic. U3 powers the shared processor core. The carrier uses a U5 input ramp, three PG-sequenced processor bucks and GPIO-switched camera supplies. [Rockchip RV1103 rev. 1.5, §§2.1, 2.6 and Table 3-2][rock-ds] · [G1 pin worksheet](../../../../references/luckfox-pico/RV1103G1-pins.csv) · [Project migration notes](../../../../references/luckfox-pico/README.md)
+U1 is the QFN88 RV1103G1 with embedded DDR2. Use the G1 pinout, Rockchip’s operating limits, and the fitted hawk-cam schematic. U3 powers the shared processor core. The carrier uses a U5 input ramp, three PG-sequenced processor bucks and GPIO-switched camera supplies. [Rockchip RV1103 rev. 1.5, §§2.1, 2.6 and Table 3-2][rock-ds] · [G1 pin worksheet](../../../../references/luckfox-pico/RV1103G1-pins.csv) · [Project migration notes](../../../../references/luckfox-pico/README.md)
 
 Use these paths to find the relevant pins, then verify population and connectivity in the current files. FB1 and FB3 are 0 Ω links. FB2 is the pin-66 ferrite. The `FB1_SENSE`, `FB2_SENSE` and `FB3_SENSE` nets are the U6, U3 and U4 divider midpoints respectively. [Processor sheet](../../../../schematics/processor.kicad_sch) · [Processor supplies and straps](../../../../schematics/bypass.kicad_sch) · [Camera-side MIPI supply filter](../../../../schematics/camera.kicad_sch)
 

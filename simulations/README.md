@@ -1,4 +1,4 @@
-# rvcam Rev A — BetterSPICE Simulation Suite
+# hawk-cam Rev A — BetterSPICE Simulation Suite
 
 All 7 circuits match the current Rev A schematic (`schematics/*.kicad_sch`) and DC-bias-derated MLCC capacitances (`bom/capacitor-audit.md`), and are built with **100% native BetterSPICE primitives** (`loadsw`, `ldo`, `reg`, `uvlo`, `softstart`, `not`, `vswitch`, `vcvs`, `vccs`, `diode`, `res`, `cap`, `ind`, `vpwl`, `vdc`, `idc`).
 

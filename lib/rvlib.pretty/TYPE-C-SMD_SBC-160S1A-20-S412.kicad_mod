@@ -44,7 +44,7 @@
 	(fp_line (start -4.47 -2.38) (end 4.47 -2.38) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 4.47 -2.38) (end 4.47 4.97) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 4.47 4.97) (end -4.47 4.97) (layer F.CrtYd) (width 0.05))
-	(model "/mnt/c/Users/wtoth/Src/rvcam/lib/rvlib.3dshapes/TYPE-C-SMD_SBC-160S1A-20-S412.wrl"
+	(model "${KIPRJMOD}/lib/rvlib.3dshapes/TYPE-C-SMD_SBC-160S1A-20-S412.wrl"
 		(offset (xyz 0.000 0.000 0.000))
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 0))

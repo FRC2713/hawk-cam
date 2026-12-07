@@ -1,18 +1,18 @@
-# rvcam RV1103G1 schematic migration
+# hawk-cam RV1103G1 schematic migration
 
-Use the **Luckfox Pico Mini schematic** as the electrical reference for the first prototype. The scope is schematic capture. Board outline, component placement and copper routing are rvcam design decisions. The available comparison board is a Luckfox Pico Plus. The existing rvcam BG2 design is recorded at commit `134602f`. [Mini schematic](Hardware/Schematic/Luckfox-Pico-Mini.pdf)
+Use the **Luckfox Pico Mini schematic** as the electrical reference for the first prototype. The scope is schematic capture. Board outline, component placement and copper routing are hawk-cam design decisions. The available comparison board is a Luckfox Pico Plus. The existing hawk-cam BG2 design is recorded at commit `134602f`. [Mini schematic](Hardware/Schematic/Luckfox-Pico-Mini.pdf)
 
 ## Part selection
 
 For a fitted-only KiCad purchasing export, exclude DNP parts and group by MPN and LCSC Part. The full export includes the fitted J2 debug header. The passive purchasing CSV lists fitted reference designators and order quantities, with optional parts such as C39 in the DNP column. [Passive BOM](../../bom/lcsc-passives.csv) · [Capacitor audit](../../bom/capacitor-audit.md)
 
 - Rev A uses a dedicated USB-A-to-J1 data harness. For any connector substitution, record the manufacturer part number, LCSC C-number and stock check date. Verify the mating housing, contact numbering, polarity, anchors and land pattern against the selected drawing.
-- Check the rvcam library first. When a selected part needs an LCSC symbol, footprint or 3D model, **ask the user to import it** with their script on the other machine. Give the reference designator, exact MPN, LCSC C-number and which model is missing.
+- Check the hawk-cam library first. When a selected part needs an LCSC symbol, footprint or 3D model, **ask the user to import it** with their script on the other machine. Give the reference designator, exact MPN, LCSC C-number and which model is missing.
 - Use the Mini processor pin assignments, voltage straps, enable timing and fitted options as the starting point. Confirm variant-specific flash population separately. Use the [RV1103G1 pin worksheet](RV1103G1-pins.csv) and [Rockchip datasheet](Docs/datasheets/Rockchip_RV1103_Datasheet_V1.5-20251212.pdf) when preparing the G1 symbol.
 
 ## Mini power supply
 
-The Pico Mini uses an EA3036C triple buck with the dividers below. The rvcam carrier uses individual TPS62903RPJR converters and power-good sequencing. [Mini schematic, lower right](Hardware/Schematic/Luckfox-Pico-Mini.pdf) · [Carrier PMIC sheet](../../schematics/pmic.kicad_sch)
+The Pico Mini uses an EA3036C triple buck with the dividers below. The hawk-cam carrier uses individual TPS62903RPJR converters and power-good sequencing. [Mini schematic, lower right](Hardware/Schematic/Luckfox-Pico-Mini.pdf) · [Carrier PMIC sheet](../../schematics/pmic.kicad_sch)
 
 | Channel | Mini output | Upper / lower feedback resistors | Calculated nominal |
 |---|---|---|---:|
@@ -20,11 +20,11 @@ The Pico Mini uses an EA3036C triple buck with the dividers below. The rvcam car
 | LX2 | VDD_0V9 | R34 47 kΩ / R35 100 kΩ | 0.882 V |
 | LX3 | VCC_DDR, DDR2 | R36 200 kΩ / R38 100 kΩ | 1.800 V |
 
-The EA3036C uses a 0.6 V feedback reference on all three channels. The Mini drawing marks the VCC_DDR-to-VCC_1V8 link FB3 both 0 Ω and DNP. Its Mini B population remains unverified. The rvcam prototype fits the 0 Ω link to supply VCC_1V8. [Mini schematic](Hardware/Schematic/Luckfox-Pico-Mini.pdf) · [rvcam PMIC sheet](../../schematics/pmic.kicad_sch)
+The EA3036C uses a 0.6 V feedback reference on all three channels. The Mini drawing marks the VCC_DDR-to-VCC_1V8 link FB3 both 0 Ω and DNP. Its Mini B population remains unverified. The hawk-cam prototype fits the 0 Ω link to supply VCC_1V8. [Mini schematic](Hardware/Schematic/Luckfox-Pico-Mini.pdf) · [hawk-cam PMIC sheet](../../schematics/pmic.kicad_sch)
 
 ## Unused integrated Ethernet PHY
 
-U1 pins 67–70 are open. Keep the GMAC disabled in the rvcam device tree. FB2 (120 Ω at 100 MHz) feeds the shared OTP, temperature ADC and FEPHY supply at pin 66. Place C28 (100 nF) on the pin side of the bead. The codec at pin 23 has its own 0 Ω link FB1 and 10 µF C12. Pin 71 takes the 3.15 V rail and R3 provides the 6.04 kΩ reference from pin 72 to ground. [Rockchip hardware guide, Fig. 2-23](Hardware/Rockchip-RV1103G-RV1106G-hardware-design-guide-CN.pdf#page=29) · [Processor supplies](../../schematics/bypass.kicad_sch)
+U1 pins 67–70 are open. Keep the GMAC disabled in the hawk-cam device tree. FB2 (120 Ω at 100 MHz) feeds the shared OTP, temperature ADC and FEPHY supply at pin 66. Place C28 (100 nF) on the pin side of the bead. The codec at pin 23 has its own 0 Ω link FB1 and 10 µF C12. Pin 71 takes the 3.15 V rail and R3 provides the 6.04 kΩ reference from pin 72 to ground. [Rockchip hardware guide, Fig. 2-23](Hardware/Rockchip-RV1103G-RV1106G-hardware-design-guide-CN.pdf#page=29) · [Processor supplies](../../schematics/bypass.kicad_sch)
 
 ## Physical check on the Pico Plus
 
@@ -34,7 +34,7 @@ U1 pins 67–70 are open. Keep the GMAC disabled in the rvcam device tree. FB2 (
 
 ### Captured prototype
 
-rvcam boots from the W25N01KV SPI NAND at U2, as on the Mini B. R21, R59, C39 and the optional U10/C82 supervisor circuit are DNP. R20 selects the nominal 3.15 V rail for VCCIO6. FB3 is fitted at 0 Ω on rvcam. The Mini drawing's net index shows no alternate onboard feed to VCC_1V8.
+hawk-cam boots from the W25N01KV SPI NAND at U2, as on the Mini B. R21, R59, C39 and the optional U10/C82 supervisor circuit are DNP. R20 selects the nominal 3.15 V rail for VCCIO6. FB3 is fitted at 0 Ω on hawk-cam. The Mini drawing's net index shows no alternate onboard feed to VCC_1V8.
 
 | Fitted processor supply path | U1 pins |
 |---|---|
@@ -60,7 +60,7 @@ H1 is the 30-contact Hirose BM28 camera receptacle (C3643247) for the CAM-5943-0
 
 ### Programming and debug
 
-J1 powers the board and carries Rockusb programming traffic. Its D+ contact (pin 3) reaches U1 pin 19 through R62 and D− (pin 2) reaches U1 pin 18 through R63. Both are fitted at 2.2 Ω, with D1 on the connector side. The programming target is the W25N01KV SPI NAND at U2. On Windows, install the Rockchip USB driver, open SocToolKit, select its RV1106 family entry, and use the RV1103G1 Mini B SPI NAND image or its rvcam derivative. Hold Key1 while plugging in the USB-A harness and release it when the tool detects a Loader or MaskRom device. Select the matching image and start the upgrade. [Luckfox Mini flashing guide](https://wiki.luckfox.com/Luckfox-Pico-Plus-Mini/Flash-image/)
+J1 powers the board and carries Rockusb programming traffic. Its D+ contact (pin 3) reaches U1 pin 19 through R62 and D− (pin 2) reaches U1 pin 18 through R63. Both are fitted at 2.2 Ω, with D1 on the connector side. The programming target is the W25N01KV SPI NAND at U2. On Windows, install the Rockchip USB driver, open SocToolKit, select its RV1106 family entry, and use the RV1103G1 Mini B SPI NAND image or its hawk-cam derivative. Hold Key1 while plugging in the USB-A harness and release it when the tool detects a Loader or MaskRom device. Select the matching image and start the upgrade. [Luckfox Mini flashing guide](https://wiki.luckfox.com/Luckfox-Pico-Plus-Mini/Flash-image/)
 
 Key1 is a normally open recovery button. R17 (10 kΩ) pulls SARADC_IN0, U1 pin 16, up to 1.8 V. Pressing Key1 grounds the input through R18 (100 Ω). Compatible boot firmware samples that input at startup to enter USB recovery. [Rockchip hardware guide, §2.3.8](Hardware/Rockchip-RV1103G-RV1106G-hardware-design-guide-CN.pdf)
 
@@ -68,7 +68,7 @@ Leave both ends of the 22 Ω NAND clock resistor R13 accessible for bench rework
 
 Fit the XKB TS-1187A-B-A-B (LCSC C318884) at Key1. Place its top actuator under a recessed access hole marked **REC** near J1 so the switch can be held while plugging in USB. Align the insulating plunger and its travel stop to the switch during enclosure design. [Switch drawing](https://datasheet.lcsc.com/datasheet/pdf/56c8799ae5193945a16a1ffbe378246a.pdf?productCode=C318884)
 
-J2 is a Samtec FTSH-103-01-L-D unshrouded 2 × 3 header on 1.27 mm centers. The square land marks pin 1. Check pin 1 on the mating service cable before attachment. The pinout is specific to rvcam. [Samtec header](https://www.lcsc.com/product-detail/C6045485.html)
+J2 is a Samtec FTSH-103-01-L-D unshrouded 2 × 3 header on 1.27 mm centers. The square land marks pin 1. Check pin 1 on the mating service cable before attachment. The pinout is specific to hawk-cam. [Samtec header](https://www.lcsc.com/product-detail/C6045485.html)
 
 | J2 pin | Function | Connection |
 |---|---|---|
@@ -118,8 +118,8 @@ GPIO1_D3 enables U7, U8 and U9 together after boot and USB allocation. C69, C77 
 
 ### USB cable presence
 
-The Pico Mini reference schematic has a 51 kΩ / 100 kΩ divider. Its PDF net index lists only R26-1 and R28-2 on `USB_DET_IN`. The original Pico and Pico Plus also bring that node to P1-1. On rvcam, removing the USB cable removes operating power, so the divider was omitted. The Mini firmware selects USB peripheral mode and inherits `rockchip,vbus-always-on` for the OTG PHY. [Mini schematic](Hardware/Schematic/Luckfox-Pico-Mini.pdf) · [Pico schematic](Hardware/Schematic/Luckfox-Pico.pdf) · [Pico Plus schematic](Hardware/Schematic/Luckfox-Pico-Plus.pdf) · [RV1103 device tree](SDK/rv1103.dtsi) · [Mini device tree](https://github.com/LuckfoxTECH/luckfox-pico/blob/824b817f889c2cbff1d48fcdb18ab494a68f69d1/sysdrv/source/kernel/arch/arm/boot/dts/rv1103g-luckfox-pico-mini.dts#L51-L55)
+The Pico Mini reference schematic has a 51 kΩ / 100 kΩ divider. Its PDF net index lists only R26-1 and R28-2 on `USB_DET_IN`. The original Pico and Pico Plus also bring that node to P1-1. On hawk-cam, removing the USB cable removes operating power, so the divider was omitted. The Mini firmware selects USB peripheral mode and inherits `rockchip,vbus-always-on` for the OTG PHY. [Mini schematic](Hardware/Schematic/Luckfox-Pico-Mini.pdf) · [Pico schematic](Hardware/Schematic/Luckfox-Pico.pdf) · [Pico Plus schematic](Hardware/Schematic/Luckfox-Pico-Plus.pdf) · [RV1103 device tree](SDK/rv1103.dtsi) · [Mini device tree](https://github.com/LuckfoxTECH/luckfox-pico/blob/824b817f889c2cbff1d48fcdb18ab494a68f69d1/sysdrv/source/kernel/arch/arm/boot/dts/rv1103g-luckfox-pico-mini.dts#L51-L55)
 
 D1 and D2 protect J1. The ESD wiring note includes the connector pin assignments. [ESD parts and wiring](../esd/README.md)
 
-The [original Pico schematic](Hardware/Schematic/Luckfox-Pico.pdf), original Pico mechanical drawings and base Pico SDK profile are comparison materials. For rvcam firmware bring-up, use the Mini B SPI NAND configuration and disable the SDMMC host in the board device tree. Check UART boot, USB recovery, CSI capture and 5 V input power under the target camera workload. A 2 W budget corresponds to 400 mA at 5.0 V. The [source manifest](sources.json) records the downloaded references and revisions.
+The [original Pico schematic](Hardware/Schematic/Luckfox-Pico.pdf), original Pico mechanical drawings and base Pico SDK profile are comparison materials. For hawk-cam firmware bring-up, use the Mini B SPI NAND configuration and disable the SDMMC host in the board device tree. Check UART boot, USB recovery, CSI capture and 5 V input power under the target camera workload. A 2 W budget corresponds to 400 mA at 5.0 V. The [source manifest](sources.json) records the downloaded references and revisions.

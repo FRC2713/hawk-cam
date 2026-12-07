@@ -1,4 +1,4 @@
-# Camera link on rvcam
+# Camera link on hawk-cam
 
 On the saved CSI example, the B.Cu processor pads lead to one through transition per conductor, then F.Cu leads into the H1 connector. Use pad numbers to establish polarity on the two faces before choosing a direction for the common centerline.
 

@@ -6,9 +6,9 @@ For localization, the software needs the camera's translation and rotation relat
 
 Protect the barrel from a side strike with a short lip tied into the housing. Lay out the full horizontal and vertical viewing frustum through the deepest part of the lip, including decenter and assembly tolerance. Check corners with the intended image mode. A diagonal FOV alone cannot specify the horizontal and vertical cutout. A window introduces extra optical surfaces. If needed for debris protection, test glare and corner contrast with the final window installed under representative lights. Keep status light spill out of the image.
 
-## Apply to rvcam
+## Apply to hawk-cam
 
-Use the working revision of [the carrier PCB](../../../../rvcam.kicad_pcb) and [the camera placement note](../../../../references/cam-5943-081clr/README.md). The following observations describe the November 2026 layout.
+Use the working revision of [the carrier PCB](../../../../hawk-cam.kicad_pcb) and [the camera placement note](../../../../references/cam-5943-081clr/README.md). The following observations describe the November 2026 layout.
 
 - **Retention.** The 28 × 26 mm carrier has three dedicated Ø2.20 mm NPTHs. Mount MH1–MH3 on insulating bosses with M2 screws from the lens side. Keep the bearing faces, heads and driver inside each Ø5.00 mm reserve. The cover seats on the cradle rim and the robot bolts load the fixed bracket. Check the current drill pattern before reusing a print. [Mounting centers, hardware and CAD checks](../../../../mechanical/enclosure/README.md#carrier-mounting-plan)
 - **Aperture.** Viewed from the lens side with J1 at the bottom, the optical axis is 14.00 mm from either side. The registered module STEP and ST brief place it **10.75 mm and 7.75 mm from the top edge**, respectively. Check both positions and measure the adhered, mated production head before selecting a bezel. [Placement evidence and manufacturer drawings](../../../../references/cam-5943-081clr/README.md)

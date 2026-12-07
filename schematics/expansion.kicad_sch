@@ -5,7 +5,7 @@
 	(uuid "928b5767-2028-5b34-818a-08f0ebad4e29")
 	(paper "USLetter")
 	(title_block
-		(title "rvcam - Clock, recovery and debug")
+		(title "hawk-cam - Clock, recovery and debug")
 	)
 	(lib_symbols
 		(symbol "Connector_Generic:Conn_02x03_Odd_Even"
@@ -2551,7 +2551,7 @@
 			(uuid "22e19fe2-d864-4003-af41-ad086ff1af24")
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5"
 					(reference "R18")
 					(unit 1)
@@ -2706,7 +2706,7 @@
 			(uuid "b27513fc-cdaa-5a97-9496-0e36610cc506")
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5"
 					(reference "R60")
 					(unit 1)
@@ -2781,7 +2781,7 @@
 			(uuid "8fc217de-55ff-4c39-842b-2aff8e4a47f6")
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5"
 					(reference "#PWR0058")
 					(unit 1)
@@ -2856,7 +2856,7 @@
 			(uuid "26ee00aa-4ff2-53e8-8c7e-619133c672a8")
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5"
 					(reference "#PWR0723")
 					(unit 1)
@@ -2931,7 +2931,7 @@
 			(uuid "90b8b353-9fb2-4fa9-90c1-13859ace7fab")
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5"
 					(reference "#PWR0059")
 					(unit 1)
@@ -3005,7 +3005,7 @@
 			(uuid "3d821b6b-c655-4dfc-bf8c-3111fb5989d4")
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5"
 					(reference "#PWR0060")
 					(unit 1)
@@ -3161,7 +3161,7 @@
 			(uuid "45a09d2d-6825-47f4-be7d-49ca43bbe09d")
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5"
 					(reference "R8")
 					(unit 1)
@@ -3317,7 +3317,7 @@
 			(uuid "0e45a147-9c5e-4096-8590-b5584fb2e573")
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5"
 					(reference "R15")
 					(unit 1)
@@ -3473,7 +3473,7 @@
 			(uuid "a0d7aae8-7cc3-43d0-a87b-5c3c0c0f92bd")
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5"
 					(reference "C34")
 					(unit 1)
@@ -3629,7 +3629,7 @@
 			(uuid "fe71f084-4f87-4023-898f-81e0847df5d3")
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5"
 					(reference "R4")
 					(unit 1)
@@ -3747,7 +3747,7 @@
 			(uuid "0dbfeafd-a574-4463-8c61-596a974005d1")
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5"
 					(reference "Y1")
 					(unit 1)
@@ -3903,7 +3903,7 @@
 			(uuid "b2a15051-bd16-4cce-b1cc-e36ec8d97292")
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5"
 					(reference "R7")
 					(unit 1)
@@ -4059,7 +4059,7 @@
 			(uuid "2553c12c-1e4b-4001-8b8e-0900d79c2eaf")
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5"
 					(reference "C26")
 					(unit 1)
@@ -4237,7 +4237,7 @@
 			(uuid "a088ad72-89c1-48a6-b80e-4624d8124c41")
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5"
 					(reference "LED2")
 					(unit 1)
@@ -4312,7 +4312,7 @@
 			(uuid "0a58d39e-9a82-44fb-9557-554d8b14c17e")
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5"
 					(reference "#PWR0057")
 					(unit 1)
@@ -4468,7 +4468,7 @@
 			(uuid "6ea691f3-00ef-4322-831c-034b8a43b03d")
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5"
 					(reference "R17")
 					(unit 1)
@@ -4624,7 +4624,7 @@
 			(uuid "39618c12-5544-49c9-b3ad-af6b7370e075")
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5"
 					(reference "C30")
 					(unit 1)
@@ -4698,7 +4698,7 @@
 			(uuid "8ebdd313-cf7e-53fd-89ba-5e8af100363e")
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5"
 					(reference "#PWR0722")
 					(unit 1)
@@ -4821,7 +4821,7 @@
 			(uuid "cf298c9b-34f8-4c80-87df-8f335870d86d")
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5"
 					(reference "Key1")
 					(unit 1)
@@ -4896,7 +4896,7 @@
 			(uuid "2f25d869-1f68-4e42-932c-9435f973ada9")
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5"
 					(reference "#PWR0061")
 					(unit 1)
@@ -5030,7 +5030,7 @@
 			(uuid "13f6169d-0874-435c-b276-cfc2f9ea6598")
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5"
 					(reference "J2")
 					(unit 1)
@@ -5186,7 +5186,7 @@
 			(uuid "63515228-a47e-4d38-8328-a6d974614120")
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5"
 					(reference "R5")
 					(unit 1)
@@ -5261,7 +5261,7 @@
 			(uuid "0edc90ed-5f98-4b52-989b-5c76567f66d1")
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5"
 					(reference "#PWR0062")
 					(unit 1)
@@ -5417,7 +5417,7 @@
 			(uuid "e395718a-e0c6-4dcb-8734-a8f7eb1f8317")
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5"
 					(reference "C25")
 					(unit 1)
@@ -5492,7 +5492,7 @@
 			(uuid "e80c0df9-c334-4d50-ad41-21c6d93b4f37")
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5"
 					(reference "#PWR0063")
 					(unit 1)
@@ -5566,7 +5566,7 @@
 			(uuid "547adfe8-1b68-4256-b203-a11688f290a8")
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5"
 					(reference "#PWR0064")
 					(unit 1)
@@ -5721,7 +5721,7 @@
 			(uuid "47d838ad-ad13-5670-b768-baa5b54212d7")
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5"
 					(reference "R61")
 					(unit 1)
@@ -5796,7 +5796,7 @@
 			(uuid "8ae53bd7-8d01-4895-b971-45129607271d")
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5"
 					(reference "#PWR0065")
 					(unit 1)
@@ -5952,7 +5952,7 @@
 			(uuid "0874399c-bdb8-4104-b1af-382acbb2b7b7")
 		)
 		(instances
-			(project "rvcam"
+			(project "hawk-cam"
 				(path "/e2276533-a97e-4d5d-8dce-32e81229ee33/df43cce2-4372-5e67-9754-4eeddf1e0ee5"
 					(reference "R6")
 					(unit 1)

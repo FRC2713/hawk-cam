@@ -1,7 +1,7 @@
 {
   "bsc": 1,
-  "name": "rvcam Rev A — SoC VDD_0V9 & VCC_DDR Load-Step Transient Droop",
-  "category": "rvcam Rev A",
+  "name": "hawk-cam Rev A — SoC VDD_0V9 & VCC_DDR Load-Step Transient Droop",
+  "category": "hawk-cam Rev A",
   "description": "100% native BetterSPICE load-step transient simulation of RV1103G1 core (VDD_0V9, 0.8994 V nom, 0.850 V min floor = 49.4 mV total budget) and DDR2/1.8V (VCC_DDR, 1.776 V nom) using native buck models (U3, U4), DC-bias-derated MLCC banks (local U3 C58/C59 + U1 distributed 10uF/1uF/100nF banks separated by 20-25 mOhm + 1.5 nH PCB trace/via parasitics), and fast switched load steps: VDD_0V9 steps +1.0 A (0.2->1.2 A in 500 ns at t=1.0 ms) and +1.4 A (0.2->1.6 A peak NPU burst in 1 us at t=2.5 ms); VCC_DDR steps +0.4 A (0.1->0.5 A in 500 ns at t=1.5 ms).",
   "sim": {
     "dt": 1e-6,

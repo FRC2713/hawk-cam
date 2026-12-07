@@ -1,4 +1,4 @@
-"""Check rvcam return paths, bypass connections and ordinary track escapes."""
+"""Check hawk-cam return paths, bypass connections and ordinary track escapes."""
 
 import argparse
 import heapq
@@ -266,7 +266,7 @@ def check_signals(board, tracks, planes, stitches, issues):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("board", nargs="?", type=Path,
-                        default=Path(__file__).resolve().parents[1] / "rvcam.kicad_pcb")
+                        default=Path(__file__).resolve().parents[1] / "hawk-cam.kicad_pcb")
     path = parser.parse_args().board.resolve()
     if path.suffix != ".kicad_pcb" or not all(
             path.with_suffix(ext).is_file() for ext in (".kicad_pcb", ".kicad_pro", ".kicad_dru")):

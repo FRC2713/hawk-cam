@@ -1,13 +1,13 @@
 ---
 name: kicad-diff-pair-routing
-description: Route, revise, length-match, or diagnose high-speed differential pairs on the rvcam KiCad PCB, including rounded CSI or USB escapes, via transitions, and editable tuning patterns.
+description: Route, revise, length-match, or diagnose high-speed differential pairs on the hawk-cam KiCad PCB, including rounded CSI or USB escapes, via transitions, and editable tuning patterns.
 ---
 
 # KiCad differential-pair routing
 
 ## Choose the path before adding length
 
-Read the interface row and layer assignment in the [board routing notes](../../../references/jlcpcb/README.md#routing-constraints). Resolve the actual pads, polarity, widths, edge gap, permitted transitions and length groups from the board, [project](../../../rvcam.kicad_pro) and [rules](../../../rvcam.kicad_dru). For dense U1/H1 routing, use the [CSI worked example](references/camera-link.md) to identify adjacent pads, both reference planes and the native length measurements to compare.
+Read the interface row and layer assignment in the [board routing notes](../../../references/jlcpcb/README.md#routing-constraints). Resolve the actual pads, polarity, widths, edge gap, permitted transitions and length groups from the board, [project](../../../hawk-cam.kicad_pro) and [rules](../../../hawk-cam.kicad_dru). For dense U1/H1 routing, use the [CSI worked example](references/camera-link.md) to identify adjacent pads, both reference planes and the native length measurements to compare.
 
 Capture baseline DRC and a two-layer view of the saved copper. For file-based edits, work in a temporary project copy that retains the board basename, sibling project/rules and relative libraries. Before applying the verified board, confirm the working board still matches the starting revision. If using the open editor, work against its current state.
 

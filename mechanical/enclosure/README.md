@@ -1,8 +1,8 @@
-# rvcam removable camera enclosure
+# hawk-cam removable camera enclosure
 
 The **28 × 26 mm carrier** seats on three insulating bosses in the printed cradle. Fit one M2 × 6 socket-head screw through each Ø2.20 mm non-plated hole from the lens side. The cover seats on the cradle rim. Two separate M3 dock screws release the closed camera from the robot, two steel pins register its position, and three pads set its aiming plane. A releasable tie on the fixed bracket takes the harness load. [Carrier layout and mounting footprint](../../references/cam-5943-081clr/README.md#placement-on-the-carrier)
 
-[Installed STEP assembly](output/rvcam-enclosure.step) · [Print files](output/stl/) · [Parametric Python](enclosure.py)
+[Installed STEP assembly](output/hawk-cam-enclosure.step) · [Print files](output/stl/) · [Parametric Python](enclosure.py)
 
 ![Installed camera and JST harness, exploded cassette and the three M2 mounting bosses](assembly-views.png)
 
@@ -30,7 +30,7 @@ Use the vertical face of a horizontal **REV-21-3540** 1 × 1 in MAXTube as the r
 | Front and cable envelope | Protective lip 42.10 mm forward of the tube face. The bracket extends 65.5 mm below the bolt row. Allow 88 mm below the row for the illustrated harness bend. Maximum printed width is 64 mm. |
 | Dock | Ø3 mm pins on a 31 mm baseline. One Ø3.15 mm round receiver and one 4.15 × 3.15 mm slot along the baseline accommodate pin-spacing variation. Both are 3.45 mm deep. |
 
-The assembly STEP contains the working KiCad carrier and ST camera at the **registered 10.75 mm** center. ST's Table 2 implies **7.75 mm** with H1 in the same place. Measure the adhered, mated head from the top edge of each production carrier. Select its matching bezel and record the measured camera-to-robot transform for that spare. The two centers differ by 3 mm in translation. [Carrier PCB](../../rvcam.kicad_pcb) · [Placement note and registration](../../references/cam-5943-081clr/README.md) · [ST DB5793, Table 2](../../references/cam-5943-081clr/CAM-5943-081CLR-data-brief.pdf#page=3)
+The assembly STEP contains the working KiCad carrier and ST camera at the **registered 10.75 mm** center. ST's Table 2 implies **7.75 mm** with H1 in the same place. Measure the adhered, mated head from the top edge of each production carrier. Select its matching bezel and record the measured camera-to-robot transform for that spare. The two centers differ by 3 mm in translation. [Carrier PCB](../../hawk-cam.kicad_pcb) · [Placement note and registration](../../references/cam-5943-081clr/README.md) · [ST DB5793, Table 2](../../references/cam-5943-081clr/CAM-5943-081CLR-data-brief.pdf#page=3)
 
 ## Print and hardware
 
@@ -77,7 +77,7 @@ From the repository root, run the following with Python 3.12, uv and KiCad 10 wi
 uv run --no-project --python 3.12 mechanical/enclosure/enclosure.py
 ```
 
-`--lens-from-top 9.2` also builds and checks an intermediate bezel. `--prints-only` generates the meshes without KiCad. `--out DIRECTORY` selects another output location. To reuse an existing PCBA file, export it using `kicad-cli pcb export step --user-origin 150x98mm --no-dnp --subst-models` and pass its path with `--pcba-step`. The supplied assembly uses the working [carrier PCB](../../rvcam.kicad_pcb) with Git blob ID `0bbf400ec259b8061b109574e747cb78675c96dc` (compare with `git hash-object rvcam.kicad_pcb`). The assembly represents the engaged M2 threads at the tap-drill diameter.
+`--lens-from-top 9.2` also builds and checks an intermediate bezel. `--prints-only` generates the meshes without KiCad. `--out DIRECTORY` selects another output location. To reuse an existing PCBA file, export it using `kicad-cli pcb export step --user-origin 150x98mm --no-dnp --subst-models` and pass its path with `--pcba-step`. The supplied assembly uses the working [carrier PCB](../../hawk-cam.kicad_pcb) with Git blob ID `0bbf400ec259b8061b109574e747cb78675c96dc` (compare with `git hash-object hawk-cam.kicad_pcb`). The assembly represents the engaged M2 threads at the tap-drill diameter.
 
 To check the carrier datums and mounting reserves with KiCad's bundled Python on Windows, run
 

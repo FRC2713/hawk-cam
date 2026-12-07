@@ -1,7 +1,7 @@
 {
   "bsc": 1,
-  "name": "rvcam Rev A — Camera Power-Up (CAM_EN), Flex Response, LDO Headroom & Shutdown",
-  "category": "rvcam Rev A",
+  "name": "hawk-cam Rev A — Camera Power-Up (CAM_EN), Flex Response, LDO Headroom & Shutdown",
+  "category": "hawk-cam Rev A",
   "description": "100% native BetterSPICE simulation of simultaneous CAM_EN turn-on (t=1 ms), full-frame 60 fps streaming load step (t=5..10 ms: 39.5 mA VANA, 176 mA VCORE), and shutdown discharge (t=12 ms) of all three CAM-5943-081CLR rails: U7 (TPS7A2028, 2.800 V VANA from 3.15 V rail with 120 Ohm active discharge), U8 (TPS62903, 1.146 V VCORE from VSYS_5V with 333 us soft-start, L5=1.5 uH, H1 flex parasitics, and ST module 17 uF eff bank), and U9 (TPS22919 load switch, 1.776 V VDDIO with 2.5 ms soft-start and 145 Ohm QOD active discharge via R53=0 Ohm).",
   "sim": {
     "dt": 2e-6,

@@ -1,11 +1,11 @@
 ---
 name: kicad-layout
-description: Route ordinary single-ended signals and power distribution on the rvcam PCB with KiCad’s interactive router, or plan a constrained autorouter trial for remaining low-speed nets.
+description: Route ordinary single-ended signals and power distribution on the hawk-cam PCB with KiCad’s interactive router, or plan a constrained autorouter trial for remaining low-speed nets.
 ---
 
-# Route the rvcam board
+# Route the hawk-cam board
 
-Open rvcam.kicad_pro in stock KiCad and enter PCB Editor. Inspect the ratsnest, existing copper, assigned net classes, custom rules and reference planes. Use the [placement skill](../kicad-layout-placement/SKILL.md) when a footprint blocks a pad escape. Verify pin assignments against the schematic before changing connectivity. A pin swap needs verified functional equivalence and a corresponding schematic update.
+Open hawk-cam.kicad_pro in stock KiCad and enter PCB Editor. Inspect the ratsnest, existing copper, assigned net classes, custom rules and reference planes. Use the [placement skill](../kicad-layout-placement/SKILL.md) when a footprint blocks a pad escape. Verify pin assignments against the schematic before changing connectivity. A pin swap needs verified functional equivalence and a corresponding schematic update.
 
 ## Route from the constrained end
 
